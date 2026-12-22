@@ -45,7 +45,7 @@ Acompanha o [PRD](./PRD.md). Status: `[ ]` não iniciado · `[~]` em andamento �
 | F4-02 | Rota `/p/<slug>`: ficha completa (original, autoria, temas, descrição, situação, letra, capa) | Agente | RF-03 | [x] capa WebP no topo; temas linkam para o filtro |
 | F4-03 | Busca com normalização (fuse.js) + destaque do trecho na letra | Agente | RF-02 | [x] campo redesenhado com rótulo, botão limpar e layout consistente |
 | F4-04 | Cross-link de versões alternativas por `originalTitle` | Agente | RF-07, CA-03 | [x] |
-| F4-05 | Página `/contribua` (WhatsApp/Telegram/e-mail + GitHub + Kary Karaokê, com instruções de PR/fichas e importação do acervo) | Agente | RF-08 | [x] 5 canais; links para issues/PR e README; Daniel confirma URLs |
+| F4-05 | Página `/contribua` (WhatsApp/Telegram de contato `@ameciclo_info`/e-mail + GitHub + Kary Karaokê, com instruções de PR/fichas e importação do acervo) | Agente | RF-08 | [x] 5 canais; Telegram de contato corrigido para `t.me/ameciclo_info` (`t.me/ameciclo` é a página); links para issues/PR e README |
 | F4-06 | Página `/sobre` (projeto, créditos, aviso de direitos) | Agente | RF-09 | [x] |
 | F4-07 | Embeds YouTube (youtube-nocookie), player de áudio do repo, download condicional | Agente | RF-04/05/06 | [x] vídeo da paródia, áudio `sung_audio`, LRC/Kary com download; links de referência separados |
 | F4-08 | SEO: meta por página, OG, `sitemap.xml` | Agente | §10 | [x] metas por página + `/sitemap.xml` dinâmico (103 URLs) |

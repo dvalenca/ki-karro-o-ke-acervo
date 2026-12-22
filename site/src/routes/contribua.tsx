@@ -26,8 +26,8 @@ const CANAIS = [
   },
   {
     nome: 'Telegram',
-    descricao: 'Mande sua contribuição pelo Telegram da Ameciclo.',
-    url: 'https://t.me/ameciclo',
+    descricao: 'Mande sua contribuição pelo Telegram de contato da Ameciclo.',
+    url: 'https://t.me/ameciclo_info',
     Icone: Send,
     cor: 'bg-sky-700 hover:bg-sky-800',
   },

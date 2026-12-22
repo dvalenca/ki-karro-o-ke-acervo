@@ -157,8 +157,9 @@ function RootDocument({ children }: { children: React.ReactNode }) {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="hover:text-ameciclo hover:underline"
+                    title="Página da Ameciclo no Telegram"
                   >
-                    Telegram ↗
+                    Telegram (página) ↗
                   </a>
                 </li>
                 <li>
