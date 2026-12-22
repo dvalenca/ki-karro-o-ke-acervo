@@ -170,6 +170,10 @@ export function hasParodyVideo(entry: CatalogEntry): boolean {
   return parodyVideoAssets(entry).length > 0
 }
 
+export function hasParodyRecording(entry: CatalogEntry): boolean {
+  return parodyAudioAssets(entry).length > 0
+}
+
 /** Divide o parâmetro `theme` (temas separados por vírgula) em lista única. */
 export function splitThemes(value?: string): string[] {
   if (!value) return []

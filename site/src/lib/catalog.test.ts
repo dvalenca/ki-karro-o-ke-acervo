@@ -8,6 +8,7 @@ import {
   getBySlug,
   getCatalog,
   getCoverAsset,
+  hasParodyRecording,
   matchesThemes,
   normalize,
   parodyAudioAssets,
@@ -234,6 +235,10 @@ describe('mídias, referências e temas', () => {
     expect(parodyAudioAssets(pedalar).map((a) => a.path)).toContain(
       'assets/gravacao-cantada.mp3',
     )
+    expect(hasParodyRecording(pedalar)).toBe(true)
+    const semGravacao = getBySlug('a-ciclofaixa')
+    if (!semGravacao) throw new Error('ficha a-ciclofaixa ausente')
+    expect(hasParodyRecording(semGravacao)).toBe(false)
     // O instrumental de referência existe na ficha-fonte como pending, mas
     // não é exportado para o catálogo público consumido pelo site.
     expect(

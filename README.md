@@ -134,7 +134,7 @@ pnpm build        # prebuild sincroniza catálogo + cópia pública dos assets
 pnpm deploy       # Cloudflare (wrangler) — requer credenciais
 ```
 
-Rotas: `/` (catálogo + busca + chips de temas multi-seleção), `/p/<slug>`
+Rotas: `/` (catálogo + busca + chips de situação, temas multi-seleção e mídia — vídeo da paródia ou paródia gravada), `/p/<slug>`
 (ficha com vídeo/gravação da paródia, música de referência, capa, arquivos do
 acervo e versões relacionadas), `/contribua` (WhatsApp, Telegram, e-mail,
 GitHub e Kary Karaokê), `/sobre` e `/sitemap.xml` (gerado dinamicamente com a

@@ -41,7 +41,7 @@ Acompanha o [PRD](./PRD.md). Status: `[ ]` não iniciado · `[~]` em andamento �
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F4-01 | Rota `/`: lista + filtros (situação, temas em chips multi-seleção on/off, com vídeo) | Agente | RF-01 | [x] chips de temas na URL (`theme=a,b`, semântica OU), filtros e estado vazio |
+| F4-01 | Rota `/`: lista + filtros (situação, temas em chips multi-seleção on/off, mídia: vídeo da paródia e/ou paródia gravada) | Agente | RF-01 | [x] chips de temas (`theme=a,b`, OU) e de mídia (`video=true`, `gravada=true`); 17 com paródia gravada; estado vazio |
 | F4-02 | Rota `/p/<slug>`: ficha completa (original, autoria, temas, descrição, situação, letra, capa) | Agente | RF-03 | [x] capa WebP no topo; temas linkam para o filtro |
 | F4-03 | Busca com normalização (fuse.js) + destaque do trecho na letra | Agente | RF-02 | [x] campo redesenhado com rótulo, botão limpar e layout consistente |
 | F4-04 | Cross-link de versões alternativas por `originalTitle` | Agente | RF-07, CA-03 | [x] |

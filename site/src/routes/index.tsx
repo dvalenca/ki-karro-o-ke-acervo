@@ -8,6 +8,7 @@ import type { LyricsStatus } from '#/lib/catalog'
 import {
   getAllThemes,
   getCatalog,
+  hasParodyRecording,
   hasParodyVideo,
   matchesThemes,
   parodyAudioAssets,
@@ -33,6 +34,8 @@ type Search = {
   /** Temas separados por vírgula (multi-seleção on/off). */
   theme?: string
   video?: boolean
+  /** Somente paródias com gravação cantada no acervo. */
+  gravada?: boolean
 }
 
 export const Route = createFileRoute('/')({
@@ -54,7 +57,9 @@ export const Route = createFileRoute('/')({
       .sort((a, b) => a.localeCompare(b, 'pt-BR'))
     const theme = themes.length > 0 ? themes.join(',') : undefined
     const video = search.video === true || search.video === 'true' ? true : undefined
-    return { q, status, theme, video }
+    const gravada =
+      search.gravada === true || search.gravada === 'true' ? true : undefined
+    return { q, status, theme, video, gravada }
   },
   component: Home,
 })
@@ -89,10 +94,13 @@ function Home() {
     if (search.status && entry.lyricsStatus !== search.status) return false
     if (!matchesThemes(entry, selectedThemes)) return false
     if (search.video && !hasParodyVideo(entry)) return false
+    if (search.gravada && !hasParodyRecording(entry)) return false
     return true
   })
 
-  const hasFilters = Boolean(query || search.status || selectedThemes.length || search.video)
+  const hasFilters = Boolean(
+    query || search.status || selectedThemes.length || search.video || search.gravada,
+  )
 
   /** Atualiza os critérios na URL, sem campos vazios. */
   function applySearch(patch: Partial<Search>) {
@@ -101,6 +109,7 @@ function Home() {
       status: search.status,
       theme: search.theme,
       video: search.video,
+      gravada: search.gravada,
       ...patch,
     }
     const next: Search = {}
@@ -108,6 +117,7 @@ function Home() {
     if (merged.status) next.status = merged.status
     if (merged.theme?.trim()) next.theme = merged.theme.trim()
     if (merged.video) next.video = true
+    if (merged.gravada) next.gravada = true
     navigate({ to: '/', search: next })
   }
 
@@ -329,12 +339,25 @@ function Home() {
                 <Video className="h-3.5 w-3.5" aria-hidden="true" />
                 Com vídeo da paródia
               </button>
-              {recordingCount > 0 ? (
-                <span className="inline-flex items-center gap-1.5 px-1 py-1.5 text-xs text-zinc-500">
-                  <Headphones className="h-3.5 w-3.5 text-ameciclo" aria-hidden="true" />
-                  {recordingCount} com paródia gravada
-                </span>
-              ) : null}
+              <button
+                type="button"
+                aria-pressed={Boolean(search.gravada)}
+                onClick={() =>
+                  applySearch({
+                    q: queryInput.trim() || undefined,
+                    gravada: search.gravada ? undefined : true,
+                  })
+                }
+                className={`inline-flex items-center gap-1.5 ${CHIP_BASE} ${
+                  search.gravada ? CHIP_ACTIVE : CHIP_IDLE
+                }`}
+              >
+                <Headphones className="h-3.5 w-3.5" aria-hidden="true" />
+                Com paródia gravada
+                {recordingCount > 0 ? (
+                  <span className="opacity-70">({recordingCount})</span>
+                ) : null}
+              </button>
             </div>
           </div>
         </div>
@@ -361,6 +384,7 @@ function Home() {
             {search.status ? ` · situação: ${STATUS_LABELS[search.status].toLowerCase()}` : ''}
             {selectedThemes.length ? ` · temas: ${selectedThemes.join(', ')}` : ''}
             {search.video ? ' · com vídeo da paródia' : ''}
+            {search.gravada ? ' · com paródia gravada' : ''}
           </p>
           <div className="grid gap-4 md:grid-cols-2">
             {filtered.map((entry) => {
