@@ -7,63 +7,63 @@ Acompanha o [PRD](./PRD.md). Status: `[ ]` não iniciado · `[~]` em andamento �
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F0-01 | Registrar decisão da karaoke-01 no painel (`registros/karaoke-01/decisao.md` → `controle.py done karaoke-01`) | Daniel | §3 | [ ] |
-| F0-02 | Iniciar a etapa no painel: `controle.py start karaoke-02` | Agente | — | [ ] |
-| F0-03 | Responder decisões abertas: visibilidade do repo, hospedagem, links de contribuição, licença/aviso, grafia | Daniel | §13 | [ ] |
+| F0-01 | Registrar decisão da karaoke-01 no painel (`registros/karaoke-01/decisao.md` → `controle.py done karaoke-01`) | Daniel | §3 | [x] 2026-12-21 |
+| F0-02 | Iniciar a etapa no painel: `controle.py start karaoke-02` | Agente | — | [x] 2026-12-21 |
+| F0-03 | Responder decisões abertas: visibilidade do repo e hospedagem decididas (público, Cloudflare); faltam links de contribuição, licença/aviso, grafia | Daniel | §13 | [~] |
 
 ## F1 · Estrutura do repositório
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F1-01 | Confirmar LICENSE e criar `.gitignore` (ignorar mídias grandes/restritas) | Agente | §9 | [ ] |
-| F1-02 | Scaffold do app em `site/` com TanStack Start + pnpm + TypeScript strict | Agente | §9 | [ ] |
-| F1-03 | Configurar lint/typecheck/format (seguir padrão `@ameciclo/web`) | Agente | §9 | [ ] |
-| F1-04 | README com fluxo de contribuição de fichas (criar `metadata.json` + rodar script) | Agente | RF-12 | [ ] |
+| F1-01 | Confirmar LICENSE e criar `.gitignore` (ignorar mídias grandes/restritas) | Agente | §9 | [x] |
+| F1-02 | Scaffold do app em `site/` com TanStack Start + pnpm + TypeScript strict | Agente | §9 | [x] TanStack Start 1.170.1 + React 19 |
+| F1-03 | Configurar lint/typecheck/format (seguir padrão `@ameciclo/web`) | Agente | §9 | [x] |
+| F1-04 | README com fluxo de contribuição de fichas (criar `metadata.json` + rodar script) | Agente | RF-12 | [x] |
 
 ## F2 · Modelo de dados
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F2-01 | Escrever `catalog.schema.json` (JSON Schema do `CatalogEntry`/`CatalogAsset`) | Agente | §6 | [ ] |
-| F2-02 | Criar ficha de exemplo `parodies/<slug>/metadata.json` | Agente | §6 | [ ] |
-| F2-03 | Script `scripts/build-catalog.mjs`: agrega fichas → `catalog.json`, valida, detecta duplicatas | Agente | §6, §7 | [ ] |
-| F2-04 | Seed de ≥ 10 fichas reais revisadas (Magrela, Não Leve a Mal, Anna Julia, Asa Branca…) | Daniel + Agente | §7, CA-06 | [ ] |
+| F2-01 | Escrever `catalog.schema.json` (JSON Schema do `CatalogEntry`/`CatalogAsset`) | Agente | §6 | [x] |
+| F2-02 | Criar ficha de exemplo `parodies/<slug>/metadata.json` | Agente | §6 | [x] 8 fichas reais |
+| F2-03 | Script `scripts/build-catalog.mjs`: agrega fichas → `catalog.json`, valida, detecta duplicatas | Agente | §6, §7 | [x] |
+| F2-04 | Seed de ≥ 10 fichas reais revisadas (Magrela, Não Leve a Mal, Anna Julia, Asa Branca…) | Daniel + Agente | §7, CA-06 | [~] 8 fichas geradas do DOCX; falta revisão final de Daniel |
 
 ## F3 · Importação do catálogo histórico
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F3-01 | Script `scripts/import-docx/`: DOCX → intermediário estruturado (título, seção, autoria, links, letra) | Agente | §7 | [ ] |
-| F3-02 | Converter o DOCX completo (~96 fichas) para revisão, sem criar fichas ainda | Agente | §7 | [ ] |
+| F3-01 | Script `scripts/import-docx/`: DOCX → intermediário estruturado (título, seção, autoria, links, letra) | Agente | §7 | [x] `parse_catalogo.py` |
+| F3-02 | Converter o DOCX completo (~96 fichas) para revisão, sem criar fichas ainda | Agente | §7 | [x] 97 fichas em `import/catalogo-2019.json` |
 | F3-03 | Revisar e aprovar fichas em lotes (contínuo); registrar pendências do DOCX na fila da karaoke-03 | Daniel | §7 | [ ] |
 
 ## F4 · Páginas do site
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F4-01 | Rota `/`: lista + filtros (situação, tema, tem vídeo) | Agente | RF-01 | [ ] |
-| F4-02 | Rota `/p/<slug>`: ficha completa (original, autoria, temas, descrição, situação, letra) | Agente | RF-03 | [ ] |
-| F4-03 | Busca com normalização (fuse.js) + destaque do trecho na letra | Agente | RF-02 | [ ] |
-| F4-04 | Cross-link de versões alternativas por `originalTitle` | Agente | RF-07, CA-03 | [ ] |
-| F4-05 | Página `/contribua` (WhatsApp/Telegram/e-mail — URLs de Daniel) | Agente | RF-08 | [ ] |
-| F4-06 | Página `/sobre` (projeto, créditos, aviso de direitos) | Agente | RF-09 | [ ] |
-| F4-07 | Embeds YouTube (youtube-nocookie), player de áudio do repo, download condicional | Agente | RF-04/05/06 | [ ] |
-| F4-08 | SEO: meta por página, OG, `sitemap.xml` | Agente | §10 | [ ] |
-| F4-09 | Acessibilidade e mobile-first (revisão manual + testes) | Agente | §10 | [ ] |
+| F4-01 | Rota `/`: lista + filtros (situação, tema, tem vídeo) | Agente | RF-01 | [x] |
+| F4-02 | Rota `/p/<slug>`: ficha completa (original, autoria, temas, descrição, situação, letra) | Agente | RF-03 | [x] |
+| F4-03 | Busca com normalização (fuse.js) + destaque do trecho na letra | Agente | RF-02 | [x] |
+| F4-04 | Cross-link de versões alternativas por `originalTitle` | Agente | RF-07, CA-03 | [x] |
+| F4-05 | Página `/contribua` (WhatsApp/Telegram/e-mail — reusou contatos do site institucional; Daniel confirma) | Agente | RF-08 | [x] |
+| F4-06 | Página `/sobre` (projeto, créditos, aviso de direitos) | Agente | RF-09 | [x] |
+| F4-07 | Embeds YouTube (youtube-nocookie), player de áudio do repo, download condicional | Agente | RF-04/05/06 | [x] |
+| F4-08 | SEO: meta por página, OG, `sitemap.xml` | Agente | §10 | [~] metas por página OK; falta sitemap |
+| F4-09 | Acessibilidade e mobile-first (revisão manual + testes) | Agente | §10 | [~] semântica básica aplicada; revisão manual pendente |
 
 ## F5 · Qualidade e testes
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F5-01 | Testes unit: validação do catálogo, busca normalizada, permissões (CA-05) | Agente | CA-05/06 | [ ] |
+| F5-01 | Testes unit: validação do catálogo, busca normalizada, permissões (CA-05) | Agente | CA-05/06 | [x] 15 testes (vitest + testing-library) |
 | F5-02 | Testes e2e (Playwright): fluxo lista → ficha → busca → contribua (CA-01/02/04) | Agente | CA-01/02/04 | [ ] |
-| F5-03 | CI: validar catálogo + lint + typecheck + testes + build | Agente | CA-07 | [ ] |
+| F5-03 | CI: validar catálogo + lint + typecheck + testes + build | Agente | CA-07 | [x] workflow criado; primeira execução depende do push ao GitHub |
 
 ## F6 · Deploy
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F6-01 | Definir hospedagem (Cloudflare × GitHub Pages) e domínio/subdomínio | Daniel | §13.2 | [ ] |
+| F6-01 | Definir hospedagem (Cloudflare × GitHub Pages) e domínio/subdomínio | Daniel | §13.2 | [x] Cloudflare decidido; domínio pendente |
 | F6-02 | Pipeline de deploy + preview por PR | Agente | §9 | [ ] |
 | F6-03 | Publicar e validar no domínio definitivo | Agente | — | [ ] |
 
@@ -71,13 +71,13 @@ Acompanha o [PRD](./PRD.md). Status: `[ ]` não iniciado · `[~]` em andamento �
 
 | ID | Tarefa | Quem | Ref. | Status |
 |---|---|---|---|---|
-| F7-01 | Relatório da karaoke-02 em `registros/karaoke-02/` (fatos, testes, pendências) | Agente | protocolo | [ ] |
-| F7-02 | Checkpoints no painel a cada subentrega; `done` com evidência dos critérios | Agente | protocolo | [ ] |
+| F7-01 | Relatório da karaoke-02 em `registros/karaoke-02/` (fatos, testes, pendências) | Agente | protocolo | [~] relatório parcial |
+| F7-02 | Checkpoints no painel a cada subentrega; `done` com evidência dos critérios | Agente | protocolo | [~] checkpoints parciais |
 
 ## F8 · Curadoria (karaoke-03, depois desta etapa)
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F8-01 | Cruzar playlist do YouTube (59 vídeos) × catálogo (~96 fichas) e identificar órfãos/duplicatas | Agente | §1 | [ ] |
+| F8-01 | Cruzar playlist do YouTube (59 vídeos) × catálogo (~97 fichas) e identificar órfãos/duplicatas | Agente | §1 | [ ] |
 | F8-02 | Medir volume dos assets (decisão Git LFS) e gerar inventário de mídias/versões | Agente | §12 | [ ] |
 | F8-03 | Fila de letras/vídeos a melhorar + checklist de upload manual (nada automático) | Agente + Daniel | §8 | [ ] |

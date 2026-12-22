@@ -223,13 +223,19 @@ Rotas do site: `/` (lista + busca), `/p/<slug>` (ficha), `/contribua`, `/sobre`.
 
 ## 13. Decisões abertas (dono: Daniel)
 
-1. **Visibilidade do repositório:** público (permite tocar/baixar direto do raw e publicar site estático; recomendado para a fase 1, contendo só mídia autorizada) ou privado (exige intermediação autenticada no backend).
-2. **Hospedagem/domínio:** Cloudflare (padrão Ameciclo) ou GitHub Pages; subdomínio próprio (ex.: `kikarrooke.ameciclo.org`) ou rota no site institucional.
-3. **Página standalone vs. rota no `ameciclo`:** o site nasce standalone neste repositório; avaliar migração para o monorepo institucional depois.
-4. **Links exatos de contribuição** (WhatsApp/Telegram/e-mail) para a página `/contribua`.
-5. **Licença/aviso de direitos** exibido em `/sobre`.
-6. **Grafia da marca:** padronizar "Ki-Karro-Okê" (o painel do plano de voo lista essa revisão como pendência).
-7. **Transferir o repositório** para a org `Ameciclo` no GitHub.
+**Decidido em 2026-12-21:**
+
+- ✅ **Visibilidade do repositório:** público (contendo apenas mídia autorizada publicamente).
+- ✅ **Hospedagem:** Cloudflare (padrão Ameciclo).
+
+**Ainda abertas:**
+
+1. **Domínio/subdomínio:** subdomínio próprio (ex.: `kikarrooke.ameciclo.org`) ou rota no site institucional.
+2. **Página standalone vs. rota no `ameciclo`:** o site nasce standalone neste repositório; avaliar migração para o monorepo institucional depois.
+3. **Links exatos de contribuição** (WhatsApp/Telegram/e-mail) para a página `/contribua`.
+4. **Licença/aviso de direitos** exibido em `/sobre`.
+5. **Grafia da marca:** padronizar "Ki-Karro-Okê" (o painel do plano de voo lista essa revisão como pendência).
+6. **Transferir o repositório** para a org `Ameciclo` no GitHub.
 
 ## 14. Referências
 

@@ -1,0 +1,28 @@
+{
+  "catalogId": "asa-branca",
+  "title": "Asa Branca",
+  "slug": "asa-branca",
+  "originalTitle": "ASA BRANCA",
+  "authors": "Bernardo Valença",
+  "lyrics": "quando olhei a terra ardendo\ntanto carro em combustão\neu pedale-ei, e o meu pedal, vai\nsó queimar arroz, feijão\neu pedale-ei, e o meu pedal, vai\nsó queimar arroz, feijão\n[Que braseiro, que fornaia\nNem um pé de prantação\nPor falta d'água perdi meu gado\nMorreu de sede meu alazão\nPor farta d'água perdi meu gado\nMorreu de sede meu alazão\nInté mesmo a asa branca\nBateu asas do sertão\nEntonce eu disse, adeus Rosinha\nGuarda contigo meu coração\nEntonce eu disse, adeus Rosinha\nGuarda contigo meu coração\nHoje longe, muitas légua\nNuma triste solidão\nEspero a chuva cair de novo\nPra mim vortar ai pro meu sertão\nEspero a chuva cair de novo\nPra mim vortar ai pro meu sertão]\nquando o tanque do teu carro\nacabar o ar da nação\neu te asseguro não tem planeta\npra tu escapar com o teu pulmão\neu te asseguro não tem planeta\npra tu escapar com o teu pulmão",
+  "description": "Paródia de Asa Branca (letra incompleta no catálogo histórico).",
+  "themes": [
+    "motorista"
+  ],
+  "lyricsStatus": "incomplete",
+  "catalogSource": {
+    "section": "incomplete"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=HO8AZPOrJqQ",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo público do canal da Ameciclo no YouTube."
+    }
+  ]
+}

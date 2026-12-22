@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dvalenca/ki-karro-o-ke-acervo/blob/main/catalog.schema.json",
+  "title": "Catálogo Ki-Karro-Okê",
+  "description": "Contrato do catalog.json agregado (gerado por scripts/build-catalog.mjs a partir de parodies/*/metadata.json).",
+  "type": "object",
+  "required": ["version", "generatedAt", "entries"],
+  "properties": {
+    "version": { "type": "integer", "const": 1 },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "entries": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/CatalogEntry" }
+    }
+  },
+  "$defs": {
+    "AssetType": {
+      "enum": [
+        "karaoke_video",
+        "sung_video",
+        "sung_audio",
+        "karaoke_audio",
+        "instrumental",
+        "original_audio",
+        "timed_lyrics",
+        "kary_project",
+        "cover",
+        "other"
+      ]
+    },
+    "Provider": { "enum": ["youtube", "github", "external"] },
+    "RightsStatus": { "enum": ["cleared", "pending", "unclear", "restricted"] },
+    "LyricsStatus": { "enum": ["complete", "incomplete", "under_review"] },
+    "Section": {
+      "enum": ["synchronized", "unsynchronized", "duplicate", "incomplete"]
+    },
+    "CatalogAsset": {
+      "type": "object",
+      "required": ["type", "provider", "allowPlayback", "allowDownload", "rightsStatus"],
+      "properties": {
+        "type": { "$ref": "#/$defs/AssetType" },
+        "provider": { "$ref": "#/$defs/Provider" },
+        "title": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
+        "path": { "type": "string", "description": "Caminho relativo no repositório (provider github)" },
+        "allowPlayback": { "type": "boolean" },
+        "allowDownload": { "type": "boolean" },
+        "rightsStatus": { "$ref": "#/$defs/RightsStatus" },
+        "notes": { "type": "string", "description": "Nota editorial/autoral (não vai ao site se sensível)" }
+      },
+      "additionalProperties": false
+    },
+    "CatalogEntry": {
+      "type": "object",
+      "required": ["catalogId", "title", "slug", "originalTitle", "lyricsStatus", "assets"],
+      "properties": {
+        "catalogId": {
+          "type": "string",
+          "description": "Identificador permanente entre Kary/GitHub/Strapi; nunca muda, mesmo se o título ou slug mudarem."
+        },
+        "title": { "type": "string" },
+        "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "originalTitle": { "type": "string" },
+        "originalArtist": { "type": "string" },
+        "originalComposers": { "type": "string" },
+        "authors": { "type": "string" },
+        "lyrics": { "type": "string" },
+        "description": { "type": "string" },
+        "themes": { "type": "array", "items": { "type": "string" } },
+        "createdDate": { "type": "string", "description": "Ano ('2013') ou data ISO quando conhecida" },
+        "lyricsStatus": { "$ref": "#/$defs/LyricsStatus" },
+        "catalogSource": {
+          "type": "object",
+          "required": ["section"],
+          "properties": {
+            "section": { "$ref": "#/$defs/Section" },
+            "page": { "type": "integer" }
+          },
+          "additionalProperties": false
+        },
+        "assets": { "type": "array", "items": { "$ref": "#/$defs/CatalogAsset" } }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "catalogId": "magrela",
+  "title": "Magrela",
+  "slug": "magrela",
+  "originalTitle": "AQUARELA",
+  "authors": "Bernardo Valença",
+  "lyrics": "Eu andava a pé\nhoje ando só de bicicleta\ne com um ou dois meses\neu vou me tornar um atleta\nando em frente e corro\no guidão me ajuda na curva\ntem uma nuvem formando\nesqueci de trazer guarda-chuva\nSe um pinguinho somente cair\nna aba do meu chapéu\nacelero na rua fugindo\nda nuvem no desabar do céu\npedalando tá virando um dilúvio\ne o azul que o dia esbanjava hoje cedo\nacinzentou\neu e minha magrela sigo assim andando\nsem se cansar de norte a sul\nEntre as nuvens vem surgindo\num forte trovão pra anunciar\nQue na volta vai caindo\nessa chuva pra nos molhar\nbasta imaginar que o Recife é lindo\ne colorido e quando chover\npode alagar\nEu andava a pé\nHoje a vida é bem mais divertida\nMe preocupo bem menos\nparece que eu tenho mais vida\nDe um bairro pro outro\nConsigo passar num segundo\nGiro o eixo do garfo\ndesviando os buracos do mundo\nO destino me guia\nNo trânsito eu passo e costuro\nE ali logo em frente à esperar\nPela gente o futuro está\nE o futuro é uma ciclovia\npronta pra pedalar\nNão tem carro nem fumaça\nNem tem moto pra tropelar\nSem pedir licença\nMuda nossa vida\nE Depois convida\nA rir ou chorar\nNessa estrada não nos cabe\nConhecer ou ver o que virá\nO fim dela ninguém sabe\nBem ao certo onde vai dar\nVamos todos\nNuma linda passarela\nDe uma magrela que um dia enfim\nPode alagar\nEu andava a pé\nhoje ando só de bicicleta\nPode alagar\nGiro o eixo do garfo\ndesviando os buracos do mundo\nPode alagar\nO destino me guia\nNo trânsito eu passo e costuro\nE pode alagar",
+  "description": "Paródia de Aquarela: andar de bicicleta e se molhar na cidade.",
+  "themes": [
+    "chuva"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=E4ziz_Xpjjo",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo público do canal da Ameciclo no YouTube."
+    }
+  ]
+}

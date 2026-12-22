@@ -1,0 +1,29 @@
+{
+  "catalogId": "apesar-de-voce-lado-a",
+  "title": "Apesar de Você — Lado A",
+  "slug": "apesar-de-voce-lado-a",
+  "originalTitle": "APESAR DE VOCÊ",
+  "authors": "André Valença",
+  "lyrics": "Amanhã vai ser outro dia\nAmanhã vai ser outro dia\nHoje, aquele que anda\nTopou, tá ferrado\nCalçada do cão, cão\nAi, é preciso ter manha,\nFugir de buraco\nOlhando pro chão, viu\nVocê que tá todo enrolado\nNão pode passear\nsem levar tropeção\nVocê que tá bem chateado,\ntá na hora de eu te dar uma sugestão\nUm pedal e você\nÉ o que há de ser todo dia\nEu garanto a você,\npior não pode ser\nQue esperar travessia\nO asfalto é ruim\nMas também né assim a calçada\nImagina esse ano\nVocê pedalando sem parar\nTanto busão sem assento,\nsem chegar à tempo\nE você tá duro. Duro!\nTodo esse amor coletivo\nMas não tem motivo\nPra tanto esconjuro\nVocê já pagou a despesa\nMas não tem a destreza\nPra se amorcegar\nVocê pode juntar um trocado\nPruma bike descolada\nE se amostrar\nUm pedal e você\nÉ o que há de ser\nTodo dia\nCê ainda vai ver\nSua coxa crescer\nComo sempre queria\nVocê pode frevar\nE nem vai se importar,\nnem vai pedir clemência\nVocê vai contrair\nSem doer, sem sentir\nPode crer que compensa\nUm pedal e você\nÉ o que há de ser todo dia\nNão preciso dizer\nCarro é demodé\nÉ uma porcaria\nEle vai degradar\na cidade, teu ar, de repente\nImpunemente\nE do jeito que está\nNão tem IPVA\nQue ainda aguente\nUm pedal e você\nÉ o que há de ser todo dia\nCê vai ser pontual, etc e tal\nLa, laiá, la laiá, la laiá……\nMais sucessos em:\nki-karro-o-ke.ameciclo.org",
+  "description": "Paródia de Apesar de Você, lado A.",
+  "themes": [
+    "cidade",
+    "motorista"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=o_KBe_iM8DA",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo público do canal da Ameciclo no YouTube."
+    }
+  ]
+}

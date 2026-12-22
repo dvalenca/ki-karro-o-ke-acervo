@@ -1,0 +1,28 @@
+{
+  "catalogId": "atropelado",
+  "title": "Atropelado",
+  "slug": "atropelado",
+  "originalTitle": "AGALOPADO",
+  "authors": "Daniel Valença e Gaia Lourenço",
+  "lyrics": "Vai pro canto me gritou um canalha\nDirigindo com toda a prepotência\nDesprezando, fiz  gesto de irreverência\nÉ esse seu veículo que me atrapalha\nSigo o sol, na minha bici a batalha\nVou na sombra do sol do meio dia\nTempestade eu transformo em calmaria\nVisto a capa e desvio dessas calhas\nPedalar sem cair nessas suas vias\nGargalhando e sorrindo de agonia\nSe seu carro eu quebrar, não se espante\nA minha paz e minha vida não tem preço\nCarrocrata que vive o desengano\nE a tristeza infinita desconheço\nDou um pinote esperto empinante\nDescobri que os bueiros são mortais\nEntre carros, calçadas e sinais\nNão sou pedra no meio do caminho\nViro a bici no corredor sozinho\nDeixo o engarrafamento para trás",
+  "description": "Paródia de Agalopado: a batalha de pedalar entre os carros.",
+  "themes": [
+    "motorista"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=t11SQ_oOL9g",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo público do canal da Ameciclo no YouTube."
+    }
+  ]
+}

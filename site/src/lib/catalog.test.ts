@@ -1,0 +1,126 @@
+import { describe, expect, it } from 'vitest'
+
+import type { CatalogEntry } from './catalog'
+import {
+  downloadableAssets,
+  getBySlug,
+  normalize,
+  playableAssets,
+  relatedEntries,
+  searchCatalog,
+  snippetSegments,
+  youtubeId,
+} from './catalog'
+
+function fakeEntry(overrides: Partial<CatalogEntry> = {}): CatalogEntry {
+  return {
+    catalogId: 'fake',
+    title: 'Fake',
+    slug: 'fake',
+    originalTitle: 'Original Fake',
+    lyrics: 'letra de teste',
+    lyricsStatus: 'complete',
+    assets: [],
+    ...overrides,
+  }
+}
+
+describe('normalize', () => {
+  it('remove acentos e normaliza caixa/espaços', () => {
+    expect(normalize('Ciclovia')).toBe('ciclovia')
+    expect(normalize('Não Leve a Mal')).toBe('nao leve a mal')
+    expect(normalize('  Muitos    espaços  ')).toBe('muitos espacos')
+  })
+})
+
+describe('busca', () => {
+  it('encontra por trecho da letra (com acentos diferentes)', () => {
+    const results = searchCatalog('vai lá pra ciclovia')
+    const slugs = results.map((r) => r.entry.slug)
+    expect(slugs).toContain('anna-julia')
+  })
+
+  it('encontra por título com acento omitido', () => {
+    const results = searchCatalog('nao leve a mal')
+    expect(results.map((r) => r.entry.slug)).toContain('nao-leve-a-mal')
+  })
+
+  it('gera trecho da letra com o termo marcado', () => {
+    const results = searchCatalog('ciclovia')
+    const anna = results.find((r) => r.entry.slug === 'anna-julia')
+    expect(anna).toBeDefined()
+    const marked = anna!.lyricsSegments.filter((s) => s.match).map((s) => s.text)
+    expect(marked.some((t) => t.toLowerCase().includes('ciclovia'))).toBe(true)
+  })
+})
+
+describe('versões alternativas', () => {
+  it('relaciona fichas com a mesma música original', () => {
+    const magrela = getBySlug('magrela')
+    if (!magrela) throw new Error('ficha magrela ausente no catálogo')
+    const related = relatedEntries(magrela)
+    expect(related.map((r) => r.slug)).toContain('magrela-versao-2')
+  })
+
+  it('relaciona os dois lados de Apesar de Você', () => {
+    const ladoA = getBySlug('apesar-de-voce-lado-a')
+    if (!ladoA) throw new Error('ficha apesar-de-voce-lado-a ausente')
+    expect(relatedEntries(ladoA).map((r) => r.slug)).toContain(
+      'apesar-de-voce-lado-b',
+    )
+  })
+})
+
+describe('permissões de mídia', () => {
+  it('só expõe assets com rightsStatus cleared e allowPlayback', () => {
+    const entry = fakeEntry({
+      assets: [
+        { type: 'sung_audio', provider: 'github', url: 'https://x/ok.mp3', allowPlayback: true, allowDownload: false, rightsStatus: 'cleared' },
+        { type: 'instrumental', provider: 'github', url: 'https://x/pending.mp3', allowPlayback: true, allowDownload: false, rightsStatus: 'pending' },
+        { type: 'sung_audio', provider: 'github', url: 'https://x/no-play.mp3', allowPlayback: false, allowDownload: false, rightsStatus: 'cleared' },
+        { type: 'original_audio', provider: 'github', url: 'https://x/restrito.mp3', allowPlayback: true, allowDownload: false, rightsStatus: 'restricted' },
+      ],
+    })
+    const playable = playableAssets(entry)
+    expect(playable).toHaveLength(1)
+    expect(playable[0].url).toBe('https://x/ok.mp3')
+  })
+
+  it('download exige allowDownload + cleared + allowPlayback', () => {
+    const entry = fakeEntry({
+      assets: [
+        { type: 'sung_audio', provider: 'github', url: 'https://x/a.mp3', allowPlayback: true, allowDownload: true, rightsStatus: 'cleared' },
+        { type: 'sung_audio', provider: 'github', url: 'https://x/b.mp3', allowPlayback: true, allowDownload: true, rightsStatus: 'pending' },
+        { type: 'sung_audio', provider: 'github', url: 'https://x/c.mp3', allowPlayback: true, allowDownload: false, rightsStatus: 'cleared' },
+      ],
+    })
+    const downloads = downloadableAssets(entry)
+    expect(downloads).toHaveLength(1)
+    expect(downloads[0].url).toBe('https://x/a.mp3')
+  })
+
+  it('asset restricted nunca aparece em playable ou downloadable', () => {
+    const entry = fakeEntry({
+      assets: [
+        { type: 'karaoke_video', provider: 'youtube', url: 'https://www.youtube.com/watch?v=abc12345678', allowPlayback: true, allowDownload: false, rightsStatus: 'restricted' },
+      ],
+    })
+    expect(playableAssets(entry)).toHaveLength(0)
+    expect(downloadableAssets(entry)).toHaveLength(0)
+  })
+})
+
+describe('utilitários', () => {
+  it('extrai o id do YouTube de urls watch e youtu.be', () => {
+    expect(youtubeId('https://www.youtube.com/watch?v=E4ziz_Xpjjo')).toBe(
+      'E4ziz_Xpjjo',
+    )
+    expect(youtubeId('https://youtu.be/E4ziz_Xpjjo?t=30')).toBe('E4ziz_Xpjjo')
+    expect(youtubeId('https://example.com')).toBeUndefined()
+  })
+
+  it('snippet marca os trechos encontrados', () => {
+    const segs = snippetSegments('abc ciclo rua def', [[4, 8]])
+    expect(segs.some((s) => s.match && s.text === 'ciclo')).toBe(true)
+  })
+})

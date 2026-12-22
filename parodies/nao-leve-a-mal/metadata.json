@@ -1,0 +1,29 @@
+{
+  "catalogId": "nao-leve-a-mal",
+  "title": "Não Leve a Mal",
+  "slug": "nao-leve-a-mal",
+  "originalTitle": "Bella Ciao",
+  "authors": "Composição coletiva — GT Ciclopreto: Anderson Vieira, Barbara Barbosa, Thuanne Teixeira e Yanca Lima",
+  "lyrics": "Vinha de boa\nDevagarinho\nTu me trancou, me trancou e eu fui pro chão\nNão me atropele\nNão me dê fino,\nQue eu só quero pedalar\nMe deu um fino,\nPassou tão perto\nQue eu caí, eu caí, eu caí no chão\nE o miserávi\nTeve nem coragem\nDe me estender a mão\nOlhou meus dreads\nOlhou meu black\nE me chamou, me chamou, “oh, seu marginal”\nMas seu racista\nDeixe de pala\nPare já de buzinar\nÔh motorista, branku racista\nNão leve a mal, leve a mal, leve a mal mal mal\nEu sou ciclista, também trabalho e eu não quero morrer não\nMinha família\nTá me esperando,\nCom muito amor, muito amor, muito amor por mim\nMinha família\nTá me esperando\nPor favor, me deixe partir\nO que eu preciso\nÉ de respeito\nDo meu espaço na via eu não abro mão\nTu tem seguro\nPega tua lata\nLeva teu racismo daqui!\nTu tem seguro\nPega tua lata\nLeva teu racismo daqui!",
+  "description": "Paródia de Bella Ciao sobre finos e quedas no trânsito.",
+  "themes": [
+    "motorista",
+    "segurança"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Xm-hdblSa9EE",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo público do canal da Ameciclo no YouTube."
+    }
+  ]
+}
