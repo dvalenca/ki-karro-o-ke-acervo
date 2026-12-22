@@ -171,6 +171,16 @@ function RootDocument({ children }: { children: React.ReactNode }) {
                     YouTube ↗
                   </a>
                 </li>
+                <li>
+                  <a
+                    href="https://github.com/dvalenca/ki-karro-o-ke-acervo"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-ameciclo hover:underline"
+                  >
+                    GitHub do acervo ↗
+                  </a>
+                </li>
               </ul>
             </div>
           </div>

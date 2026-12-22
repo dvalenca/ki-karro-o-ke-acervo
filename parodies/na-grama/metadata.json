@@ -16,12 +16,42 @@
     {
       "type": "karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
+      "title": "Telegrama Na grama   Ki karro o kê?   O karaokê da Ameciclo",
+      "url": "https://www.youtube.com/watch?v=wjupXKoAGrI",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "cover",
+      "provider": "github",
+      "title": "Capa da paródia",
+      "path": "assets/cover.webp",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Capa recebida no acervo de assets (2023); otimizada em WebP."
+    },
+    {
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "type": "reference_karaoke_video",
+      "provider": "youtube",
+      "title": "Karaokê da referência (YouTube)",
       "url": "https://www.youtube.com/watch?v=XFXUxMC3Qd8",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Karaokê da referência: \"Zeca Baleiro -   Telegrama karaoke\" — Willians Castro (verificado via YouTube em 2026-12-21)."
     }
   ]
 }

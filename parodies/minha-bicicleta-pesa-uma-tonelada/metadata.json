@@ -12,5 +12,26 @@
   "catalogSource": {
     "section": "unsynchronized"
   },
-  "assets": []
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Meu Maracatu Pesa Uma Tonelada - Ki karro o kê? O karaokê da Ameciclo",
+      "url": "https://www.youtube.com/watch?v=nP2v8WP-glw",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "sung_audio",
+      "provider": "github",
+      "title": "Paródia gravada (MP3)",
+      "path": "assets/gravacao-cantada.mp3",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia_Minha_bicicleta_pesa_uma_tonelada_Zerbinato_e_Rafael_Cavalcanti.mp3"
+    }
+  ]
 }

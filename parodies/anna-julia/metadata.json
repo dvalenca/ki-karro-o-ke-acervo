@@ -13,5 +13,16 @@
   "catalogSource": {
     "section": "synchronized"
   },
-  "assets": []
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Sai da Rua (Anna Julia) - Ki Karro Okê?",
+      "url": "https://www.youtube.com/watch?v=jR61WE_KhZc",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    }
+  ]
 }

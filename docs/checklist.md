@@ -27,7 +27,7 @@ Acompanha o [PRD](./PRD.md). Status: `[ ]` não iniciado · `[~]` em andamento �
 | F2-01 | Escrever `catalog.schema.json` (JSON Schema do `CatalogEntry`/`CatalogAsset`) | Agente | §6 | [x] |
 | F2-02 | Criar ficha de exemplo `parodies/<slug>/metadata.json` | Agente | §6 | [x] 8 fichas reais |
 | F2-03 | Script `scripts/build-catalog.mjs`: agrega fichas → `catalog.json`, valida, detecta duplicatas | Agente | §6, §7 | [x] |
-| F2-04 | Seed de ≥ 10 fichas reais revisadas (Magrela, Não Leve a Mal, Anna Julia, Asa Branca…) | Daniel + Agente | §7, CA-06 | [~] 8 fichas do seed preservadas + 89 geradas do DOCX; falta revisão final de Daniel |
+| F2-04 | Seed de ≥ 10 fichas reais revisadas (Magrela, Não Leve a Mal, Anna Julia, Asa Branca…) | Daniel + Agente | §7, CA-06 | [~] 100 fichas (8 seed + 89 DOCX + 3 novas de assets); falta revisão final de Daniel |
 
 ## F3 · Importação do catálogo histórico
 
@@ -41,22 +41,23 @@ Acompanha o [PRD](./PRD.md). Status: `[ ]` não iniciado · `[~]` em andamento �
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F4-01 | Rota `/`: lista + filtros (situação, tema, tem vídeo) | Agente | RF-01 | [x] |
-| F4-02 | Rota `/p/<slug>`: ficha completa (original, autoria, temas, descrição, situação, letra) | Agente | RF-03 | [x] |
-| F4-03 | Busca com normalização (fuse.js) + destaque do trecho na letra | Agente | RF-02 | [x] |
+| F4-01 | Rota `/`: lista + filtros (situação, temas em chips multi-seleção on/off, com vídeo) | Agente | RF-01 | [x] chips de temas na URL (`theme=a,b`, semântica OU), filtros e estado vazio |
+| F4-02 | Rota `/p/<slug>`: ficha completa (original, autoria, temas, descrição, situação, letra, capa) | Agente | RF-03 | [x] capa WebP no topo; temas linkam para o filtro |
+| F4-03 | Busca com normalização (fuse.js) + destaque do trecho na letra | Agente | RF-02 | [x] campo redesenhado com rótulo, botão limpar e layout consistente |
 | F4-04 | Cross-link de versões alternativas por `originalTitle` | Agente | RF-07, CA-03 | [x] |
-| F4-05 | Página `/contribua` (WhatsApp/Telegram/e-mail — reusou contatos do site institucional; Daniel confirma) | Agente | RF-08 | [x] |
+| F4-05 | Página `/contribua` (WhatsApp/Telegram/e-mail + GitHub + Kary Karaokê, com instruções de PR/fichas e importação do acervo) | Agente | RF-08 | [x] 5 canais; links para issues/PR e README; Daniel confirma URLs |
 | F4-06 | Página `/sobre` (projeto, créditos, aviso de direitos) | Agente | RF-09 | [x] |
-| F4-07 | Embeds YouTube (youtube-nocookie), player de áudio do repo, download condicional | Agente | RF-04/05/06 | [x] |
-| F4-08 | SEO: meta por página, OG, `sitemap.xml` | Agente | §10 | [x] metas por página + `/sitemap.xml` dinâmico (100 URLs) |
-| F4-09 | Acessibilidade e mobile-first (revisão manual + testes) | Agente | §10 | [x] skip link, `aria-current`, foco visível, overflow mobile 390px OK |
+| F4-07 | Embeds YouTube (youtube-nocookie), player de áudio do repo, download condicional | Agente | RF-04/05/06 | [x] vídeo da paródia, áudio `sung_audio`, LRC/Kary com download; links de referência separados |
+| F4-08 | SEO: meta por página, OG, `sitemap.xml` | Agente | §10 | [x] metas por página + `/sitemap.xml` dinâmico (103 URLs) |
+| F4-09 | Acessibilidade e mobile-first (revisão manual + testes) | Agente | §10 | [x] skip link, `aria-current`, foco visível, cards inteiros clicáveis, overflow mobile 390px OK |
+| F4-10 | Feedback: diferenciar links da paródia × referência × karaokê da referência; card inteiro clicável | Agente | RF-01/03 | [x] 26 links de karaokê da referência + 6 de música original; 19 indisponíveis ocultos; 59 vídeos da playlist como `karaoke_video` |
 
 ## F5 · Qualidade e testes
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F5-01 | Testes unit: validação do catálogo, busca normalizada, permissões (CA-05) | Agente | CA-05/06 | [x] 21 testes (vitest + testing-library) |
-| F5-02 | Testes e2e (Playwright): fluxo lista → ficha → busca → contribua (CA-01/02/04) | Agente | CA-01/02/04 | [x] fluxo verificado com Playwright em 2026-12-21 (sem script versionado/CI) |
+| F5-01 | Testes unit: validação do catálogo, busca normalizada, permissões (CA-05), tipos de mídia/links e temas | Agente | CA-05/06 | [x] 30 testes (vitest + testing-library) |
+| F5-02 | Testes e2e (Playwright): fluxo lista → ficha → busca → temas → card → contribua (CA-01/02/04) | Agente | CA-01/02/04 | [x] fluxo verificado com Playwright em 2026-12-21 (sem script versionado/CI) |
 | F5-03 | CI: validar catálogo + lint + typecheck + testes + build | Agente | CA-07 | [x] workflow criado; primeira execução depende do push ao GitHub |
 
 ## F6 · Deploy
@@ -78,6 +79,7 @@ Acompanha o [PRD](./PRD.md). Status: `[ ]` não iniciado · `[~]` em andamento �
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F8-01 | Cruzar playlist do YouTube (59 vídeos) × catálogo (~97 fichas) e identificar órfãos/duplicatas | Agente | §1 | [x] 56 vídeos → 53 fichas; 3 órfãos; 3 fichas com 2 gravações; 44 fichas sem vídeo |
-| F8-02 | Medir volume dos assets (decisão Git LFS) e gerar inventário de mídias/versões | Agente | §12 | [x] 59/59 baixados (0,94 GiB); `docs/inventario-midias.json`; `midias/` fora do Git |
-| F8-03 | Fila de letras/vídeos a melhorar + checklist de upload manual (nada automático) | Agente + Daniel | §8 | [ ] |
+| F8-01 | Cruzar playlist do YouTube (59 vídeos) × catálogo (100 fichas) e identificar órfãos/duplicatas | Agente | §1 | [x] 59 vídeos → 56 fichas (0 órfãos; 3 fichas novas criadas); 3 fichas com 2 gravações; 44 fichas sem vídeo |
+| F8-02 | Medir volume dos assets (decisão Git LFS) e gerar inventário de mídias/versões | Agente | §12 | [x] 59/59 baixados (0,94 GiB) + 2 pastas de assets (668 MB brutos); `docs/inventario-midias.json` e `docs/inventario-assets.json`; pastas brutas fora do Git |
+| F8-03 | Fila de letras/vídeos a melhorar + checklist de upload manual (nada automático) | Agente + Daniel | §8 | [~] 19 links históricos indisponíveis mapeados; 26 links de karaokê/playback e 6 de referência verificados; revisão editorial pendente |
+| F8-04 | Categorizar assets recebidos (capas, letras MD, `.kleproj`, karaokês/instrumentais, 17 gravadas) e inserir nas fichas | Agente | §6/§8 | [x] 24 capas WebP, 18 `.kary` + LRC, 17 `sung_audio` públicos; 64 áudios de referência pendentes locais |

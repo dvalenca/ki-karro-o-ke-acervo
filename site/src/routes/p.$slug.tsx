@@ -1,9 +1,16 @@
 import { createFileRoute, Link, notFound } from '@tanstack/react-router'
 import { Music2, Users } from 'lucide-react'
 
-import { PlayableAssets } from '#/components/PlayableAssets'
+import { AcervoFiles, ParodyMedia, ReferenceMedia } from '#/components/PlayableAssets'
 import { StatusBadge } from '#/components/StatusBadge'
-import { getBySlug, relatedEntries } from '#/lib/catalog'
+import {
+  acervoFileAssets,
+  assetUrl,
+  getBySlug,
+  getCoverAsset,
+  referenceAssets,
+  relatedEntries,
+} from '#/lib/catalog'
 
 export const Route = createFileRoute('/p/$slug')({
   beforeLoad: ({ params }) => {
@@ -49,10 +56,14 @@ function ParodyPage() {
   if (!entry) return null
 
   const related = relatedEntries(entry)
+  const cover = getCoverAsset(entry)
+  const coverUrl = cover ? assetUrl(entry, cover) : undefined
+  const hasReference = referenceAssets(entry).length > 0
+  const hasFiles = acervoFileAssets(entry).length > 0
 
   return (
     <article className="flex flex-col gap-6">
-      <header className="flex flex-col gap-2">
+      <header className="flex flex-col gap-3">
         <nav aria-label="Trilha" className="text-sm text-zinc-500">
           <Link to="/" className="text-ameciclo hover:underline">
             Catálogo
@@ -60,36 +71,52 @@ function ParodyPage() {
           <span aria-hidden="true"> / </span>
           <span>{entry.title}</span>
         </nav>
-        <div className="flex flex-wrap items-center gap-3">
-          <h1 className="text-3xl font-bold text-ameciclo-dark">{entry.title}</h1>
-          <StatusBadge status={entry.lyricsStatus} />
+
+        <div className="grid gap-5 md:grid-cols-[minmax(0,1fr)_20rem] md:items-start">
+          <div className="flex flex-col gap-2">
+            <div className="flex flex-wrap items-center gap-3">
+              <h1 className="text-3xl font-bold text-ameciclo-dark">{entry.title}</h1>
+              <StatusBadge status={entry.lyricsStatus} />
+            </div>
+            <p className="text-zinc-600">
+              <Music2 className="mr-1 inline h-4 w-4" aria-hidden="true" />
+              Música original: <strong>{entry.originalTitle}</strong>
+              {entry.originalArtist ? ` · ${entry.originalArtist}` : ''}
+            </p>
+            {entry.authors ? (
+              <p className="text-sm text-zinc-600">
+                <Users className="mr-1 inline h-4 w-4" aria-hidden="true" />
+                {entry.authors}
+              </p>
+            ) : null}
+            {entry.themes && entry.themes.length > 0 ? (
+              <ul className="flex flex-wrap gap-1.5" aria-label="Temas">
+                {entry.themes.map((theme) => (
+                  <li key={theme}>
+                    <Link
+                      to="/"
+                      search={{ theme }}
+                      className="inline-block rounded-full border border-zinc-200 bg-zinc-50 px-2 py-0.5 text-xs capitalize text-zinc-600 transition hover:border-ameciclo hover:text-ameciclo-dark"
+                    >
+                      {theme}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+            {entry.description ? (
+              <p className="max-w-prose text-sm text-zinc-600">{entry.description}</p>
+            ) : null}
+          </div>
+
+          {coverUrl ? (
+            <img
+              src={coverUrl}
+              alt={`Capa da paródia ${entry.title}`}
+              className="aspect-video w-full rounded-xl border border-zinc-200 bg-ameciclo-light object-cover shadow-xs"
+            />
+          ) : null}
         </div>
-        <p className="text-zinc-600">
-          <Music2 className="mr-1 inline h-4 w-4" aria-hidden="true" />
-          Música original: <strong>{entry.originalTitle}</strong>
-          {entry.originalArtist ? ` · ${entry.originalArtist}` : ''}
-        </p>
-        {entry.authors ? (
-          <p className="text-sm text-zinc-600">
-            <Users className="mr-1 inline h-4 w-4" aria-hidden="true" />
-            {entry.authors}
-          </p>
-        ) : null}
-        {entry.themes && entry.themes.length > 0 ? (
-          <ul className="flex flex-wrap gap-1" aria-label="Temas">
-            {entry.themes.map((theme) => (
-              <li
-                key={theme}
-                className="rounded-full border border-zinc-200 bg-zinc-50 px-2 py-0.5 text-xs text-zinc-600"
-              >
-                {theme}
-              </li>
-            ))}
-          </ul>
-        ) : null}
-        {entry.description ? (
-          <p className="max-w-prose text-sm text-zinc-600">{entry.description}</p>
-        ) : null}
       </header>
 
       <section aria-labelledby="letra-titulo" className="flex flex-col gap-2">
@@ -105,12 +132,41 @@ function ParodyPage() {
         )}
       </section>
 
-      <section aria-labelledby="midias-titulo" className="flex flex-col gap-2">
+      <section aria-labelledby="midias-titulo" className="flex flex-col gap-3">
         <h2 id="midias-titulo" className="text-xl font-semibold text-zinc-900">
-          Mídias
+          Vídeo e gravação da paródia
         </h2>
-        <PlayableAssets entry={entry} />
+        <ParodyMedia entry={entry} />
       </section>
+
+      {hasReference ? (
+        <section aria-labelledby="referencia-titulo" className="flex flex-col gap-3">
+          <div>
+            <h2 id="referencia-titulo" className="text-xl font-semibold text-zinc-900">
+              Música de referência
+            </h2>
+            <p className="mt-1 text-sm text-zinc-500">
+              Links para a música original que inspirou a paródia e, quando
+              disponível, para a versão karaokê/playback da referência.
+            </p>
+          </div>
+          <ReferenceMedia entry={entry} />
+        </section>
+      ) : null}
+
+      {hasFiles ? (
+        <section aria-labelledby="arquivos-titulo" className="flex flex-col gap-3">
+          <div>
+            <h2 id="arquivos-titulo" className="text-xl font-semibold text-zinc-900">
+              Arquivos do acervo
+            </h2>
+            <p className="mt-1 text-sm text-zinc-500">
+              Baixe a letra sincronizada (LRC) ou o projeto para abrir no editor Kary.
+            </p>
+          </div>
+          <AcervoFiles entry={entry} />
+        </section>
+      ) : null}
 
       {related.length > 0 ? (
         <section aria-labelledby="versoes-titulo" className="flex flex-col gap-2">

@@ -11,5 +11,16 @@
   "catalogSource": {
     "section": "duplicate"
   },
-  "assets": []
+  "assets": [
+    {
+      "type": "cover",
+      "provider": "github",
+      "title": "Capa da paródia",
+      "path": "assets/cover.webp",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Capa recebida no acervo de assets (2023); otimizada em WebP."
+    }
+  ]
 }

@@ -13,14 +13,14 @@
   },
   "assets": [
     {
-      "type": "karaoke_video",
+      "type": "other",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
+      "title": "Link histórico do catálogo (indisponível)",
       "url": "https://www.youtube.com/watch?v=Vbtz9-oOD2c",
-      "allowPlayback": true,
+      "allowPlayback": false,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Link do catálogo histórico (2019); verificação em 2026-12-21 não encontrou o vídeo (HTTP Error 403: Forbidden)."
     }
   ]
 }

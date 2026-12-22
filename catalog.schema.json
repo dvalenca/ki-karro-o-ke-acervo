@@ -22,6 +22,8 @@
         "karaoke_audio",
         "instrumental",
         "original_audio",
+        "reference_video",
+        "reference_karaoke_video",
         "timed_lyrics",
         "kary_project",
         "cover",

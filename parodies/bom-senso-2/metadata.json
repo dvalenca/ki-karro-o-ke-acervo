@@ -14,5 +14,16 @@
   "catalogSource": {
     "section": "incomplete"
   },
-  "assets": []
+  "assets": [
+    {
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    }
+  ]
 }

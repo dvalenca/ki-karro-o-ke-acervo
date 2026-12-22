@@ -2,14 +2,22 @@ import { describe, expect, it } from 'vitest'
 
 import type { CatalogEntry } from './catalog'
 import {
+  acervoFileAssets,
+  assetUrl,
   downloadableAssets,
   getBySlug,
   getCatalog,
+  getCoverAsset,
+  matchesThemes,
   normalize,
+  parodyAudioAssets,
+  parodyVideoAssets,
   playableAssets,
+  referenceAssets,
   relatedEntries,
   searchCatalog,
   snippetSegments,
+  splitThemes,
   youtubeId,
 } from './catalog'
 
@@ -112,12 +120,23 @@ describe('permissões de mídia', () => {
 })
 
 describe('catálogo importado do DOCX', () => {
-  it('mantém 97 fichas com slugs/ids únicos e letras preenchidas', () => {
+  it('mantém 100 fichas com slugs/ids únicos e letras preenchidas', () => {
     const entries = getCatalog()
-    expect(entries).toHaveLength(97)
-    expect(new Set(entries.map((e) => e.slug)).size).toBe(97)
-    expect(new Set(entries.map((e) => e.catalogId)).size).toBe(97)
+    expect(entries).toHaveLength(100)
+    expect(new Set(entries.map((e) => e.slug)).size).toBe(100)
+    expect(new Set(entries.map((e) => e.catalogId)).size).toBe(100)
     expect(entries.every((e) => (e.lyrics ?? '').trim().length > 0)).toBe(true)
+  })
+
+  it('inclui as três paródias novas que vieram dos assets/playlist', () => {
+    for (const slug of ['pedalar', 'dopamina', 'cai-na-vala']) {
+      const entry = getBySlug(slug)
+      expect(entry, slug).toBeDefined()
+      expect((entry?.lyrics ?? '').trim().length).toBeGreaterThan(0)
+    }
+    expect(getBySlug('pedalar')?.originalTitle).toBe('ESTRELAR')
+    expect(getBySlug('dopamina')?.originalTitle).toBe('EU AMO VOCÊ')
+    expect(getBySlug('cai-na-vala')?.originalTitle).toBe('DORMI NA PRAÇA')
   })
 
   it('separa as letras sem vazar títulos de seção ou o manual do DOCX', () => {
@@ -161,6 +180,73 @@ describe('catálogo importado do DOCX', () => {
     expect(getBySlug('a-rua-e-reta')?.title).toBe('A Rua É Reta')
     expect(getBySlug('a-rua-e-reta')?.authors).toBe('Camilalalá')
     expect(getBySlug('e-me-de-motivos')?.title).toBe('É')
+  })
+})
+
+describe('mídias, referências e temas', () => {
+  it('separa o vídeo da paródia dos links da música de referência', () => {
+    const magrela = getBySlug('magrela')
+    if (!magrela) throw new Error('ficha magrela ausente')
+    expect(parodyVideoAssets(magrela).length).toBeGreaterThan(0)
+    expect(referenceAssets(magrela).map((a) => a.type)).toContain(
+      'reference_karaoke_video',
+    )
+    expect(referenceAssets(magrela).some((a) => a.type === 'karaoke_video')).toBe(
+      false,
+    )
+    const atropelado = getBySlug('atropelado')
+    if (!atropelado) throw new Error('ficha atropelado ausente')
+    expect(referenceAssets(atropelado).map((a) => a.type)).toContain('reference_video')
+  })
+
+  it('diferencia o karaokê da referência do vídeo da paródia', () => {
+    const magrela = getBySlug('magrela')
+    if (!magrela) throw new Error('ficha magrela ausente')
+    expect(referenceAssets(magrela).some((a) => a.type === 'reference_karaoke_video')).toBe(
+      true,
+    )
+    expect(parodyVideoAssets(magrela).some((a) => a.url?.includes('o0MVQEoFUrw'))).toBe(
+      true,
+    )
+  })
+
+  it('não exibe links históricos indisponíveis', () => {
+    const moda = getBySlug('moda-so-de-burgues')
+    if (!moda) throw new Error('ficha moda-so-de-burgues ausente')
+    expect(referenceAssets(moda)).toEqual([])
+  })
+
+  it('publica capa WebP, letra LRC e projeto do Kary com URLs locais', () => {
+    const atropelado = getBySlug('atropelado')
+    if (!atropelado) throw new Error('ficha atropelado ausente')
+    const cover = getCoverAsset(atropelado)
+    expect(cover).toBeDefined()
+    expect(assetUrl(atropelado, cover!)).toBe('/parodies/atropelado/assets/cover.webp')
+    expect(acervoFileAssets(atropelado).map((a) => a.type)).toEqual(
+      expect.arrayContaining(['timed_lyrics', 'kary_project']),
+    )
+  })
+
+  it('reproduz gravações cantadas públicas e não expõe áudios pendentes', () => {
+    const pedalar = getBySlug('pedalar')
+    const atropelado = getBySlug('atropelado')
+    if (!pedalar || !atropelado) throw new Error('fichas ausentes')
+    expect(parodyAudioAssets(pedalar).map((a) => a.path)).toContain(
+      'assets/gravacao-cantada.mp3',
+    )
+    // O instrumental de referência existe na ficha-fonte como pending, mas
+    // não é exportado para o catálogo público consumido pelo site.
+    expect(
+      atropelado.assets.some((a) => a.type === 'instrumental'),
+    ).toBe(false)
+  })
+
+  it('normaliza temas multi-seleção e combina por OU', () => {
+    expect(splitThemes('cidade, chuva,cidade,')).toEqual(['cidade', 'chuva'])
+    const entry = fakeEntry({ themes: ['cidade', 'chuva'] })
+    expect(matchesThemes(entry, [])).toBe(true)
+    expect(matchesThemes(entry, ['chuva', 'motorista'])).toBe(true)
+    expect(matchesThemes(entry, ['motorista'])).toBe(false)
   })
 })
 

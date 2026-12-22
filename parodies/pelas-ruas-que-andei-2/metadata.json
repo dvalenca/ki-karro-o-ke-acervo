@@ -13,5 +13,16 @@
   "catalogSource": {
     "section": "incomplete"
   },
-  "assets": []
+  "assets": [
+    {
+      "type": "original_audio",
+      "provider": "github",
+      "title": "Música de referência (áudio original)",
+      "path": "assets/musica-referencia.m4a",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Gravação original da música de referência recebida em 2023; direitos autorais a confirmar."
+    }
+  ]
 }

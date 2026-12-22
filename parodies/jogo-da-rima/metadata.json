@@ -13,14 +13,14 @@
   },
   "assets": [
     {
-      "type": "other",
+      "type": "reference_video",
       "provider": "youtube",
-      "title": "Link relacionado (YouTube)",
+      "title": "Música de referência (YouTube)",
       "url": "https://www.youtube.com/watch?v=W0nnoJvqY7s",
-      "allowPlayback": false,
+      "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Música de referência: \"05. Jogo Da Rima - Xuxa Sexto Sentido\" — Gabriel Caldeira (verificado via YouTube em 2026-12-21)."
     }
   ]
 }

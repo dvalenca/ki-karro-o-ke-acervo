@@ -6,13 +6,22 @@
  * Uso: node scripts/build-catalog.mjs
  */
 
-import { readdirSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs'
-import { join, resolve } from 'node:path'
+import {
+  copyFileSync,
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from 'node:fs'
+import { dirname, join, resolve } from 'node:path'
 
 const ROOT = resolve(import.meta.dirname, '..')
 const PARODIES_DIR = join(ROOT, 'parodies')
 const OUT_ROOT = join(ROOT, 'catalog.json')
 const OUT_SITE = join(ROOT, 'site', 'src', 'data', 'catalog.json')
+const PUBLIC_ASSETS_DIR = join(ROOT, 'site', 'public', 'parodies')
 
 const ASSET_TYPES = new Set([
   'karaoke_video',
@@ -21,6 +30,8 @@ const ASSET_TYPES = new Set([
   'karaoke_audio',
   'instrumental',
   'original_audio',
+  'reference_video',
+  'reference_karaoke_video',
   'timed_lyrics',
   'kary_project',
   'cover',
@@ -104,9 +115,37 @@ function validateEntry(entry, file, dirName) {
     if (asset.provider === 'github' && !asset.url && !asset.path) {
       fail(`${aw}: asset github precisa de url ou path`)
     }
+    if (asset.provider === 'github' && asset.path) {
+      const cleanPath = asset.path.replace(/\\/g, '/')
+      if (cleanPath.startsWith('/') || cleanPath.split('/').includes('..')) {
+        fail(`${aw}: path github inválido: ${asset.path}`)
+      } else if (asset.rightsStatus === 'cleared') {
+        const source = join(PARODIES_DIR, dirName, cleanPath)
+        if (!existsSync(source)) {
+          fail(`${aw}: arquivo público ausente: parodies/${dirName}/${cleanPath}`)
+        }
+      }
+    }
     if (asset.rightsStatus === 'restricted' && (asset.allowPlayback || asset.allowDownload)) {
       fail(`${aw}: asset restricted não pode ser tocável/baixável`)
     }
+  }
+}
+
+/**
+ * Copia os arquivos públicos (`cleared` + provider github) de cada ficha para
+ * `site/public/parodies/<slug>/...`, servidos pelo app em `/parodies/<slug>/...`.
+ */
+function copyPublicAssets(slug, entry) {
+  for (const asset of entry.assets) {
+    if (asset.provider !== 'github' || !asset.path) continue
+    if (asset.rightsStatus !== 'cleared') continue
+    const relative = asset.path.replace(/\\/g, '/')
+    const source = join(PARODIES_DIR, slug, relative)
+    const target = join(PUBLIC_ASSETS_DIR, slug, relative)
+    if (!existsSync(source)) continue
+    mkdirSync(dirname(target), { recursive: true })
+    copyFileSync(source, target)
   }
 }
 
@@ -115,7 +154,7 @@ function main() {
     .filter((d) => d.isDirectory())
     .map((d) => d.name)
 
-  const entries = []
+  const publicEntries = []
   const seenIds = new Map()
   const seenSlugs = new Map()
 
@@ -144,10 +183,13 @@ function main() {
     // O catálogo agregado é público: apenas mídias com direitos liberados
     // (`cleared`) são exportadas; pendentes/incertas/restritas permanecem só
     // na ficha-fonte (`parodies/<slug>/metadata.json`) para curadoria.
-    entries.push({
+    const publicEntry = {
       ...entry,
-      assets: entry.assets.filter((asset) => asset.rightsStatus === 'cleared'),
-    })
+      assets: Array.isArray(entry.assets)
+        ? entry.assets.filter((asset) => asset.rightsStatus === 'cleared')
+        : [],
+    }
+    publicEntries.push({ slug, publicEntry })
   }
 
   if (errors.length > 0) {
@@ -156,10 +198,32 @@ function main() {
     process.exit(1)
   }
 
+  // Recria a cópia pública dos assets a cada build, sem resíduos de fichas
+  // removidas ou assets que deixaram de ser públicos.
+  rmSync(PUBLIC_ASSETS_DIR, { recursive: true, force: true })
+  for (const { slug, publicEntry } of publicEntries) {
+    copyPublicAssets(slug, publicEntry)
+  }
+
+  const entries = publicEntries.map(({ publicEntry }) => publicEntry)
   entries.sort((a, b) => a.title.localeCompare(b.title, 'pt-BR'))
+
+  // Mantém o timestamp quando as fichas não mudaram: evita diff ruidoso e
+  // garante que `node scripts/build-catalog.mjs` seja idempotente no CI.
+  let existing = null
+  try {
+    existing = JSON.parse(readFileSync(OUT_ROOT, 'utf8'))
+  } catch {
+    existing = null
+  }
+  const unchanged =
+    existing &&
+    existing.version === 1 &&
+    typeof existing.generatedAt === 'string' &&
+    JSON.stringify(existing.entries) === JSON.stringify(entries)
   const catalog = {
     version: 1,
-    generatedAt: new Date().toISOString(),
+    generatedAt: unchanged ? existing.generatedAt : new Date().toISOString(),
     entries,
   }
   const payload = JSON.stringify(catalog, null, 2) + '\n'

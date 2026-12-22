@@ -13,12 +13,42 @@
     {
       "type": "karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
-      "url": "https://www.youtube.com/watch?v=zPY81tj56X8",
+      "title": "Raposa e as Uvas   Ki karro o kê?   O karaokê da Ameciclo",
+      "url": "https://www.youtube.com/watch?v=fCrVvIr9IvU",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "cover",
+      "provider": "github",
+      "title": "Capa da paródia",
+      "path": "assets/cover.webp",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Capa recebida no acervo de assets (2023); otimizada em WebP."
+    },
+    {
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "type": "other",
+      "provider": "youtube",
+      "title": "Link histórico do catálogo (indisponível)",
+      "url": "https://www.youtube.com/watch?v=zPY81tj56X8",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link do catálogo histórico (2019); verificação em 2026-12-21 não encontrou o vídeo (HTTP Error 404: Not Found)."
     }
   ]
 }

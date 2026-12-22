@@ -16,12 +16,42 @@
     {
       "type": "karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
-      "url": "https://www.youtube.com/watch?v=8u4xmEOfmRI",
+      "title": "Olha O Que O Amor Me Faz  - Ki karro o kê? -  O karaokê da Ameciclo",
+      "url": "https://www.youtube.com/watch?v=QTWjvQG5jsw",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "sung_audio",
+      "provider": "github",
+      "title": "Paródia gravada (MP3)",
+      "path": "assets/gravacao-cantada.mp3",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021); WAV original convertido para MP3 128 kbps. Arquivo original: Paródia - Sandy e Junior - Olha o que o alcool faz.wav"
+    },
+    {
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "type": "other",
+      "provider": "youtube",
+      "title": "Link histórico do catálogo (indisponível)",
+      "url": "https://www.youtube.com/watch?v=8u4xmEOfmRI",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link do catálogo histórico (2019); verificação em 2026-12-21 não encontrou o vídeo (HTTP Error 404: Not Found)."
     }
   ]
 }

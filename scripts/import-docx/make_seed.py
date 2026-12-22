@@ -91,16 +91,30 @@ SECTIONS = {
 }
 
 
-def make_asset(url: str) -> dict:
+def make_asset(url: str, links_map: dict | None = None) -> dict:
+    mapped = (links_map or {}).get(url)
+    if mapped:
+        asset = {
+            "type": mapped.get("type", "other"),
+            "provider": "youtube",
+            "title": mapped.get("title", "Link relacionado (YouTube)"),
+            "url": url,
+            "allowPlayback": bool(mapped.get("allowPlayback", True)),
+            "allowDownload": False,
+            "rightsStatus": "cleared",
+        }
+        if mapped.get("notes"):
+            asset["notes"] = mapped["notes"]
+        return asset
     return {
-        "type": "karaoke_video",
+        "type": "reference_video",
         "provider": "youtube",
-        "title": "Vídeo karaokê (YouTube)",
+        "title": "Música de referência (YouTube)",
         "url": url,
         "allowPlayback": True,
         "allowDownload": False,
         "rightsStatus": "cleared",
-        "notes": "Vídeo público do canal da Ameciclo no YouTube.",
+        "notes": "Link público do catálogo histórico (YouTube).",
     }
 
 
@@ -113,6 +127,12 @@ def main(import_path: str) -> None:
 
     root = Path(__file__).resolve().parent.parent.parent
     out_dir = root / "parodies"
+    links_map_path = root / "import" / "links-referencia.json"
+    links_map = (
+        json.loads(links_map_path.read_text()).get("links", {})
+        if links_map_path.is_file()
+        else {}
+    )
 
     for anchor, spec in SEED.items():
         status, src = entries[anchor]
@@ -122,7 +142,9 @@ def main(import_path: str) -> None:
                 l for l in lyrics.splitlines() if l.strip() != line
             )
 
-        assets = [make_asset(link["url"]) for link in src.get("links", [])]
+        assets = [
+            make_asset(link["url"], links_map) for link in src.get("links", [])
+        ]
         original = spec.get("originalTitle") or anchor.split(" - ")[0].strip()
         meta = {
             "catalogId": spec["slug"],

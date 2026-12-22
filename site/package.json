@@ -6,8 +6,11 @@
     "#/*": "./src/*"
   },
   "scripts": {
+    "sync-catalog": "node ../scripts/build-catalog.mjs",
+    "predev": "node ../scripts/build-catalog.mjs",
     "dev": "vite dev --port 3000",
     "generate-routes": "vite build",
+    "prebuild": "node ../scripts/build-catalog.mjs",
     "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint",

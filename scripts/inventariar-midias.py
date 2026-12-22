@@ -7,8 +7,9 @@ O resultado é `docs/inventario-midias.json` (versionado, sem binários).
 
 O mapa abaixo foi conferido manualmente na curadoria de 2026-12-21:
 - vídeos com o mesmo título de uma ficha entram como `catalogSlug`;
-- vídeos sem ficha correspondente no catálogo histórico ficam como órfãos
-  (`catalogSlug: null`) para a fila da karaoke-03;
+- vídeos sem ficha correspondente no catálogo histórico ficavam como órfãos
+  (`catalogSlug: null`); os 3 órfãos de 2023 ganharam ficha a partir dos assets
+  recebidos em 2026-12-21 (Pedalar, Caí na Vala e Dopamina);
 - fichas da mesma música original (`relatedCatalogSlugs`) e gravações
   repetidas no canal (`otherVideoIdsForSameSlug`) são derivadas do catálogo.
 
@@ -32,7 +33,7 @@ MAPA = {
     "jR61WE_KhZc": ("anna-julia", "Título do vídeo: Sai da Rua (Anna Julia)."),
     "rlUoh6XhBhs": ("pelando-com-prazer", "Título do vídeo: Pedalando por Prazer (Me Usa)."),
     "fEEsgsqiBkw": ("moda-so-de-burgues", ""),
-    "IBghOnVjmL8": (None, "Órfão: Pedalar (Estrelar) não existe no catálogo de 2019."),
+    "IBghOnVjmL8": ("pedalar", "Ficha nova criada a partir dos assets recebidos (2026-12-21); título do vídeo: Pedalar (Estrelar)."),
     "WkHihyCJ0bE": ("freia-que-eu-pedalo", ""),
     "zzwLE3X16Ew": ("nao-leve-a-mal", ""),
     "JXyA_FRLAKY": ("brincadeira-de-crianca", "Título do vídeo: A Cidade pra Criança."),
@@ -40,12 +41,12 @@ MAPA = {
     "HQEV9Q2aHWk": ("i-want-it-that-way", "Título do vídeo: Meu IPVA (I want it that way)."),
     "8j0KYcPE6Ns": ("informal", "Título do vídeo: Informal (Manguetown)."),
     "nM2d5q9Mmh0": ("vital-e-sua-bici", ""),
-    "MF41m08QtIE": (None, "Órfão: Caí na vala não existe no catálogo de 2019."),
+    "MF41m08QtIE": ("cai-na-vala", "Ficha nova criada a partir dos assets recebidos (2026-12-21)."),
     "1MjqV1jRWnM": ("pelas-ruas-que-andei", "Vídeo ligado à ficha sincronizada."),
     "h2zH6bFXnjk": ("sao-joao-do-cicloacao", ""),
     "-J0NaH5A3uQ": ("meu-casamento", "Título do vídeo: Tô Bem Atrasado (Meu Casamento)."),
     "gh3YdvFMduk": ("menina-amanha-de-manha", ""),
-    "Kspib1TmT1w": (None, "Órfão: Dopamina (Eu Amo Você) não existe no catálogo de 2019."),
+    "Kspib1TmT1w": ("dopamina", "Ficha nova criada a partir dos assets recebidos (2026-12-21)."),
     "C7o8VtvTXUo": ("eu-me-apaixonei-pela-pessoa-errada", ""),
     "8HklO3rY1tQ": ("como-a-culpa-e-minha", ""),
     "n5g9K-2HavI": ("what-s-up", ""),
@@ -84,8 +85,8 @@ MAPA = {
         "Vídeo ligado à ficha não sincronizada (DJ Mendigão); há outra ficha de Bom Senso.",
     ),
     "tVTxb_3_lPg": (
-        "escravos-da-carrocracia",
-        "Ambíguo: há também a versão B de André Valença; confirmar na curadoria.",
+        "escravos-de-jo-versao-b",
+        "Ambiguidade resolvida pela letra em Markdown do acervo: 'Noiados de pó' (André Valença) é a versão B de Escravos de Jó.",
     ),
     "dYFVnu5RXJY": ("is-this-love", ""),
     "erIdoRS1vJo": ("tremendo-vacilao", ""),

@@ -14,5 +14,26 @@
   "catalogSource": {
     "section": "synchronized"
   },
-  "assets": []
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Evidências   Ki karro o kê?   O karaokê da Ameciclo",
+      "url": "https://www.youtube.com/watch?v=XJhOc2FRnN8",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    }
+  ]
 }

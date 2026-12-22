@@ -5,6 +5,16 @@
 # Cópia local de segurança dos vídeos (não versionar sem revisão de direitos)
 midias/
 
+# Pastas brutas recebidas para curadoria (exportações do Telegram)
+ki-karro-oke-assets/
+parodias-gravadas/
+
+# Áudios de referência recebidos em 2023: direitos em revisão, ficam só na
+# cópia local (as fichas registram os assets como rightsStatus=pending)
+parodies/*/assets/karaoke-referencia*
+parodies/*/assets/instrumental-referencia*
+parodies/*/assets/musica-referencia*
+
 # Python
 __pycache__/
 *.py[cod]

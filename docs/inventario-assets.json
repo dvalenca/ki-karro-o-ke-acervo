@@ -1,0 +1,3753 @@
+{
+  "source": {
+    "nome": "Ki-Karro-Okê Assets",
+    "origem": "Exportação do Telegram (grupo criado em 27/11/2023; mensagens até 07/12/2023)",
+    "pastaLocal": "ki-karro-oke-assets",
+    "geradoPor": "scripts/importar-assets.py",
+    "geradoEm": "2026-12-21"
+  },
+  "recordingsSource": {
+    "nome": "Assets Solta o Frei",
+    "origem": "Exportação do Telegram (grupo de fev/2021; novas mensagens em 24/11/2023)",
+    "pastaLocal": "parodias-gravadas"
+  },
+  "summary": {
+    "filesAnalisados": 251,
+    "totalBytes": 668762098,
+    "porCategoria": {
+      "cover": {
+        "quantidade": 26,
+        "bytes": 98217968
+      },
+      "cover_thumbnail": {
+        "quantidade": 26,
+        "bytes": 724099
+      },
+      "gravacao_cantada_mp3": {
+        "quantidade": 13,
+        "bytes": 53131493
+      },
+      "gravacao_cantada_wav": {
+        "quantidade": 5,
+        "bytes": 280977028
+      },
+      "instrumental_m4a": {
+        "quantidade": 8,
+        "bytes": 28355544
+      },
+      "karaoke_audio_m4a": {
+        "quantidade": 1,
+        "bytes": 3359668
+      },
+      "karaoke_audio_mp3": {
+        "quantidade": 49,
+        "bytes": 176407859
+      },
+      "kleproj": {
+        "quantidade": 18,
+        "bytes": 95424
+      },
+      "lyrics_md": {
+        "quantidade": 60,
+        "bytes": 74891
+      },
+      "original_audio_m4a": {
+        "quantidade": 7,
+        "bytes": 21627068
+      },
+      "photo_preview": {
+        "quantidade": 18,
+        "bytes": 4554832
+      },
+      "photo_thumbnail": {
+        "quantidade": 19,
+        "bytes": 1097929
+      },
+      "screenshot": {
+        "quantidade": 1,
+        "bytes": 138295
+      }
+    },
+    "fichasAtualizadas": 100,
+    "fichasNovas": [
+      "cai-na-vala",
+      "dopamina",
+      "pedalar"
+    ],
+    "capasPublicas": 24,
+    "projetosKaryPublicos": 18,
+    "audiosPendentes": 64,
+    "gravacoesPublicas": 17,
+    "gravacoesMp3Copiadas": 12,
+    "gravacoesWavConvertidas": 5,
+    "gravacoesBytesPublicados": 67361340,
+    "linksReclassificados": 52,
+    "videosPlaylistIntegrados": 59,
+    "arquivosIgnoradosDuplicadosOuPrevia": 68,
+    "falhasConversaoKary": []
+  },
+  "files": [
+    {
+      "sourcePath": "ki-karro-oke-assets/files/A Barata - A Ciclofaixa.png",
+      "kind": "cover",
+      "sizeBytes": 4290084,
+      "sha256": "bcbc111107bb967610f0c7d61d464418d48db54afb9ab65ebf718758be6cafec",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "a-ciclofaixa"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/a-ciclofaixa/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Agalopado - Atropelado.png",
+      "kind": "cover",
+      "sizeBytes": 3432353,
+      "sha256": "7f7fc68fad3e4b915c552cb4d6f1d9ef00d67a9fa2298d68af92f86028d9b1d4",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "atropelado"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/atropelado/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Apesar de você - Um pedal e você.png",
+      "kind": "cover",
+      "sizeBytes": 4328141,
+      "sha256": "2a92dd874b5731c071db752236fb154679e0ed8fb77805d862a6014b42db0b28",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "apesar-de-voce-lado-a"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/apesar-de-voce-lado-a/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Até o fim - Caí do Selim.png",
+      "kind": "cover",
+      "sizeBytes": 3896902,
+      "sha256": "a30b2eeb8b4b72aca1cf2c0ad51f0d12f62a4c51b4caaafc576e309d71ad5a1c",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "ate-o-fim"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/ate-o-fim/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Bella Ciao - Não leve a mal.png",
+      "kind": "cover",
+      "sizeBytes": 3198519,
+      "sha256": "917afae337207026b9bc1c0c078fa4d015bab413d74255a076e8a60c6e0ecd68",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "nao-leve-a-mal"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/nao-leve-a-mal/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Brincadeira de Criança - A Cidade pra Criança.png",
+      "kind": "cover",
+      "sizeBytes": 4308827,
+      "sha256": "affce2cf078822e7dc5e85253e5c6efe6cb282d31b3ef59dcb3df417055076d9",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "brincadeira-de-crianca"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/brincadeira-de-crianca/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Caravana - Savana.png",
+      "kind": "cover",
+      "sizeBytes": 2952847,
+      "sha256": "7e717493b0bacc6fae7e3214bbec1d5b1efbd939a43133b145155f91df6b6ca5",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "caravana"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/caravana/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Estrelar - Pedalar.png",
+      "kind": "cover",
+      "sizeBytes": 3326239,
+      "sha256": "67c4d20e4660a0d8a305339b30244b41581b58f750748420957c37ae89af3322",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "pedalar"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/pedalar/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Eu amo você - Dopamina.png",
+      "kind": "cover",
+      "sizeBytes": 4327548,
+      "sha256": "97ed048147d0b50f1d565b88982c70d91ae5c79d5564a6a68b420264e226d3e4",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "dopamina"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/dopamina/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Feira de Mangaio - Freia que eu pedalo.png",
+      "kind": "cover",
+      "sizeBytes": 2699750,
+      "sha256": "91eaf268036b5a39281adb41267727bf6d0566bab7b1118589ffefa16141e7b7",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "freia-que-eu-pedalo"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/freia-que-eu-pedalo/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Filha - Seta.png",
+      "kind": "cover",
+      "sizeBytes": 3898561,
+      "sha256": "c01157017bf440b98d273abfc8db0edbe151740fbe78951a997642cd1303c176",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "seta"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/seta/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Hino do Ceroulas - Eu vou esse ano de bike.png",
+      "kind": "cover",
+      "sizeBytes": 4290170,
+      "sha256": "cae427e9e2388c88ea0969c5b099b13ef3f23c88dbd745cb4b051c2feb9cbff5",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "hino-do-ceroulas"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/hino-do-ceroulas/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/I saw you saying - # Eu não te vi.png",
+      "kind": "cover",
+      "sizeBytes": 3442568,
+      "sha256": "de68562a39a82642b78d4c226d7f6b1831824472c37148f2877967910007e186",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "i-saw-you-saying"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/i-saw-you-saying/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/I want it that way - Meu IPVA.png",
+      "kind": "cover",
+      "sizeBytes": 2381060,
+      "sha256": "2069c30884432bb6ee95328e6ed5005492d8153ce6a14e4cac1851a262734212",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "i-want-it-that-way"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/i-want-it-that-way/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Is this love - Meu guia.png",
+      "kind": "cover",
+      "sizeBytes": 2457279,
+      "sha256": "ef653e11c86a139dc57cf0b0269f892bcbae615a960507b5d138a2d5114bfeda",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "is-this-love"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/is-this-love/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Manguetown - Informal.png",
+      "kind": "cover",
+      "sizeBytes": 4733062,
+      "sha256": "c038dba3e715d19314d7dca090fd8061e60c041dd159d466390aab81dc73bb6d",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "informal"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/informal/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Me usa - Pedalando com prazer.png",
+      "kind": "cover",
+      "sizeBytes": 4335715,
+      "sha256": "6f559dd8314d57a58f7d19061b100e9a1869d03bbc80e82c5e307792d36cd738",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "pelando-com-prazer"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/pelando-com-prazer/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Meu casamento - Tô atrasado.png",
+      "kind": "cover",
+      "sizeBytes": 4623780,
+      "sha256": "be680bc75abcdd984b1a5586515a662ff5af35c2db66037166e3c81844baec30",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "meu-casamento"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/meu-casamento/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Na Grama - Telegrama - Kikarrookê.png",
+      "kind": "cover",
+      "sizeBytes": 2887615,
+      "sha256": "f707c536aee572575a88f06e6affecbefdd71169dadca28c6dbc00486d8a54dd",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "na-grama"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/na-grama/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x708 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Pelas ruas que andei - Procurei, procurei, procurei.png",
+      "kind": "cover",
+      "sizeBytes": 4601890,
+      "sha256": "c38fded5052d66a5888d917166c6fc553e021990a8fecbb9cf9a8741a1922803",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "pelas-ruas-que-andei"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/pelas-ruas-que-andei/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Raposa e as Uvas - Folga em Todas as Juntas.png",
+      "kind": "cover",
+      "sizeBytes": 3860834,
+      "sha256": "1b21c0de9c9a8ef097b0514cef39013d30b90c75c85ec4b574637c34329a8028",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "raposa-e-as-uvas"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/raposa-e-as-uvas/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/São João na Roça - São João do Cicloação.png",
+      "kind": "cover",
+      "sizeBytes": 4935666,
+      "sha256": "60de2f04a0819fdd7afd3122072b2c62030ae8cf5ac5fa98eafaf8283e7b9344",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "sao-joao-do-cicloacao"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/sao-joao-do-cicloacao/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Vital e sua moto - Vital e sua bici.png",
+      "kind": "cover",
+      "sizeBytes": 4254473,
+      "sha256": "6ca30d0b42cf2d475ce1d39323a30a88878a80dbeaaa56ca82cc284f51f7c3a9",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "vital-e-sua-bici"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/vital-e-sua-bici/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/À Palo Seco - Moda só de Burguês.png",
+      "kind": "cover",
+      "sizeBytes": 3567012,
+      "sha256": "3aca3d19bc06898c29eb9da73131c9944ca79a5f888d31b909605942699e5896",
+      "action": "converted-webp",
+      "mappedSlugs": [
+        "moda-so-de-burgues"
+      ],
+      "assetType": "cover",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/moda-so-de-burgues/assets/cover.webp"
+      ],
+      "notes": "Redimensionada para 1280x731 WebP (qualidade 82)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Folga em todas as juntas.png",
+      "kind": "cover",
+      "sizeBytes": 3860834,
+      "sha256": "1b21c0de9c9a8ef097b0514cef39013d30b90c75c85ec4b574637c34329a8028",
+      "action": "ignored-duplicate",
+      "mappedSlugs": [
+        "raposa-e-as-uvas"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Hash idêntico a Raposa e as Uvas - Folga em Todas as Juntas.png."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Pedalar - Estrelar - Kikarrookê.png",
+      "kind": "cover",
+      "sizeBytes": 3326239,
+      "sha256": "67c4d20e4660a0d8a305339b30244b41581b58f750748420957c37ae89af3322",
+      "action": "ignored-duplicate",
+      "mappedSlugs": [
+        "pedalar"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Hash idêntico a Estrelar - Pedalar.png."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Alceu_Valença_Agalopado_1977_accompaniment_A_major_83bpm_447hz_.kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 3926,
+      "sha256": "de7f2182e4cebd9f977e00a53e7c6bf139bff9d57c76f94be401d43448741a71",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "atropelado"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/atropelado/assets/letra.lrc",
+        "parodies/atropelado/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Backstreet_Boys_I_Want_It_That_Way_Official_HD_Video_accompaniment.kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 4830,
+      "sha256": "b3bee61e8cdd61cf147e52e6c4c6873e94029ca8ec96f396b565c76b2a6eb4ea",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "i-want-it-that-way"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/i-want-it-that-way/assets/letra.lrc",
+        "parodies/i-want-it-that-way/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Bella_Ciao_Música_Original_de_la_Serie_la_Casa_de_Papel_Money_Heist.kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 4118,
+      "sha256": "bd8723f8ac5d41013f28d516b835b74c9923f7b72e3628fa55a6bb26e265638c",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "nao-leve-a-mal"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/nao-leve-a-mal/assets/letra.lrc",
+        "parodies/nao-leve-a-mal/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Brincadeira de Criança- Ki Karro Kê.kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 9082,
+      "sha256": "a4cada1b14154dea3f533725c73ff39ac061a3f5b2bdbd8d5e55608b637bf2c0",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "brincadeira-de-crianca"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/brincadeira-de-crianca/assets/letra.lrc",
+        "parodies/brincadeira-de-crianca/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/CHICO_BUARQUE_ATÉ_O_FIM_accompaniment_E_major_70bpm_442hz_.kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 4100,
+      "sha256": "7a9702fd423508a72d8924eee37453be2039aff9b0eef2a8a5d9cb848523c6df",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "ate-o-fim"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/ate-o-fim/assets/letra.lrc",
+        "parodies/ate-o-fim/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Cai na Vala - Dormi Na Praça (1994)..kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 3878,
+      "sha256": "8ce4d261b5ec4060c6b85c1ab58a656c22def8c894a84bcf6183044bd3068bf4",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "cai-na-vala"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/cai-na-vala/assets/letra.lrc",
+        "parodies/cai-na-vala/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Eu Amo Você(dopamina) - KikarroKê.kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 3244,
+      "sha256": "3d4445488868f3a6b15a6f0bcadc11b46e113fc708ea00a846bd781b72e5128b",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "dopamina"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/dopamina/assets/letra.lrc",
+        "parodies/dopamina/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Informal - MAnguetown - KiKarroKê..kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 5264,
+      "sha256": "ff8a92539057d7cec48963bbb402c6c1c7c20160455f356090ee83a012b064a2",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "informal"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/informal/assets/letra.lrc",
+        "parodies/informal/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/KiKarroKê- Feira de Mangaio -KiKarroKê.kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 6066,
+      "sha256": "bc4a929c65ca12a2311293f495801d4a5a14a7a95cbe728ef7fa61d1d2d99b29",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "freia-que-eu-pedalo"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/freia-que-eu-pedalo/assets/letra.lrc",
+        "parodies/freia-que-eu-pedalo/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/MEU CASAMENTO - KiKarroKÊ.kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 7494,
+      "sha256": "ae15ad7fc215b41ecc36cd149c6f2a7d16aa05e762c51c60377687c3b460134f",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "meu-casamento"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/meu-casamento/assets/letra.lrc",
+        "parodies/meu-casamento/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Menina, amanha de manha - Bernardo Valença..kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 6104,
+      "sha256": "39b296d72d3150f2621d87ccb0e77e3299329364086b6aec56907513723e59bf",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "menina-amanha-de-manha"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/menina-amanha-de-manha/assets/letra.lrc",
+        "parodies/menina-amanha-de-manha/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Otto - Filha-accompaniment-B minor-103bpm-440hz..kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 5190,
+      "sha256": "82565661657847994a2f4a7cb67ae3671a3c8fce1eadfbb570a2be4a953abf6e",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "seta"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/seta/assets/letra.lrc",
+        "parodies/seta/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Pedalando com Prazer - Me Usa - Kikarrookê.kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 3988,
+      "sha256": "f772011b87adddfdbe73ca7494d17ce71d70984d483873954102e88e964032f9",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "pelando-com-prazer"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/pelando-com-prazer/assets/letra.lrc",
+        "parodies/pelando-com-prazer/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Pedalar - Estrelar - Kikarrookê.kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 8862,
+      "sha256": "78b9e41a82cff15870e2f6cdbf07e388a1c9d99e7207d7ed8a8f57c723c9a265",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "pedalar"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/pedalar/assets/letra.lrc",
+        "parodies/pedalar/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Pelas Ruas Que Andei..kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 5624,
+      "sha256": "b68e82789951a40b7b02de3947cb57dd7677d16306bfdde6436813ec476536ea",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "pelas-ruas-que-andei"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/pelas-ruas-que-andei/assets/letra.lrc",
+        "parodies/pelas-ruas-que-andei/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/São João na Roça KiKarroKê.kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 5040,
+      "sha256": "5c89aa8f71a7730d4dd4b49ce279873729e7c65e5cfb07a2f44e02c7800ee629",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "sao-joao-do-cicloacao"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/sao-joao-do-cicloacao/assets/letra.lrc",
+        "parodies/sao-joao-do-cicloacao/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Vital E Sua Moto..kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 4428,
+      "sha256": "838e014e970426fc112fc31891b4fca1923782514c61b67125952bb9f294a579",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "vital-e-sua-bici"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/vital-e-sua-bici/assets/letra.lrc",
+        "parodies/vital-e-sua-bici/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/À PALO SECO - BELCHIOR     KARAOKÊ..kleproj",
+      "kind": "kleproj",
+      "sizeBytes": 4186,
+      "sha256": "ed4d06da87e2f353b0ba8806b4d6f58a9676e3ea263daedce47bf9a253331a8d",
+      "action": "converted-kary-lrc",
+      "mappedSlugs": [
+        "moda-so-de-burgues"
+      ],
+      "assetType": "kary_project",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/moda-so-de-burgues/assets/letra.lrc",
+        "parodies/moda-so-de-burgues/assets/projeto.kary"
+      ],
+      "notes": "Projeto convertido para .kary (Kary) e .lrc (letra sincronizada)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Como A Culpa é Minha (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 2500649,
+      "sha256": "139e9b0043334ad30da94518adab70e41fed5780fd8de4854484966d896a713d",
+      "action": "ignored-duplicate",
+      "mappedSlugs": [
+        "como-a-culpa-e-minha"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Hash idêntico a Como A Culpa É Minha (Karaokê).mp3."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Menina, amanha de manha - Bernardo Valença.mp3",
+      "kind": "gravacao_cantada_mp3",
+      "sizeBytes": 2765845,
+      "sha256": "5eb1eb13c51f4ad494a5690dfa4051507c4a052fa5855b041c03aa74b55098e5",
+      "action": "ignored-duplicate",
+      "mappedSlugs": [
+        "menina-amanha-de-manha"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Hash idêntico a parodias-gravadas/files/Paródia - Menina, amanha de manha - Bernardo Valença.mp3; a gravação pública entra a partir daquela pasta."
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia_Apesar_de_Voce_André_Valença_e_Rafael_Cavalcanti.mp3",
+      "kind": "gravacao_cantada_mp3",
+      "sizeBytes": 4655020,
+      "sha256": "c0a90e194be4c816ffb0c9b96a59d708e9ad4ebf137ddc66716a1615a839cecf",
+      "action": "copied-mp3",
+      "mappedSlugs": [
+        "apesar-de-voce-lado-a"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/apesar-de-voce-lado-a/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia_Apesar_de_Voce_André_Valença_e_Rafael_Cavalcanti.mp3"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia - Brincadeira de Crionça.wav",
+      "kind": "gravacao_cantada_wav",
+      "sizeBytes": 57864998,
+      "sha256": "5eb993037cedff3a9181277194e3cd9fec124b40b22a1124571a43af883d8f01",
+      "action": "converted-mp3",
+      "mappedSlugs": [
+        "brincadeira-de-crianca"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/brincadeira-de-crianca/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021); WAV original convertido para MP3 128 kbps. Arquivo original: Paródia - Brincadeira de Crionça.wav"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia_Cromado_Bombril_Gaia_Penteado_e_André_Couto_Deco.mp3",
+      "kind": "gravacao_cantada_mp3",
+      "sizeBytes": 3175445,
+      "sha256": "55d40c521de5de824533c44d5888b379ac21cf60c9ded0b987e804a8a023d215",
+      "action": "copied-mp3",
+      "mappedSlugs": [
+        "cromado-bombril"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/cromado-bombril/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia_Cromado_Bombril_Gaia_Penteado_e_André_Couto_Deco.mp3"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia - Eu amo voce (dopamina é meu combustível).wav",
+      "kind": "gravacao_cantada_wav",
+      "sizeBytes": 64371500,
+      "sha256": "869549d56145736eb47dcbca609732db515aa212a9d1d7853348c149e82bb546",
+      "action": "converted-mp3",
+      "mappedSlugs": [
+        "dopamina"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/dopamina/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021); WAV original convertido para MP3 128 kbps. Arquivo original: Paródia - Eu amo voce (dopamina é meu combustível).wav"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia - Me de motivo - Marcelo Melo e Rafael Cavalcanti.mp3",
+      "kind": "gravacao_cantada_mp3",
+      "sizeBytes": 6596441,
+      "sha256": "94a4ae47c3e7b65c04a86f4dc708ad2907aba0d7e6472bbf70de6da8334445b5",
+      "action": "copied-mp3",
+      "mappedSlugs": [
+        "e-me-de-motivos"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/e-me-de-motivos/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia - Me de motivo - Marcelo Melo e Rafael Cavalcanti.mp3"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia_Festa_no_Interior_Bernardo_Valença_e_Rafael_Cavalcanti.mp3",
+      "kind": "gravacao_cantada_mp3",
+      "sizeBytes": 3876571,
+      "sha256": "6fd1023a213db03d9b9279f06b2dda216f9431122f3701df41e2a375b05e88cc",
+      "action": "copied-mp3",
+      "mappedSlugs": [
+        "festa-do-interior"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/festa-do-interior/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia_Festa_no_Interior_Bernardo_Valença_e_Rafael_Cavalcanti.mp3"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia - I want it that way - Gaia e Camila.mp3",
+      "kind": "gravacao_cantada_mp3",
+      "sizeBytes": 4322743,
+      "sha256": "aebd00193ed20bee86d96475c16571df2af947a700af86f8f41a12039a63cb57",
+      "action": "copied-mp3",
+      "mappedSlugs": [
+        "i-want-it-that-way"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/i-want-it-that-way/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia - I want it that way - Gaia e Camila.mp3"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia - Informown - André Valença e Rafael Cavalcanti.mp3",
+      "kind": "gravacao_cantada_mp3",
+      "sizeBytes": 3707298,
+      "sha256": "d170bfbcdb5759c3368fb1db48f8912d9263c7de77b4f8179b8fde37f102fa99",
+      "action": "copied-mp3",
+      "mappedSlugs": [
+        "informal"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/informal/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia - Informown - André Valença e Rafael Cavalcanti.mp3"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia - Me move - Gaia Penteado e Rafael Cavalcanti.mp3",
+      "kind": "gravacao_cantada_mp3",
+      "sizeBytes": 4716669,
+      "sha256": "5ca1d78fd9b1da401644ddaee327318c4867271c416f822b96f08969eca49529",
+      "action": "copied-mp3",
+      "mappedSlugs": [
+        "me-move"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/me-move/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia - Me move - Gaia Penteado e Rafael Cavalcanti.mp3"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia - Menina, amanha de manha - Bernardo Valença.mp3",
+      "kind": "gravacao_cantada_mp3",
+      "sizeBytes": 2765845,
+      "sha256": "5eb1eb13c51f4ad494a5690dfa4051507c4a052fa5855b041c03aa74b55098e5",
+      "action": "copied-mp3",
+      "mappedSlugs": [
+        "menina-amanha-de-manha"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/menina-amanha-de-manha/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia - Menina, amanha de manha - Bernardo Valença.mp3"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia_Minha_bicicleta_pesa_uma_tonelada_Zerbinato_e_Rafael_Cavalcanti.mp3",
+      "kind": "gravacao_cantada_mp3",
+      "sizeBytes": 3114841,
+      "sha256": "a2f1010678bea2bcccf7a1567a57788f9e855d226376f53f067d039835a9f98a",
+      "action": "copied-mp3",
+      "mappedSlugs": [
+        "minha-bicicleta-pesa-uma-tonelada"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/minha-bicicleta-pesa-uma-tonelada/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia_Minha_bicicleta_pesa_uma_tonelada_Zerbinato_e_Rafael_Cavalcanti.mp3"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia - Não leve a mal - GT Ciclopreto e Uana.mp3",
+      "kind": "gravacao_cantada_mp3",
+      "sizeBytes": 2705763,
+      "sha256": "b1bd1bf25f3b747961c0be71619fd5254cff7fc737ca79ed8f3aed642477b6d7",
+      "action": "copied-mp3",
+      "mappedSlugs": [
+        "nao-leve-a-mal"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/nao-leve-a-mal/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia - Não leve a mal - GT Ciclopreto e Uana.mp3"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia - Sandy e Junior - Olha o que o alcool faz.wav",
+      "kind": "gravacao_cantada_wav",
+      "sizeBytes": 57662432,
+      "sha256": "bdc270fb24dec075623a90c623e3faf5cee772994e3b0d2887500a8318f2c7f8",
+      "action": "converted-mp3",
+      "mappedSlugs": [
+        "olha-o-que-o-alcool-faz"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/olha-o-que-o-alcool-faz/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021); WAV original convertido para MP3 128 kbps. Arquivo original: Paródia - Sandy e Junior - Olha o que o alcool faz.wav"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia - Estrelar - André Valença e André Couto (Deco).mp3",
+      "kind": "gravacao_cantada_mp3",
+      "sizeBytes": 6253192,
+      "sha256": "eec542fe66894bfa246e5518e9c2ec3e003d2fa0c7b324d3674efb3b1915e5ee",
+      "action": "copied-mp3",
+      "mappedSlugs": [
+        "pedalar"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/pedalar/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia - Estrelar - André Valença e André Couto (Deco).mp3"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia - Pelas ruas que andei, procurei ciclofaixa.wav",
+      "kind": "gravacao_cantada_wav",
+      "sizeBytes": 45781034,
+      "sha256": "d54c69d2e0d7bdc71b3acedcc81073fa983e0bf019b785a4ad9040ac91f5c4cf",
+      "action": "converted-mp3",
+      "mappedSlugs": [
+        "pelas-ruas-que-andei"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/pelas-ruas-que-andei/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021); WAV original convertido para MP3 128 kbps. Arquivo original: Paródia - Pelas ruas que andei, procurei ciclofaixa.wav"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia - Tremendo Vacilão - Gaia, Camila e Uana.mp3",
+      "kind": "gravacao_cantada_mp3",
+      "sizeBytes": 4475820,
+      "sha256": "ea8177c2f4128034ec010e49f4627ec5a4de45e4c7f880169ba5b9f17c390def",
+      "action": "copied-mp3",
+      "mappedSlugs": [
+        "tremendo-vacilao"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/tremendo-vacilao/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia - Tremendo Vacilão - Gaia, Camila e Uana.mp3"
+    },
+    {
+      "sourcePath": "parodias-gravadas/files/Paródia - Serrei Meu Guidom.wav",
+      "kind": "gravacao_cantada_wav",
+      "sizeBytes": 55297064,
+      "sha256": "52e7f59598b6008c1514eafa78abec8cb7b642149005b7db2978972fa60c119d",
+      "action": "converted-mp3",
+      "mappedSlugs": [
+        "what-s-up"
+      ],
+      "assetType": "sung_audio",
+      "rightsStatus": "cleared",
+      "destinations": [
+        "parodies/what-s-up/assets/gravacao-cantada.mp3"
+      ],
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021); WAV original convertido para MP3 128 kbps. Arquivo original: Paródia - Serrei Meu Guidom.wav"
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/A Barata (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3154755,
+      "sha256": "b15b064405a31dd959fb023cff65a666da420b39795044185127376e3b20d4e5",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "a-ciclofaixa"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/a-ciclofaixa/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Ana Maria (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3165204,
+      "sha256": "4b2f551ec9eb0b745a3f47c9ab4f9578e6752f5a311d8e1d7a75817d8ddf8e3d",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "ana-maria"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/ana-maria/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Apesar de Você (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3691308,
+      "sha256": "1eb38600ccec8656eb7ce3b78f10b72ddc29da6d0c28624f4454163305a04160",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "apesar-de-voce-lado-a",
+        "apesar-de-voce-lado-b"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/apesar-de-voce-lado-a/assets/karaoke-referencia-1.mp3",
+        "parodies/apesar-de-voce-lado-b/assets/karaoke-referencia-1.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Apesar de você  (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3689325,
+      "sha256": "decab4e88e7612276bf7a1d4fd0181d2f08c565da0ca93d5dae95dfdaf20f0f8",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "apesar-de-voce-lado-a",
+        "apesar-de-voce-lado-b"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/apesar-de-voce-lado-a/assets/karaoke-referencia-2.mp3",
+        "parodies/apesar-de-voce-lado-b/assets/karaoke-referencia-2.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Aquarela (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 4009900,
+      "sha256": "2d8c0843627ebd44af5b428c8ea62dc76bce09787a7132276d43bd5d3a9bd2d1",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "magrela",
+        "magrela-versao-2"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/magrela/assets/karaoke-referencia.mp3",
+        "parodies/magrela-versao-2/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/As Quatro Estações (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 4018997,
+      "sha256": "35bc6f3128bd8b6152c6f6048565e2d67bb5318efd63bfa405be4e6c584a72c1",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "quatro-carrocratas"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/quatro-carrocratas/assets/karaoke-referencia-1.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Baile de Favela (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3200731,
+      "sha256": "d15220bdb6a695592af1b8f26ecb8ca47e465b30822d50985e81c17c99dbefa0",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "bike-ou-magrela"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/bike-ou-magrela/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Bom Senso (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 4899317,
+      "sha256": "97f9dc84e4f7bc26ed53789fe1e3e80185b60faf2326f6038e52e743e5e46641",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "bom-senso",
+        "bom-senso-2"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/bom-senso/assets/karaoke-referencia.mp3",
+        "parodies/bom-senso-2/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Cheia de Manias (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3938847,
+      "sha256": "d9a8025793c7e0d805ebcab362dd53934bfed0ff41b93d2235e1a1cdd19ed1ec",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "cheia-de-manias"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/cheia-de-manias/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Como A Culpa É Minha (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 2500649,
+      "sha256": "139e9b0043334ad30da94518adab70e41fed5780fd8de4854484966d896a713d",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "como-a-culpa-e-minha"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/como-a-culpa-e-minha/assets/karaoke-referencia-1.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Como a Culpa é Minha (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 2493446,
+      "sha256": "2c383aa8abef01a371464a8f79b9432c16e519855fc95d66d4697f507ebd2c52",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "como-a-culpa-e-minha"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/como-a-culpa-e-minha/assets/karaoke-referencia-2.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Dança da Manivela (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 2510176,
+      "sha256": "b8d84ad629a82b091bf7be28757752ef31e15a9a7e1b0c20946d7a74f2d6302a",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "danca-da-manivela"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/danca-da-manivela/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Escravos de Jó (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 1658880,
+      "sha256": "eb5057a94db9ab6eaff4b4dbf4e5506ccc5b794119f29a3deed858cb2db0f745",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "escravos-da-carrocracia",
+        "escravos-de-jo-versao-b"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/escravos-da-carrocracia/assets/karaoke-referencia.mp3",
+        "parodies/escravos-de-jo-versao-b/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Essa tal liberdade (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3912835,
+      "sha256": "d434f79714298ad6971e1a1c789e40c0fdcdedbda928ad2d6ab28616e88182db",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "essa-tal-liberdade"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/essa-tal-liberdade/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Estrada de Santos (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3717746,
+      "sha256": "32f5120fac18409edca2d07d5c424a8e74b30d9ccff021d9fd76b3d29697acc7",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "estrada-de-santos"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/estrada-de-santos/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Estrelar (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 11994527,
+      "sha256": "35126a919e5432691545fd18362a77e8101d53a578da187553956e929ed038b8",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "pedalar"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/pedalar/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Eu Me Apaixonei Pela Pessoa Errada (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3214106,
+      "sha256": "f9e74c79b04a8932ba6feaf1222d487e029f29b5dcfde7436b13a834adbc13b8",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "eu-me-apaixonei-pela-pessoa-errada"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/eu-me-apaixonei-pela-pessoa-errada/assets/karaoke-referencia-1.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Evidências (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 4841959,
+      "sha256": "1f0733e36a241fdaade800065b25630ef48400d35e9fc518dcf25a8c487bead3",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "evidencias"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/evidencias/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Festa do Interior (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3122991,
+      "sha256": "57aae825680b5cb3b13ac1c1af75ac0b828c6fe409f1900b044f72b37cfe4bc6",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "festa-do-interior"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/festa-do-interior/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Garota de Ipanema (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3730285,
+      "sha256": "379c54d614e8009b21cd403e9ee9672dfa602cfa7e3ad111f900750fafbf3c81",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "garota-de-ipanema"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/garota-de-ipanema/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Hino do Ceroulas (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 1819794,
+      "sha256": "68c91f935fe694c28031e2dfaf814e51ae0c2461156ede08fdd172dfed959b96",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "hino-do-ceroulas"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/hino-do-ceroulas/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/I Saw You Saying (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3438028,
+      "sha256": "872303bdd64f96ed1f8bfa5f92ce1198fbfdf8036c3991dfa7ae793002f8a15d",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "i-saw-you-saying"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/i-saw-you-saying/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Is This Love (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3824326,
+      "sha256": "690a23d5be7be171584f2bbe1df1e52035c2f23807b4cb722efc204aef5f7cac",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "is-this-love"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/is-this-love/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Lourinha Bombril (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 2534504,
+      "sha256": "946cab15123eaa3739d4f4114f1882cc042f3f471b6ff485b19719a2b3a55250",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "cromado-bombril"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/cromado-bombril/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Lua de Cristal (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 4679069,
+      "sha256": "7d978edabbc971234dacc9450405fb18bb2bfd5689d38562264e57837dae7bb3",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "lua-de-cristal"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/lua-de-cristal/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Me Dê Motivos (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 5096594,
+      "sha256": "b4c895f34994c3985cc1dbd87a9397d9b07c5869f4261de052bf22ce6d5906c8",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "e-me-de-motivos"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/e-me-de-motivos/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Me Usa (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3274316,
+      "sha256": "c24c4942e98b3147e04fd1cd7c6ce6ba875d3ee593a7631f38af9cb2b0dbcb2d",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "pelando-com-prazer"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/pelando-com-prazer/assets/karaoke-referencia-1.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Me Usa Pedalando (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3286413,
+      "sha256": "7037681ff46ec74430b7ca0538bec9bc6eee5435e8f01588487e54ceb5299c45",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "pelando-com-prazer"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/pelando-com-prazer/assets/karaoke-referencia-2.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Me apaixonei pela pessoa errada (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3201887,
+      "sha256": "4c84a9234be35866a125637eafb0ff002cabd39439597607aa1a6e9654925155",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "eu-me-apaixonei-pela-pessoa-errada"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/eu-me-apaixonei-pela-pessoa-errada/assets/karaoke-referencia-2.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Meu Erro (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3357048,
+      "sha256": "0c3ba76aff09d0d3750fc6d97ffa089c4dfb97a2f875ae765e59fc7cf98c0e11",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "meu-erro"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/meu-erro/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/No Caminho do Bem (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 2545371,
+      "sha256": "f8981fa55bcf907cbd460189cdc30d7e101fc204e46b897eec94c6127b9afe90",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "no-caminho-do-bem"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/no-caminho-do-bem/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Não devo nada a ninguém (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3105018,
+      "sha256": "65b792eacc4f39a35cd754d6986e1a10d0b68ae899f728feb3e82b6628c5047f",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "nao-to-atropelando-ninguem"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/nao-to-atropelando-ninguem/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/O Bom (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 2715480,
+      "sha256": "7adb6a312727e0e89e44b8eecf87b56bba601aaafe931ebbc9584d29643462ff",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "o-bom"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/o-bom/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/O canto dessa cidade (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3219539,
+      "sha256": "4b060e8a17d255b172f77db0180c4602746a34f726287ba01170fb3732858f43",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "o-canto-dessa-cidade"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/o-canto-dessa-cidade/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Olha O Que O Amor Me Faz (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3603546,
+      "sha256": "070979dd928c5743e4afa111e5926a3636cd6467c2027af9aec79d1fb1330f02",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "olha-o-que-o-alcool-faz"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/olha-o-que-o-alcool-faz/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Para tirar o coco (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 2573399,
+      "sha256": "f1df4a3dec00081edcddf09524ed451abcf8e44081b86e09488999832ceddcdf",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "a-rua-e-reta"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/a-rua-e-reta/assets/karaoke-referencia-1.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Pra tirar coco A rua é reta (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 2572956,
+      "sha256": "1cd765ad3e40669ff8721a87953dd415edf74eda72e07bc76631751089f96239",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "a-rua-e-reta"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/a-rua-e-reta/assets/karaoke-referencia-2.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Quando você passa (Turu turu) (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3537090,
+      "sha256": "3b11d0f3803b973a82112a994af22745adb2cf019081b9a53c4833a03c622640",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "quando-voce-passa-bibi-bibi"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/quando-voce-passa-bibi-bibi/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Quatro Estações (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 4018259,
+      "sha256": "e60217b09a30d5621c95087a446f7cd1ae96b8fa185a12d5da01a4e01959d6cb",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "quatro-carrocratas"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/quatro-carrocratas/assets/karaoke-referencia-2.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Raposa e as Uvas (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3617854,
+      "sha256": "4a05ecb55479efba6225707f164efa807bc4cf6677c005823a97a5b940306a5b",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "raposa-e-as-uvas"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/raposa-e-as-uvas/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Só Love (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3729449,
+      "sha256": "9c7c32b05a09f6e64d41e91bf0e394c6b03c05c4ecadd98b66b8ebeedf0bcd9e",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "me-move"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/me-move/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Telegrama (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 4519392,
+      "sha256": "6079baac5dbcec351b8581be9adba4886412028424f6d63292ba888616c43558",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "na-grama"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/na-grama/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Tesouro do Pirata (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3852649,
+      "sha256": "923143c291df8983e94cffb182efc56311d40244d7e081982391734479cfd952",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "motorista-piada-olha-o-busao"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/motorista-piada-olha-o-busao/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Tremendo Vacilão (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3584320,
+      "sha256": "8592d84164855fdb9d20d8e36167c3ba970752d6c04188abecfeaa68df44d7ca",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "tremendo-vacilao"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/tremendo-vacilao/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Use Your Love (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3851493,
+      "sha256": "48c490ae4b8f6a273d5dd1b9f0639d1ce35ae9d45547a44fb888c3349b3547b7",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "eu-so-quero-andar-de-bike-em-paz"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/eu-so-quero-andar-de-bike-em-paz/assets/karaoke-referencia-1.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/What's Up (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 4625554,
+      "sha256": "b771876837591570df538be2acbce3df9a8f4b93df0c8e3c76f542cc4c29e24b",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "what-s-up"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/what-s-up/assets/karaoke-referencia.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Your Love (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 3853067,
+      "sha256": "16e427ef3d72cd0f571628d9c97690f5da092c5fd22cbe5cf4baecc7f40a39e2",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "eu-so-quero-andar-de-bike-em-paz"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/eu-so-quero-andar-de-bike-em-paz/assets/karaoke-referencia-2.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/À Palo Seco (Karaokê).mp3",
+      "kind": "karaoke_audio_mp3",
+      "sizeBytes": 2404811,
+      "sha256": "78dc9cf3f86cbc25dd0b2d7159017bd401e277c5a678cd62aabd654c4d1740f0",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "moda-so-de-burgues"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/moda-so-de-burgues/assets/karaoke-referencia-2.mp3"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Alceu_Valença_Agalopado_1977_accompaniment_A_major_83bpm_447hz.m4a",
+      "kind": "instrumental_m4a",
+      "sizeBytes": 3307117,
+      "sha256": "e2cac594dc3e718702319484056a042b826c6365014ffd9be219e0a25848b720",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "atropelado"
+      ],
+      "assetType": "instrumental",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/atropelado/assets/instrumental-referencia.m4a"
+      ],
+      "notes": "Acompanhamento instrumental da referência recebido em 2023; direitos a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Backstreet_Boys_I_Want_It_That_Way_Official_HD_Video_accompaniment.m4a",
+      "kind": "instrumental_m4a",
+      "sizeBytes": 3595767,
+      "sha256": "8c0848a51b360bd1924f6ee1ca11915509f7f924466f358d95b794e31760ad29",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "i-want-it-that-way"
+      ],
+      "assetType": "instrumental",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/i-want-it-that-way/assets/instrumental-referencia.m4a"
+      ],
+      "notes": "Acompanhamento instrumental da referência recebido em 2023; direitos a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Bella_Ciao_Música_Original_de_la_Serie_la_Casa_de_Papel_Money_Heist.m4a",
+      "kind": "original_audio_m4a",
+      "sizeBytes": 2276591,
+      "sha256": "351fdbe5072610fb60b31ff8c6347371296f679e54f0e5debe9469f983309eb9",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "nao-leve-a-mal"
+      ],
+      "assetType": "original_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/nao-leve-a-mal/assets/musica-referencia.m4a"
+      ],
+      "notes": "Gravação original da música de referência recebida em 2023; direitos autorais a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Bruno e Marrone - Dormi Na Praça (1994).m4a",
+      "kind": "original_audio_m4a",
+      "sizeBytes": 3439225,
+      "sha256": "e8433dcd01c75fc8e499bdc867c8bf8a2588e5bbfd84241dddd81bf05dfde175",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "cai-na-vala"
+      ],
+      "assetType": "original_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/cai-na-vala/assets/musica-referencia.m4a"
+      ],
+      "notes": "Gravação original da música de referência recebida em 2023; direitos autorais a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/CHICO BUARQUE ATÉ O FIM-accompaniment-E major-70bpm-442hz.m4a",
+      "kind": "instrumental_m4a",
+      "sizeBytes": 2365698,
+      "sha256": "47c5e2edf53f08e725d8d2ec861f3dd6d50c7fc833fb12811e5b276db285ad70",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "ate-o-fim"
+      ],
+      "assetType": "instrumental",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/ate-o-fim/assets/instrumental-referencia.m4a"
+      ],
+      "notes": "Acompanhamento instrumental da referência recebido em 2023; direitos a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Chico_Science_&_Nação_Zumbi_Manguetown_accompaniment_E_minor_133bpm.m4a",
+      "kind": "instrumental_m4a",
+      "sizeBytes": 3213562,
+      "sha256": "1fca39d6378ea4243c007bfee44c119a9c8f022f9e4b44016d67b745acb71b49",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "informal"
+      ],
+      "assetType": "instrumental",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/informal/assets/instrumental-referencia.m4a"
+      ],
+      "notes": "Acompanhamento instrumental da referência recebido em 2023; direitos a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Clara_Nunes_Feira_de_Mangaio_accompaniment_B_minor_105bpm_442hz.m4a",
+      "kind": "instrumental_m4a",
+      "sizeBytes": 3273015,
+      "sha256": "b3ae1ba4b8f0addef61bb06e5230040ef1446eebd6d818eb9f991b362a1489b3",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "freia-que-eu-pedalo"
+      ],
+      "assetType": "instrumental",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/freia-que-eu-pedalo/assets/instrumental-referencia.m4a"
+      ],
+      "notes": "Acompanhamento instrumental da referência recebido em 2023; direitos a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Eu Amo Você-accompaniment-E major-62bpm-444hz.m4a",
+      "kind": "instrumental_m4a",
+      "sizeBytes": 3960304,
+      "sha256": "24ff6bf6cc6062729d93ef264b2f009c27b3fe0d5d08a63579ee88438976c910",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "dopamina"
+      ],
+      "assetType": "instrumental",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/dopamina/assets/instrumental-referencia.m4a"
+      ],
+      "notes": "Acompanhamento instrumental da referência recebido em 2023; direitos a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/MEU CASAMENTO - KILOUCURA.m4a",
+      "kind": "original_audio_m4a",
+      "sizeBytes": 4631927,
+      "sha256": "bf84e8f776523c92edbc805554c0a8103b9b8d9064844486187fad406cfc2fdd",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "meu-casamento"
+      ],
+      "assetType": "original_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/meu-casamento/assets/musica-referencia.m4a"
+      ],
+      "notes": "Gravação original da música de referência recebida em 2023; direitos autorais a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Molejo_Brincadeira_de_Criança_accompaniment_E_minor_107bpm_441hz1.m4a",
+      "kind": "instrumental_m4a",
+      "sizeBytes": 3751758,
+      "sha256": "10e0d31fcbd38401e9b5f94c892bc22d5ee66aff2318f4b019228359a25332e9",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "brincadeira-de-crianca"
+      ],
+      "assetType": "instrumental",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/brincadeira-de-crianca/assets/instrumental-referencia.m4a"
+      ],
+      "notes": "Acompanhamento instrumental da referência recebido em 2023; direitos a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Otto - Filha-accompaniment-B minor-103bpm-440hz.m4a",
+      "kind": "instrumental_m4a",
+      "sizeBytes": 4888323,
+      "sha256": "2eea9894c65ead3bea840ecf89bed2018765b62e276a0ed9860ac400ddb8333f",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "seta"
+      ],
+      "assetType": "instrumental",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/seta/assets/instrumental-referencia.m4a"
+      ],
+      "notes": "Acompanhamento instrumental da referência recebido em 2023; direitos a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Pelas Ruas Que Andei.m4a",
+      "kind": "original_audio_m4a",
+      "sizeBytes": 3006758,
+      "sha256": "51bb5ce5b035394b08bfedff02025158c00f49dfb8e9f49a39287dd77fcec4ec",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "pelas-ruas-que-andei",
+        "pelas-ruas-que-andei-2"
+      ],
+      "assetType": "original_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/pelas-ruas-que-andei/assets/musica-referencia.m4a",
+        "parodies/pelas-ruas-que-andei-2/assets/musica-referencia.m4a"
+      ],
+      "notes": "Gravação original da música de referência recebida em 2023; direitos autorais a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/São João na Roça.m4a",
+      "kind": "original_audio_m4a",
+      "sizeBytes": 2916820,
+      "sha256": "57493ac4ba76b7583af19ae3d6611bbe3c3472e1b5136e7edcecce2e3c9a5851",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "sao-joao-do-cicloacao"
+      ],
+      "assetType": "original_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/sao-joao-do-cicloacao/assets/musica-referencia.m4a"
+      ],
+      "notes": "Gravação original da música de referência recebida em 2023; direitos autorais a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Tom_Zé_Vai_menina_amanhã_de_manhã_Go_A_Girl_Tomorrow_Morning.m4a",
+      "kind": "original_audio_m4a",
+      "sizeBytes": 2219405,
+      "sha256": "84bd7c2abe57a8db6ca9325fda9af16ad14b4fbf421eb3a374f3016efef41aa3",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "menina-amanha-de-manha"
+      ],
+      "assetType": "original_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/menina-amanha-de-manha/assets/musica-referencia.m4a"
+      ],
+      "notes": "Gravação original da música de referência recebida em 2023; direitos autorais a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Vital E Sua Moto.m4a",
+      "kind": "original_audio_m4a",
+      "sizeBytes": 3136342,
+      "sha256": "5f71fa8206940b85d136553081d9bee7556e2a2e64a0a35cdda26ddb01089457",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "vital-e-sua-bici"
+      ],
+      "assetType": "original_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/vital-e-sua-bici/assets/musica-referencia.m4a"
+      ],
+      "notes": "Gravação original da música de referência recebida em 2023; direitos autorais a confirmar."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/À PALO SECO - BELCHIOR     KARAOKÊ.m4a",
+      "kind": "karaoke_audio_m4a",
+      "sizeBytes": 3359668,
+      "sha256": "6182d709b94a189a2e420f9b57accd3da5d8e2d38be96b9016d82f16db0d5d26",
+      "action": "registered-pending-audio",
+      "mappedSlugs": [
+        "moda-so-de-burgues"
+      ],
+      "assetType": "karaoke_audio",
+      "rightsStatus": "pending",
+      "destinations": [
+        "parodies/moda-so-de-burgues/assets/karaoke-referencia-1.m4a"
+      ],
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/A Barata.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 531,
+      "sha256": "7bf504165c4e530c9ae3f76ef612b831faad727859c710ddc215c826d45c111a",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "a-ciclofaixa"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Agalopado.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 853,
+      "sha256": "e522ebd24b48674c8e4fdc6759b7ff0d8fda1cf9e9edb5b076d7b996be2a0eeb",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "atropelado"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Ana Maria.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 570,
+      "sha256": "25406f51cf00aaa8c399f8cf4b24504266c46666982a208096f75cea3503d07a",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "ana-maria"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Apesar De Você - Lado A.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1507,
+      "sha256": "90aec62c26a7a5703f2b86d9b9e07f81104ca43accdb30599a6fc9469e20649f",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "apesar-de-voce-lado-a"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Apesar De Você - Lado B.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1477,
+      "sha256": "6e6b6847f8938925742bbb85fc6a12690f986dfed06946fbf0c5f90dc03a5644",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "apesar-de-voce-lado-b"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Aquarela - Lado A.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1587,
+      "sha256": "9ad2248fa72c613f885b8ce78bf6f5900aed841c8eb3fb5f955a3d087ac3f655",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "magrela"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Aquarela - Lado B.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1632,
+      "sha256": "6d33e326cf6ed7b1bc03987433bc31811c19aae83f61d3388922737d466e3441",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "magrela-versao-2"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Até O Fim.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 618,
+      "sha256": "e380aa9bcba11d2d96a837bc87976d583ce13628ac3f4f0e4f4dab757304413a",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "ate-o-fim"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Baile De Favela.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1405,
+      "sha256": "618575bfdc5495463fc593c01874fda4af0ac7325baf555d7292f3b71ce2210c",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "bike-ou-magrela"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Bella Ciao (Não Leve A Mal).md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1053,
+      "sha256": "7a3c4782bedc746e303aeb91d41caddd156e1cf4ad3eeccf7b76966e6e91b703",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "nao-leve-a-mal"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Bom Senso.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1296,
+      "sha256": "06b7cfcef6bde1670a203abba744f1d44af72899597a150dc137e0a8e187942f",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "bom-senso"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Brincadeira De Criança.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1988,
+      "sha256": "c546fd2a622ee9fd0dbe675579bcf3c782ccbd11b95403a4fa2979ff002dfcce",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "brincadeira-de-crianca"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Caravana.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 214,
+      "sha256": "8d75655c741246e17fc1032b2671f1b80488245f2446c97cdc649c7ff552e5e4",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "caravana"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Cheia De Manias.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1408,
+      "sha256": "d4bccb0fc49bbf07f342a2560e09739855d954a442dafcdbabf4fe46b058ef5b",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "cheia-de-manias"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Cohab City.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 511,
+      "sha256": "74ecb11ebd9342ac0bd86b93bce44dee80cad113bb9f09cf95c7a7bf03745755",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "mamede-cicloes"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Como A Culpa É Minha_.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1462,
+      "sha256": "22c119b931b52368562752e614d048d1e01c5dc57a73aca9689233a0b8c6b9ff",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "como-a-culpa-e-minha"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Dança Da Manivela.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1139,
+      "sha256": "977c349778131b4970317eeb0fdc4e5cf3e9d5b833918e86837f732ff5ef6d6d",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "danca-da-manivela"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Escravos De Jó - Lado A.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 182,
+      "sha256": "6fa675e756aa27b68b861ceaa076a1fbd66c96edeaeb539bcd0664df4ecae944",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "escravos-da-carrocracia"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Escravos De Jó - Lado B.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 368,
+      "sha256": "8f90b9f4bd2e2e76e95cea940bac9f847d6aa4821c1c93887d3e7029c4c37dab",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "escravos-de-jo-versao-b"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Essa Tal Liberdade.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1826,
+      "sha256": "1683a903f504141375bd8af191630a91dd23263232d50ed3e8e2df7b150c3f5b",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "essa-tal-liberdade"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Estrada De Santos.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1260,
+      "sha256": "36a8547ab707e9e8ebea983c208b106d9fa00884b31a7551dc816cebd775eed0",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "estrada-de-santos"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Estrelar.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 577,
+      "sha256": "496aef769a2f82c2a257e25c435d1ce4c5eee00b1a6b2ad418593748d1cb1ce8",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "pedalar"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial. Usada para criar a ficha nova."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Eu amo você.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 737,
+      "sha256": "a4822a8cfe73bb5ceef0be933c3c63cc0aaf539697f9b2234157f70ee18f3951",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "dopamina"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial. Usada para criar a ficha nova."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Evidências.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1964,
+      "sha256": "8290afe1b7a77193534a1f08a3d2d7d7324ac51e8aaae75bf2983f2e31613cb4",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "evidencias"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Feira De Mangaio.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1187,
+      "sha256": "b116897cdb1b9cfd4f17064ec73a447db6866b80b5611cb4f2e893efdd412612",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "freia-que-eu-pedalo"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Festa Do Interior.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1430,
+      "sha256": "831539c67125e420387479ece2abe9e3ea505d4ef617567ab483f2a9420750ee",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "festa-do-interior"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Filha.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 759,
+      "sha256": "ec8db61f4910acd399a0a2c521c95df49ae101e884bcd6e72e1797a499933158",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "seta"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Garota De Ipanema.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 893,
+      "sha256": "413c6a1d8d1b28f45b0f4b8bada19eff9b4826295d41897c37db264a0b237672",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "garota-de-ipanema"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Hino Do Ceroulas.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 426,
+      "sha256": "9cb2566fed05cf5814b1cb6ad4e442df3b9695288f007d723402fc25e5d6b7cc",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "hino-do-ceroulas"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/I Saw You Saying.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1057,
+      "sha256": "7a8531f22c200902090c5ed07daa574829a90c893882fd5c61d262612beabc88",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "i-saw-you-saying"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/I Want It That Way.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1298,
+      "sha256": "7c163e3d36d36558aa9c5d87c71b135554f52b02973d738112bb4c6e78299c58",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "i-want-it-that-way"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial. O arquivo contém também a letra de IS THIS LOVE ao final."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Lourinha Bombril.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1553,
+      "sha256": "989227c7d0e7f8dc8da7c6c0b586e0be2897eda6a061f6c3ab7336860f813e1c",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "cromado-bombril"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Lua De Cristal.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1942,
+      "sha256": "9f65edaacd1e6e57daee84891157d03582bd4d950b16a126adb5a3038a4874c5",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "lua-de-cristal"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Manguetown.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1345,
+      "sha256": "eee25867687ff1216a4dc74b46a35bc1b6a05270a66091923cf4f76bd88b5622",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "informal"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Me Apaixonei Pela Pessoa Errada.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1931,
+      "sha256": "5b35ae3f0f8c09a3b4ea1c546f0c9cb412ecac4afecd8d84c8641558abd7ecf7",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "eu-me-apaixonei-pela-pessoa-errada"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Me Dê Motivos.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1542,
+      "sha256": "1e9f5c6dd02ab64d3b7826655c36c841b61bb76635b81613d4dc43b8bc9e180c",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "e-me-de-motivos"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Me Usa.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1174,
+      "sha256": "dda0618e198958d5ef7ab90f34bf634ec3aa3fdb94dd7c30748d0aedeb279731",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "pelando-com-prazer"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Menina Amanhã De Manhã.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1028,
+      "sha256": "ab3aa62c439e7525e77fbcd0edb194414302273aeca9b4c69f1515189360fa52",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "menina-amanha-de-manha"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Meu Casamento.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1968,
+      "sha256": "fcb5349812ea6175fe8c18264edffca1dfda4f0cc16bccc090dfcea76972139c",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "meu-casamento"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Meu Erro.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1135,
+      "sha256": "ec94aaa569bdb34ae3c6dc68434c3e5b124b42ff3dc306b05f72889548814b2a",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "meu-erro"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Meu Maracatu Pesa Uma Tonelada.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 953,
+      "sha256": "dd62cddaa1aa6851189d031f8f0855ffae6cdbb21f79a262572528705d62ad9b",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "minha-bicicleta-pesa-uma-tonelada"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/No Caminho Do Bem.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1068,
+      "sha256": "b7c1a004374234e6e8b124a44c43e4adaa80f96794bc7c5e42bca79de12b07f2",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "no-caminho-do-bem"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Não Devo Nada A Ninguém.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 997,
+      "sha256": "04d7b43bccbf4ffdb990422115585d6180715d7c282d7ed547e6e32f89bc81a0",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "nao-to-atropelando-ninguem"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/O Bom.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1352,
+      "sha256": "3aed16e1345c44d651198de3e321216f0af3c8174d756c8b67ef695d76980cc2",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "o-bom"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/O Canto Dessa Cidade.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1358,
+      "sha256": "ad26c687dd86c2c783b45eb13b197a16d8086ad217851dc25edf98173d679b65",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "o-canto-dessa-cidade"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Olha O Que O Amor Faz.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1291,
+      "sha256": "514af283c34467b9f5a4ae60c1342c96a008153474d1e6354db059f92a500f1b",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "olha-o-que-o-alcool-faz"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Para Tirar Coco.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1356,
+      "sha256": "e7a0d6b8fcbd571eea2d01a30885af4ebce4f6c92cb7d57393aec9e36008187b",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "a-rua-e-reta"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Pelas Ruas Que Andei.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 573,
+      "sha256": "17a5edb0e757c08386e9e47f95c15512e4bb7d24a021107baef281711a9b65d0",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "pelas-ruas-que-andei"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Quando Você Passa (Turu Turu).md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1774,
+      "sha256": "eb3fd66b904b0b5cf734890d195e1951d650879a63b8450b9f66c0d8183cc444",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "quando-voce-passa-bibi-bibi"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Quatro Estações.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1764,
+      "sha256": "c1939ce609cb59d601309e03673b33fa6584f52d009f23cee3e876c160928369",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "quatro-carrocratas"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Raposa E As Uvas.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1735,
+      "sha256": "b228da018923fcbdcd4d9d1928bb9d24a816d7cec3bb73f6805439a0da79e3dd",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "raposa-e-as-uvas"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/São João Na Roça.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1143,
+      "sha256": "fe3b5b8df239e74a7d471c4ec7682f781585f53951c1bbcd759912f1b10f65c0",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "sao-joao-do-cicloacao"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Só Love.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 2000,
+      "sha256": "457c63802d04f1bf716e4409d916808afc2ac2eb9f3af8f2620c695502461a8f",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "me-move"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Telegrama.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 2431,
+      "sha256": "f36250fe4ce3993268bbe6d2f38fe22631ae9a4d19132814b4cfa7b6f130900b",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "na-grama"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Tesouro Do Pirata (Olha A Onda).md",
+      "kind": "lyrics_md",
+      "sizeBytes": 2445,
+      "sha256": "ec37ee8d8c0f945504c0beded29f55de515940677e36cd3e76de12f1848876da",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "motorista-piada-olha-o-busao"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Tremendo Vacilão.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 763,
+      "sha256": "eca0edccb8566e961198262f4b525bfc260d256452ab3bcef2b8d018b2dd340f",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "tremendo-vacilao"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Use Your Love.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1137,
+      "sha256": "aa8e3a0dbbee18ec6d4e92fdceac7219c4604f94414c515a68d4df378b384c08",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "eu-so-quero-andar-de-bike-em-paz"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Vital e Sua Moto.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1217,
+      "sha256": "0e44ae0e9b2bfed446287d59562e59e2ef3f54adfaf06122eb1148cd91d6d926",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "vital-e-sua-bici"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/What’s Up.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1518,
+      "sha256": "9e738c567f03fbc8c23a67c52f3d0d5bcf302ea21ef4f0e52a416ef0b52741ca",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "what-s-up"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/À Palo Seco.md",
+      "kind": "lyrics_md",
+      "sizeBytes": 1183,
+      "sha256": "07e7c2df7d60d15836b4c2252db5719dcf1cb8c124ab2a6a5d4b2ed8d274a913",
+      "action": "mapped-lyrics-source",
+      "mappedSlugs": [
+        "moda-so-de-burgues"
+      ],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Letra em Markdown recebida em 2023; usada como referência editorial."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/A Barata - A Ciclofaixa.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 33252,
+      "sha256": "7c1f76fda95076c4e4678cb7f251ac4b057c7a6102c0cd1ab115db5d123843f9",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Agalopado - Atropelado.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 31239,
+      "sha256": "ef818c8c2e6b3d4993b4d26b1a0e813d16ac7d4fb6695362584cc92e2f52e6e1",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Apesar de você - Um pedal e você.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 25343,
+      "sha256": "da03dc5a7fb43ff322ecbe914a429052bd7fb7056577083f63eb813b15990016",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Até o fim - Caí do Selim.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 24653,
+      "sha256": "990320e94641b5298fa3db7e2ec4da70f323da5e5194d6757af948af74f7da36",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Bella Ciao - Não leve a mal.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 32607,
+      "sha256": "5fb86634a1d09dfaf2fbd2f9f1eea118e3e2da43b8447b7fd1d02cd4dd4e3e3a",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Brincadeira de Criança - A Cidade pra Criança.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 29355,
+      "sha256": "64c487a88d9d068e57762b10c23360015a2ff54c21f30db0215b03913d13302d",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Caravana - Savana.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 26103,
+      "sha256": "5aebe0b7b43d0a582235695ad3e882452726241171ffbb0c57a8489f6e9b005b",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Estrelar - Pedalar.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 26880,
+      "sha256": "7d47335c72909093bcb558841b2b8247913962e6a2194d8475c07f0666bdf0cb",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Eu amo você - Dopamina.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 25331,
+      "sha256": "6911158f13ddefe82d5db8a1a55f9a51657e6af4be6c3c91368139b9279d355e",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Feira de Mangaio - Freia que eu pedalo.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 22756,
+      "sha256": "313218b2dbea1f9f8879887d792381d5971a4b05c9bf75289f00ab5a8a4b92f4",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Filha - Seta.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 24513,
+      "sha256": "8053513ae206749e119b65490cac5e9b3fab7a38778df34c235f5166e88b4701",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Folga em todas as juntas.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 31711,
+      "sha256": "398f17b59a2f121b912d8d797cb13a039cbc18cb7cc42d59f6bd0e8150dc5a06",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Hino do Ceroulas - Eu vou esse ano de bike.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 27186,
+      "sha256": "4723be6d7baddb9f03319c713b17018a4ec416a6512cef9ef7adbae2d97f1874",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/I saw you saying - # Eu não te vi.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 22955,
+      "sha256": "a2bdba9d995ef8c18faf2f0b855efea0b1d7b7c1baec0c6ede4eeff5f399ed67",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/I want it that way - Meu IPVA.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 21027,
+      "sha256": "b99b3c43b8cb404d2d0e9047b4f6f6c815097e899e07ade1185287a541a42e31",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Is this love - Meu guia.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 23833,
+      "sha256": "7602c6ead60ab559f9413a1f8b12683ea1b973cdbd9fcf3900d2619e378e5aa8",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Manguetown - Informal.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 30315,
+      "sha256": "42b3b6d001ea8d41ff6205c5a12f47c4bdc1d147b92cd765129fd0808880a481",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Me usa - Pedalando com prazer.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 30835,
+      "sha256": "9e4c84016dc0212c9ded4118b3849b6fc22c62955bb3c7ad953aabcd8cff8746",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Meu casamento - Tô atrasado.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 29256,
+      "sha256": "450da8243d4b74131dc6f6c0c016e9940356731f5164e409d43104c76acbec40",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Na Grama - Telegrama - Kikarrookê.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 22788,
+      "sha256": "b25c58ccbaa4f222cef962555061f9e117db0fc257ed4dbc727f2ebbf5f1d91e",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Pedalar - Estrelar - Kikarrookê.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 26880,
+      "sha256": "7d47335c72909093bcb558841b2b8247913962e6a2194d8475c07f0666bdf0cb",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Pelas ruas que andei - Procurei, procurei, procurei.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 35020,
+      "sha256": "8a3e47d757060d67b10f2d341baa939df7e27fd81a7710519e23a3fe0d14cbd6",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Raposa e as Uvas - Folga em Todas as Juntas.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 31711,
+      "sha256": "398f17b59a2f121b912d8d797cb13a039cbc18cb7cc42d59f6bd0e8150dc5a06",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/São João na Roça - São João do Cicloação.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 34245,
+      "sha256": "75fac5ab413a206599154922d15cb6756e39f68793395df5dc72b842ba6e58d0",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/Vital e sua moto - Vital e sua bici.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 27292,
+      "sha256": "c617894c5e4c93c1e69f4c564bcd48fce033d09cfcdf1bed4da5019eded6966a",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/files/À Palo Seco - Moda só de Burguês.png_thumb.jpg",
+      "kind": "cover_thumbnail",
+      "sizeBytes": 27013,
+      "sha256": "09aaf1f7877942e5986b1971457fb3874af6623b6f29f3392ce32fb66fa099ab",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura JPG gerada pelo Telegram; a capa PNG original foi usada."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_10@27-11-2023_22-28-16.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 238561,
+      "sha256": "aab90ff9faca3027f75efcb4904d2fee96a4e7193f50850ee285f2ef1cc09f9c",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_10@27-11-2023_22-28-16_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 54132,
+      "sha256": "131ba76bbec6320c828a3610c938ccbb40d45ddf6ca345be3da99c1fde2f50a6",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_11@27-11-2023_22-31-38.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 166011,
+      "sha256": "0558f9ed7daec0bac6fa8c68561daa5965c1d22ca2b09f1069872fc373df2a29",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_11@27-11-2023_22-31-38_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 44325,
+      "sha256": "c4af23d29eadad0b699b2dee5ed4d16c22ace2791f996b0ee52887e9fae83200",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_12@27-11-2023_22-43-33.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 171111,
+      "sha256": "55cae97cf6c49fa96f745ca0b19daf2d9bfa5a2644bf57544f182584323a4320",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_12@27-11-2023_22-43-33_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 49420,
+      "sha256": "7299aa36f032a4299e7803a5fe5849a314224e5261683a6c3518967e37cc5b67",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_13@27-11-2023_22-44-46.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 322562,
+      "sha256": "24ac1acf544c9941fbc6872017d2abda29282164ade6c6ee74d3c4d2a5c06ff6",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_13@27-11-2023_22-44-46_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 64267,
+      "sha256": "396a6391636ef4fb51233889b231e0d235c0230e15abb1e772e83eedffa91e88",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_14@27-11-2023_22-54-50.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 215071,
+      "sha256": "9ffdbe0f003d9f085d3803972ff54099412d25b3c55627a0ba80e9b30692bc97",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_14@27-11-2023_22-54-50_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 51975,
+      "sha256": "676de0edd1ef702c08a42e72b5bfdf58b6b4a2a418af922d28f3a9b4b0579689",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_15@27-11-2023_22-57-45.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 305098,
+      "sha256": "b0c264e3cd9d8d0bb960df59a0590fc2ee8a7eb48bcf305b05bd82e958ebfb75",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_15@27-11-2023_22-57-45_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 63489,
+      "sha256": "1539fc77ec2959c363479fa6bd84d52442e42fcbcdad0bf85cc646bb40823ada",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_16@27-11-2023_23-00-44.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 329788,
+      "sha256": "dd4f717a69fd0cc12a2125851509e0069c3b8c738cf42aad1664d6b685b8cc4b",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_16@27-11-2023_23-00-44_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 81896,
+      "sha256": "7ab57fe63cd89421ae6551b338dbd8620d8fa9f8f348ffd25951632ee3490f6a",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_17@27-11-2023_23-04-21.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 373403,
+      "sha256": "55be30fc71316259a1af34b556d25aa88c86b2c4049bcd9e1eb6c799f33278e9",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_17@27-11-2023_23-04-21_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 79069,
+      "sha256": "3f165700f2896c98d07351aa7045623d0b4417bd59145584fed1d9c3b876fc5a",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_18@27-11-2023_23-06-58.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 245181,
+      "sha256": "65ecbfe2374f78ddcd91dda8c506b2553094d9660e43f1590f77e9111fad86a9",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_18@27-11-2023_23-06-58_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 61113,
+      "sha256": "9da7ad20c201ecadf9cae1fa3f6222182b75ae91e1c5e74da5de020811da1552",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_19@04-12-2023_08-52-55.jpg",
+      "kind": "screenshot",
+      "sizeBytes": 138295,
+      "sha256": "1eb08606ef240b92f9cbe4e747f1648737d056c5910f865e09e36086c28ff1b5",
+      "action": "ignored-screenshot",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Captura da lista de vídeos do canal no YouTube (2023); sem uso como asset."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_19@04-12-2023_08-52-55_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 24451,
+      "sha256": "63b4e0b6e7ebc306af2456cd2ae05e79415985184d009a4e9c307feff09c1f29",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_1@27-11-2023_21-31-05.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 253198,
+      "sha256": "9020109752059f37eaddc0ebb71a783e4004c6591e2a783802daea7da73651d9",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_1@27-11-2023_21-31-05_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 66295,
+      "sha256": "b91e5f479dad35418da63980fac629cfd72f8302539f4d21a99f6ef941f93cd8",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_2@27-11-2023_21-40-36.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 231116,
+      "sha256": "c3f800adaddb3bd3738c9befb359472ec68b12d5ff5324246a66aa7be246a125",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_2@27-11-2023_21-40-36_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 53536,
+      "sha256": "b0e9073c0842eb238082abfde1f666b1ef5748c7b65c19cae98c9b4a72ce5447",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_3@27-11-2023_21-42-22.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 255488,
+      "sha256": "65d447a5cf601b5c53888b1a7853b13f540506c10b5ef8e4faf82cd4211621e1",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_3@27-11-2023_21-42-22_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 63453,
+      "sha256": "addc70e0db85535ab9bc2fdf86807f4ff2f2d5486ea27054e2318e7e3c01a5c9",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_4@27-11-2023_21-47-58.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 254331,
+      "sha256": "2134ea92662e78ee1a0a1b5692d6f1eef44494ac65cb5dc0edca1d7dbf1672b7",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_4@27-11-2023_21-47-58_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 51683,
+      "sha256": "bc1e8d4d2f94431e4d0ebec8a27e895f11436bbe88e17f7079976f1289d5c39d",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_5@27-11-2023_21-57-37.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 286797,
+      "sha256": "95f543409cc179d175fd3795c31ce012f50d83446e3fb3f5f55e96d318d3d0ad",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_5@27-11-2023_21-57-37_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 63217,
+      "sha256": "1faa5a593f357282e0ea8b9856629bfd85f0d6343b34d623a2001e98f15955b1",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_6@27-11-2023_22-01-54.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 191775,
+      "sha256": "dc9a94205b790ebddc3c121320eab7f0ac4767f2b05232504884119714b5a05e",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_6@27-11-2023_22-01-54_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 55039,
+      "sha256": "510028d0cde765f0801814b382248585d1d6da90c4a2c431eae3d76dbd2cf7bf",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_7@27-11-2023_22-16-30.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 245464,
+      "sha256": "e72e2d1ad215d8e98777226216b57fcbc9e9fa3fc676fd7e240f97f324a4068c",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_7@27-11-2023_22-16-30_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 66825,
+      "sha256": "31796b3fd67960a862b096e84519fa61db5ef93d7a75e90e5b2e69c640b6c888",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_8@27-11-2023_22-17-21.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 281347,
+      "sha256": "6f87197e3b1824778e896865b423dc26c936e97a175474e7b802b94e662436e2",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_8@27-11-2023_22-17-21_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 54649,
+      "sha256": "ecb9a7c57d15391e7651dd32a51a769ed4a00013e36db36821c77bdf626bb527",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_9@27-11-2023_22-23-35.jpg",
+      "kind": "photo_preview",
+      "sizeBytes": 188530,
+      "sha256": "52ffbe15b2873b3a7e37f527f64f1d4372e02e99bbd67260b6ee66e9482074bb",
+      "action": "ignored-cover-preview",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Prévia JPG de capa já recebida em PNG (mesma arte); ignorada na importação."
+    },
+    {
+      "sourcePath": "ki-karro-oke-assets/photos/photo_9@27-11-2023_22-23-35_thumb.jpg",
+      "kind": "photo_thumbnail",
+      "sizeBytes": 49095,
+      "sha256": "ff08b418bb566f449a2facfb102dc4e020576f68341abc567a666ba8520ca0d4",
+      "action": "ignored-thumbnail",
+      "mappedSlugs": [],
+      "assetType": null,
+      "rightsStatus": null,
+      "destinations": [],
+      "notes": "Miniatura da exportação do Telegram."
+    }
+  ]
+}

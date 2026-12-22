@@ -14,14 +14,14 @@
   },
   "assets": [
     {
-      "type": "karaoke_video",
+      "type": "reference_karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
+      "title": "Karaokê da referência (YouTube)",
       "url": "https://www.youtube.com/watch?v=ZXiMbZcxDkU",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Karaokê da referência: \"Tropicana (Morena Tropicana) - Alceu Valença - Karaokê\" — Karaokê Show Oficial (verificado via YouTube em 2026-12-21)."
     }
   ]
 }

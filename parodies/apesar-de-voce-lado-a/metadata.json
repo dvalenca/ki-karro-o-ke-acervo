@@ -18,12 +18,62 @@
     {
       "type": "karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
-      "url": "https://www.youtube.com/watch?v=o_KBe_iM8DA",
+      "title": "Apesar de voce Um Pedal e voce   Ki karro o kê?   O karaokê da Ameciclo",
+      "url": "https://www.youtube.com/watch?v=qhHZwryU6l8",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Vídeo público do canal da Ameciclo no YouTube."
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "sung_audio",
+      "provider": "github",
+      "title": "Paródia gravada (MP3)",
+      "path": "assets/gravacao-cantada.mp3",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia_Apesar_de_Voce_André_Valença_e_Rafael_Cavalcanti.mp3"
+    },
+    {
+      "type": "cover",
+      "provider": "github",
+      "title": "Capa da paródia",
+      "path": "assets/cover.webp",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Capa recebida no acervo de assets (2023); otimizada em WebP."
+    },
+    {
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia-1.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia-2.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "type": "other",
+      "provider": "youtube",
+      "title": "Link histórico do catálogo (indisponível)",
+      "url": "https://www.youtube.com/watch?v=o_KBe_iM8DA",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link do catálogo histórico (2019); verificação em 2026-12-21 não encontrou o vídeo (HTTP Error 404: Not Found)."
     }
   ]
 }

@@ -14,14 +14,54 @@
   },
   "assets": [
     {
-      "type": "karaoke_video",
+      "type": "cover",
+      "provider": "github",
+      "title": "Capa da paródia",
+      "path": "assets/cover.webp",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Capa recebida no acervo de assets (2023); otimizada em WebP."
+    },
+    {
+      "type": "timed_lyrics",
+      "provider": "github",
+      "title": "Letra sincronizada (LRC)",
+      "path": "assets/letra.lrc",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gerada a partir do projeto .kleproj recebido em 2023."
+    },
+    {
+      "type": "kary_project",
+      "provider": "github",
+      "title": "Projeto do Kary (letra sincronizada)",
+      "path": "assets/projeto.kary",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Convertido do projeto .kleproj recebido em 2023; importável no Kary. O áudio de referência não está incluído."
+    },
+    {
+      "type": "instrumental",
+      "provider": "github",
+      "title": "Base instrumental da referência",
+      "path": "assets/instrumental-referencia.m4a",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Acompanhamento instrumental da referência recebido em 2023; direitos a confirmar."
+    },
+    {
+      "type": "reference_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
+      "title": "Música de referência (YouTube)",
       "url": "https://www.youtube.com/watch?v=yHFVHKpCPa0",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Música de referência: \"CHICO BUARQUE ATÉ O FIM\" — LUBOR (verificado via YouTube em 2026-12-21)."
     }
   ]
 }

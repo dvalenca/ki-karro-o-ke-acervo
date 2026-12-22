@@ -11,3 +11,6 @@ dist-ssr
 .vinxi
 __unconfig*
 todos.json
+
+# Cópia gerada por scripts/build-catalog.mjs (assets públicos do acervo)
+public/parodies/

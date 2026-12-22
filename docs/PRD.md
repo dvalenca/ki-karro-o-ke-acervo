@@ -17,6 +17,7 @@ A Ameciclo produz paródias de músicas conhecidas com letras sobre o pedalar na
 **Fatos verificados (2026-12-21):**
 
 - O catálogo histórico é um DOCX de 2019-08-12 com **≈96 fichas** em 4 seções: sincronizadas (38), não sincronizadas (15), duplicatas/sem versão karaokê (7) e incompletas (36). Contém **53 links do YouTube**, letras, autorias e pendências (ex.: "procura lá no youtube", original desconhecido "TACATACATACA ????", letras com lacunas).
+- Em 2026-12-21 o acervo foi complementado com os assets recebidos (capas, letras em Markdown, projetos `.kleproj`, karaokês/instrumentais de referência e 17 paródias gravadas), totalizando **100 fichas**; os 19 links históricos indisponíveis foram preservados nas fichas-fonte e ocultados do site.
 - O canal da Ameciclo no YouTube tem a playlist **"Ki Karro Okê - O karaokê de paródias da Ameciclo"** com **59 vídeos** (canal `UCi3D1fwF57HBu3L-1deLRVw`).
 - O editor **Kary** (SvelteKit, em `~/code/kary-ki-karro-o-ke`) já está concluído e é o editor de produção — não deve ser recriado.
 - O servidor local **ki-karro-oke-server** (docker, FastAPI) baixa vídeos e separa áudio (`yt-dlp`, `audio-separator`, `whisper`) — usado para produzir karaokês.
@@ -94,15 +95,17 @@ Fonte de verdade: `parodies/<slug>/metadata.json` (uma ficha por paródia). O si
 type LyricsStatus = "complete" | "incomplete" | "under_review";
 
 type AssetType =
-  | "karaoke_video"  // vídeo de karaokê (YouTube)
-  | "sung_video"     // vídeo da paródia cantada
-  | "sung_audio"     // gravação cantada (ex.: programa de rádio)
-  | "karaoke_audio"  // áudio da versão karaokê
-  | "instrumental"   // base instrumental
-  | "original_audio" // áudio da música de referência (uso interno)
-  | "timed_lyrics"   // letra sincronizada (LRC etc.)
-  | "kary_project"   // projeto editável do Kary
-  | "cover"          // capa/ilustração
+  | "karaoke_video"           // vídeo da própria paródia (canal da Ameciclo)
+  | "sung_video"              // vídeo da paródia cantada/gravada
+  | "sung_audio"              // gravação cantada da própria paródia
+  | "karaoke_audio"           // áudio de karaokê da música de referência
+  | "instrumental"            // base instrumental da música de referência
+  | "original_audio"          // gravação original da música de referência
+  | "reference_video"         // link da música de referência (YouTube)
+  | "reference_karaoke_video" // link de karaokê/playback da referência (YouTube)
+  | "timed_lyrics"            // letra sincronizada (LRC etc.)
+  | "kary_project"            // projeto editável/importável no Kary (.kary)
+  | "cover"                   // capa/ilustração
   | "other";
 
 type RightsStatus = "cleared" | "pending" | "unclear" | "restricted";
@@ -143,7 +146,9 @@ interface CatalogEntry {
 Regras:
 
 - O site só renderiza um asset se `allowPlayback === true` **e** `rightsStatus === "cleared"`. Download exige adicionalmente `allowDownload === true`. Asset `restricted` nunca é listado no agregado público.
-- Mapeamento das seções do DOCX → ficha: *sincronizadas* → `lyricsStatus: complete` + asset `karaoke_video`; *não sincronizadas* → `complete` sem vídeo; *duplicatas* → ficha própria (versão alternativa) ou apontamento para a ficha principal, a decidir na curadoria; *incompletas* → `incomplete`.
+- A interface separa o vídeo/gravação da própria paródia (`karaoke_video`, `sung_video`, `sung_audio`) dos links da música de referência (`reference_video`) e do karaokê/playback da referência (`reference_karaoke_video`), além dos arquivos do acervo (`cover`, `timed_lyrics`, `kary_project`).
+- Mapeamento das seções do DOCX → ficha: *sincronizadas* → `lyricsStatus: complete` + links de referência reclassificados; *não sincronizadas* → `complete` sem vídeo da paródia; *duplicatas* → ficha própria (versão alternativa) ou apontamento para a ficha principal, a decidir na curadoria; *incompletas* → `incomplete`.
+- Os 59 vídeos da playlist da Ameciclo entram como `karaoke_video` nas fichas correspondentes (56 fichas, incluindo 3 novas criadas a partir dos assets: Pedalar, Dopamina e Caí na Vala).
 - Autoria, data e artista original **não são obrigatórios** (muitas fichas antigas não têm esses dados).
 - `catalog.json` deve validar contra `catalog.schema.json` no CI.
 
@@ -232,7 +237,7 @@ Rotas do site: `/` (lista + busca), `/p/<slug>` (ficha), `/contribua`, `/sobre`.
 
 1. **Domínio/subdomínio:** subdomínio próprio (ex.: `kikarrooke.ameciclo.org`) ou rota no site institucional.
 2. **Página standalone vs. rota no `ameciclo`:** o site nasce standalone neste repositório; avaliar migração para o monorepo institucional depois.
-3. **Links exatos de contribuição** (WhatsApp/Telegram/e-mail) para a página `/contribua`.
+3. **Links exatos de contribuição** (WhatsApp/Telegram/e-mail/GitHub/Kary) para a página `/contribua` — implementados com os contatos já públicos e os repositórios `dvalenca/ki-karro-o-ke-acervo` e `Ameciclo/kary-ki-karro-o-ke`; Daniel confirma URLs/transferência.
 4. **Licença/aviso de direitos** exibido em `/sobre`.
 5. **Grafia da marca:** padronizar "Ki-Karro-Okê" (o painel do plano de voo lista essa revisão como pendência).
 6. **Transferir o repositório** para a org `Ameciclo` no GitHub.

@@ -16,12 +16,32 @@
     {
       "type": "karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
+      "title": "No Caminho do Bem   Ki karro o kê?   O karaokê da Ameciclo",
+      "url": "https://www.youtube.com/watch?v=I8Zp_fKsy9c",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "type": "reference_karaoke_video",
+      "provider": "youtube",
+      "title": "Playback da referência (YouTube)",
       "url": "https://www.youtube.com/watch?v=12giTr1n7GM",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Playback da referência: \"Playback - O caminho do bem - Tim Maia\" — Fabiano Duarte (verificado via YouTube em 2026-12-21)."
     }
   ]
 }

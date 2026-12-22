@@ -13,5 +13,66 @@
   "catalogSource": {
     "section": "unsynchronized"
   },
-  "assets": []
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Meu IPVA (I want it that way)",
+      "url": "https://www.youtube.com/watch?v=HQEV9Q2aHWk",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "sung_audio",
+      "provider": "github",
+      "title": "Paródia gravada (MP3)",
+      "path": "assets/gravacao-cantada.mp3",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia - I want it that way - Gaia e Camila.mp3"
+    },
+    {
+      "type": "cover",
+      "provider": "github",
+      "title": "Capa da paródia",
+      "path": "assets/cover.webp",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Capa recebida no acervo de assets (2023); otimizada em WebP."
+    },
+    {
+      "type": "timed_lyrics",
+      "provider": "github",
+      "title": "Letra sincronizada (LRC)",
+      "path": "assets/letra.lrc",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gerada a partir do projeto .kleproj recebido em 2023."
+    },
+    {
+      "type": "kary_project",
+      "provider": "github",
+      "title": "Projeto do Kary (letra sincronizada)",
+      "path": "assets/projeto.kary",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Convertido do projeto .kleproj recebido em 2023; importável no Kary. O áudio de referência não está incluído."
+    },
+    {
+      "type": "instrumental",
+      "provider": "github",
+      "title": "Base instrumental da referência",
+      "path": "assets/instrumental-referencia.m4a",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Acompanhamento instrumental da referência recebido em 2023; direitos a confirmar."
+    }
+  ]
 }

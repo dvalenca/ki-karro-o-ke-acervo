@@ -13,14 +13,14 @@
   },
   "assets": [
     {
-      "type": "karaoke_video",
+      "type": "reference_karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
+      "title": "Playback da referência (YouTube)",
       "url": "https://www.youtube.com/watch?v=0yS_b8M7FOU",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Playback da referência: \"banda kitara louca play backs\" — CANAL DA MIDIA BREGA EXCLUSIVO (verificado via YouTube em 2026-12-21)."
     }
   ]
 }

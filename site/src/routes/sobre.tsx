@@ -29,9 +29,11 @@ function SobrePage() {
           vontade, divirta-se — afinal, quem canta os carros espanta!
         </p>
         <p>
-          Este site é o catálogo público do acervo: letras, vídeos de karaokê,
-          gravações cantadas e arquivos autorizados. O acervo permanente fica
-          versionado no{' '}
+          Este site é o catálogo público do acervo: letras, vídeos e gravações
+          das paródias, links da música de referência e arquivos autorizados.
+          Cada ficha separa o vídeo/gravação da própria paródia dos links da
+          música original e do karaokê/playback da referência. O acervo
+          permanente fica versionado no{' '}
           <a
             href="https://github.com/dvalenca/ki-karro-o-ke-acervo"
             target="_blank"
@@ -39,8 +41,18 @@ function SobrePage() {
             className="text-ameciclo underline"
           >
             GitHub
-          </a>{' '}
-          e os vídeos são distribuídos pelo canal da Ameciclo no YouTube.
+          </a>
+          , os vídeos são distribuídos pelo canal da Ameciclo no YouTube e o
+          editor usado para sincronizar as letras é o{' '}
+          <a
+            href="https://github.com/Ameciclo/kary-ki-karro-o-ke"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-ameciclo underline"
+          >
+            Kary Karaokê
+          </a>
+          .
         </p>
       </div>
 
@@ -60,8 +72,10 @@ function SobrePage() {
         <p>
           Paródias de autoria de integrantes e colaboradores da Ameciclo ao
           longo dos anos (os créditos estão em cada ficha). Catálogo histórico
-          compilado em 2019 e recuperado em 2026. Site construído com TanStack
-          Start, com o catálogo servido a partir do repositório do acervo.
+          compilado em 2019, recuperado e enriquecido em 2026 com as capas,
+          letras sincronizadas, projetos do Kary e gravações recebidas do
+          acervo. Site construído com TanStack Start, com o catálogo servido a
+          partir do repositório do acervo.
         </p>
       </section>
     </div>

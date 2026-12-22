@@ -16,12 +16,52 @@
     {
       "type": "karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
+      "title": "Ki Karro-o-kê? - Eu Me Apaixonei Pela Pessoa Errada",
+      "url": "https://www.youtube.com/watch?v=C7o8VtvTXUo",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Eu Me Apaixonei Pela Pessoa Errada Era carrocrata e eu nao sabia   Ki karro o kê?   O karaokê da Ame",
+      "url": "https://www.youtube.com/watch?v=tVCOZs4Tit0",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia-1.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia-2.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "type": "reference_karaoke_video",
+      "provider": "youtube",
+      "title": "Karaokê da referência (YouTube)",
       "url": "https://www.youtube.com/watch?v=xUxMsIF3srM",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Karaokê da referência: \"Exaltasamba - Me apaixonei pela pessoa errada (karaokê)\" — Aerofox Karaokê (verificado via YouTube em 2026-12-21)."
     }
   ]
 }

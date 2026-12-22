@@ -16,12 +16,32 @@
     {
       "type": "karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
+      "title": "Cheia de Manias Cheia de Buzina   Ki karro o kê?   O karaokê da Ameciclo",
+      "url": "https://www.youtube.com/watch?v=I_BRhJ-tO9o",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "type": "reference_karaoke_video",
+      "provider": "youtube",
+      "title": "Karaokê da referência (YouTube)",
       "url": "https://www.youtube.com/watch?v=8Qqof-Re98s",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Karaokê da referência: \"Raça Negra - Cheia de Manias - Karaokê\" — Clubinho do Karaokê (verificado via YouTube em 2026-12-21)."
     }
   ]
 }

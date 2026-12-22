@@ -15,22 +15,42 @@
     {
       "type": "karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
-      "url": "https://www.youtube.com/watch?v=br0TdeKBpt0",
+      "title": "Essa tal liberdade   Ki karro o kê?   O karaokê da Ameciclo",
+      "url": "https://www.youtube.com/watch?v=pPmE5BTcFXw",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
     },
     {
-      "type": "karaoke_video",
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "type": "reference_karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
+      "title": "Instrumental da referência (YouTube)",
       "url": "https://www.youtube.com/watch?v=GasEYXd8QIE",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Instrumental da referência: \"Santiago Instrumental - Essa tal de Liberdade no Sax Soprano\" — Nelson Santiago (verificado via YouTube em 2026-12-21)."
+    },
+    {
+      "type": "reference_karaoke_video",
+      "provider": "youtube",
+      "title": "Karaokê da referência (YouTube)",
+      "url": "https://www.youtube.com/watch?v=br0TdeKBpt0",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Karaokê da referência: \"Alexandre Pires (SPC) - Essa tal liberdade - Karaokê\" — Clubinho do Karaokê (verificado via YouTube em 2026-12-21)."
     }
   ]
 }

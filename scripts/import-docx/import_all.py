@@ -116,14 +116,29 @@ def infer_themes(title: str, lyrics: str) -> list[str]:
     return themes
 
 
-def make_asset(link: dict) -> dict:
+def make_asset(link: dict, links_map: dict | None = None) -> dict:
+    url = link["url"]
+    mapped = (links_map or {}).get(url)
+    if mapped:
+        asset = {
+            "type": mapped.get("type", "other"),
+            "provider": "youtube",
+            "title": mapped.get("title", "Link relacionado (YouTube)"),
+            "url": url,
+            "allowPlayback": bool(mapped.get("allowPlayback", True)),
+            "allowDownload": False,
+            "rightsStatus": "cleared",
+        }
+        if mapped.get("notes"):
+            asset["notes"] = mapped["notes"]
+        return asset
     label = (link.get("label") or "").strip().lower()
     is_sem_karaoke = label.startswith("sem karaoke")
     return {
-        "type": "other" if is_sem_karaoke else "karaoke_video",
+        "type": "other" if is_sem_karaoke else "reference_video",
         "provider": "youtube",
-        "title": "Link relacionado (YouTube)" if is_sem_karaoke else "Vídeo karaokê (YouTube)",
-        "url": link["url"],
+        "title": "Link relacionado (YouTube)" if is_sem_karaoke else "Música de referência (YouTube)",
+        "url": url,
         "allowPlayback": not is_sem_karaoke,
         "allowDownload": False,
         "rightsStatus": "cleared",
@@ -142,6 +157,12 @@ def main() -> None:
     args = parser.parse_args()
 
     data = json.loads(args.import_json.read_text())
+    links_map_path = ROOT / "import" / "links-referencia.json"
+    links_map = (
+        json.loads(links_map_path.read_text()).get("links", {})
+        if links_map_path.is_file()
+        else {}
+    )
     generated = 0
     skipped_existing = 0
     skipped_seed = 0
@@ -206,7 +227,9 @@ def main() -> None:
                 "themes": infer_themes(title, lyrics),
                 "lyricsStatus": lyrics_status,
                 "catalogSource": {"section": status},
-                "assets": [make_asset(link) for link in source.get("links", [])],
+                "assets": [
+                    make_asset(link, links_map) for link in source.get("links", [])
+                ],
             }
             meta = {k: v for k, v in meta.items() if v is not None}
 

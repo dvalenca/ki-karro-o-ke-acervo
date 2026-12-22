@@ -15,14 +15,24 @@
   },
   "assets": [
     {
-      "type": "karaoke_video",
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "type": "reference_karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
+      "title": "Karaokê da referência (YouTube)",
       "url": "https://www.youtube.com/watch?v=E4ziz_Xpjjo",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Vídeo público do canal da Ameciclo no YouTube."
+      "notes": "Karaokê da referência: \"Aquarela - Toquinho - Karaokê\" — Karaokê Show Oficial (verificado via YouTube em 2026-12-21)."
     }
   ]
 }

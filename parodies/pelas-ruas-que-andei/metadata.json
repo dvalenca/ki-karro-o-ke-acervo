@@ -17,12 +17,72 @@
     {
       "type": "karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
+      "title": "Procurei, procurei, procurei (Pelas Ruas Que Andei)",
+      "url": "https://www.youtube.com/watch?v=1MjqV1jRWnM",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "sung_audio",
+      "provider": "github",
+      "title": "Paródia gravada (MP3)",
+      "path": "assets/gravacao-cantada.mp3",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021); WAV original convertido para MP3 128 kbps. Arquivo original: Paródia - Pelas ruas que andei, procurei ciclofaixa.wav"
+    },
+    {
+      "type": "cover",
+      "provider": "github",
+      "title": "Capa da paródia",
+      "path": "assets/cover.webp",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Capa recebida no acervo de assets (2023); otimizada em WebP."
+    },
+    {
+      "type": "timed_lyrics",
+      "provider": "github",
+      "title": "Letra sincronizada (LRC)",
+      "path": "assets/letra.lrc",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gerada a partir do projeto .kleproj recebido em 2023."
+    },
+    {
+      "type": "kary_project",
+      "provider": "github",
+      "title": "Projeto do Kary (letra sincronizada)",
+      "path": "assets/projeto.kary",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Convertido do projeto .kleproj recebido em 2023; importável no Kary. O áudio de referência não está incluído."
+    },
+    {
+      "type": "original_audio",
+      "provider": "github",
+      "title": "Música de referência (áudio original)",
+      "path": "assets/musica-referencia.m4a",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Gravação original da música de referência recebida em 2023; direitos autorais a confirmar."
+    },
+    {
+      "type": "reference_video",
+      "provider": "youtube",
+      "title": "Música de referência (YouTube)",
       "url": "https://www.youtube.com/watch?v=KKwUW0Ff7gE",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Música de referência: \"Pelas Ruas Que Andei\" — Alceu Valença - Topic (verificado via YouTube em 2026-12-21)."
     }
   ]
 }

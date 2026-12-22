@@ -17,12 +17,32 @@
     {
       "type": "karaoke_video",
       "provider": "youtube",
-      "title": "Vídeo karaokê (YouTube)",
+      "title": "Lua de Cristal - Ki karro o kê? O karaokê da Ameciclo",
+      "url": "https://www.youtube.com/watch?v=DwB8yoFGIlE",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    },
+    {
+      "type": "reference_karaoke_video",
+      "provider": "youtube",
+      "title": "Karaokê da referência (YouTube)",
       "url": "https://www.youtube.com/watch?v=GYeYiPczpY8",
       "allowPlayback": true,
       "allowDownload": false,
       "rightsStatus": "cleared",
-      "notes": "Link público do catálogo histórico (YouTube)."
+      "notes": "Karaokê da referência: \"Karaokê Xuxa Lua de Cristal\" — karaokê🎤🎧SansaoVerissimo@ (verificado via YouTube em 2026-12-21)."
     }
   ]
 }

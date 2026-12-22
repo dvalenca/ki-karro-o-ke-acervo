@@ -1,0 +1,75 @@
+{
+  "catalogId": "pedalar",
+  "title": "Pedalar",
+  "slug": "pedalar",
+  "originalTitle": "ESTRELAR",
+  "authors": "André Valença",
+  "lyrics": "pra que correr?\npra que malhar?\nse é melhor\n(pedalar)\n\nmusculação\nnão faça não\nvai ser em vão\n(vem rodar)\n\nbasta montar\ndepois girar\ntente encaixar\n(pedalar)\n\num, dois e três\ntu chega já\ncom rapidez\n\n(ladeira grande)\né só não se esquentar\ne ainda pegar um sol\n\n(no dia a dia)\ne se quer dar um gás\ndeixa o carro pra trás\n\nquer\nbem-estar?\ne\nre-duzir o colesterol\npedalar\n\nmais\n\nvem\nvem tomar um simancol\npedalar\n\nmais\n\nir\naté os oitenta\nsem\ninfartar\n\nmais\n\nvem\nser mais um ciclista\n\n\num, dois e três\nmais uma vez",
+  "description": "Paródia de Estrelar sobre os benefícios de pedalar no dia a dia.",
+  "themes": [
+    "motorista"
+  ],
+  "lyricsStatus": "complete",
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Pedalar (Estrelar)",
+      "url": "https://www.youtube.com/watch?v=IBghOnVjmL8",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "sung_audio",
+      "provider": "github",
+      "title": "Paródia gravada (MP3)",
+      "path": "assets/gravacao-cantada.mp3",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia - Estrelar - André Valença e André Couto (Deco).mp3"
+    },
+    {
+      "type": "cover",
+      "provider": "github",
+      "title": "Capa da paródia",
+      "path": "assets/cover.webp",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Capa recebida no acervo de assets (2023); otimizada em WebP."
+    },
+    {
+      "type": "timed_lyrics",
+      "provider": "github",
+      "title": "Letra sincronizada (LRC)",
+      "path": "assets/letra.lrc",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gerada a partir do projeto .kleproj recebido em 2023."
+    },
+    {
+      "type": "kary_project",
+      "provider": "github",
+      "title": "Projeto do Kary (letra sincronizada)",
+      "path": "assets/projeto.kary",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Convertido do projeto .kleproj recebido em 2023; importável no Kary. O áudio de referência não está incluído."
+    },
+    {
+      "type": "karaoke_audio",
+      "provider": "github",
+      "title": "Karaokê da referência (áudio)",
+      "path": "assets/karaoke-referencia.mp3",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Karaokê da música de referência recebido em 2023 (arquivo fora do Git até revisão de direitos)."
+    }
+  ]
+}

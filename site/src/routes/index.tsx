@@ -1,11 +1,19 @@
 import { useEffect, useState } from 'react'
 import { createFileRoute, useNavigate, useSearch } from '@tanstack/react-router'
-import { Bike, Filter, Search, SearchX, Video } from 'lucide-react'
+import { Bike, Filter, Headphones, Search, SearchX, Video, X } from 'lucide-react'
 
 import { ParodyCard } from '#/components/ParodyCard'
 import { Highlight } from '#/components/Highlight'
 import type { LyricsStatus } from '#/lib/catalog'
-import { getAllThemes, getCatalog, hasKaraokeVideo, searchCatalog } from '#/lib/catalog'
+import {
+  getAllThemes,
+  getCatalog,
+  hasParodyVideo,
+  matchesThemes,
+  parodyAudioAssets,
+  searchCatalog,
+  splitThemes,
+} from '#/lib/catalog'
 
 const STATUS_LABELS: Record<LyricsStatus, string> = {
   complete: 'Completas',
@@ -13,9 +21,16 @@ const STATUS_LABELS: Record<LyricsStatus, string> = {
   under_review: 'Em revisão',
 }
 
+const STATUSES: readonly LyricsStatus[] = [
+  'complete',
+  'incomplete',
+  'under_review',
+]
+
 type Search = {
   q?: string
   status?: LyricsStatus
+  /** Temas separados por vírgula (multi-seleção on/off). */
   theme?: string
   video?: boolean
 }
@@ -23,19 +38,32 @@ type Search = {
 export const Route = createFileRoute('/')({
   validateSearch: (search: Record<string, unknown>): Search => {
     const q = typeof search.q === 'string' && search.q.trim() ? search.q.trim() : undefined
-    const status: LyricsStatus | undefined =
-      search.status === 'complete' ||
-      search.status === 'incomplete' ||
-      search.status === 'under_review'
-        ? search.status
-        : undefined
-    const theme = typeof search.theme === 'string' && search.theme.trim() ? search.theme : undefined
-    const video =
-      search.video === true || search.video === 'true' ? true : undefined
+    const status: LyricsStatus | undefined = STATUSES.includes(
+      search.status as LyricsStatus,
+    )
+      ? (search.status as LyricsStatus)
+      : undefined
+    const rawTheme = Array.isArray(search.theme)
+      ? search.theme.filter((t): t is string => typeof t === 'string').join(',')
+      : typeof search.theme === 'string'
+        ? search.theme
+        : ''
+    const availableThemes = new Set(getAllThemes())
+    const themes = splitThemes(rawTheme)
+      .filter((theme) => availableThemes.has(theme))
+      .sort((a, b) => a.localeCompare(b, 'pt-BR'))
+    const theme = themes.length > 0 ? themes.join(',') : undefined
+    const video = search.video === true || search.video === 'true' ? true : undefined
     return { q, status, theme, video }
   },
   component: Home,
 })
+
+const CHIP_BASE =
+  'rounded-full border px-3 py-1.5 text-xs font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ameciclo'
+const CHIP_ACTIVE = 'border-ameciclo bg-ameciclo text-white'
+const CHIP_IDLE =
+  'border-zinc-300 bg-white text-zinc-700 hover:border-ameciclo hover:text-ameciclo-dark'
 
 function Home() {
   const navigate = useNavigate({ from: Route.fullPath })
@@ -44,6 +72,7 @@ function Home() {
   const themes = getAllThemes()
 
   const query = search.q?.trim() ?? ''
+  const selectedThemes = splitThemes(search.theme)
   const [queryInput, setQueryInput] = useState(query)
 
   // Mantém o campo de texto em sincronia com a URL (ex.: link compartilhado
@@ -58,12 +87,12 @@ function Home() {
   const filtered = entries.filter((entry) => {
     if (query && !matchedIds.has(entry.catalogId)) return false
     if (search.status && entry.lyricsStatus !== search.status) return false
-    if (search.theme && !(entry.themes ?? []).includes(search.theme)) return false
-    if (search.video && !hasKaraokeVideo(entry)) return false
+    if (!matchesThemes(entry, selectedThemes)) return false
+    if (search.video && !hasParodyVideo(entry)) return false
     return true
   })
 
-  const hasFilters = Boolean(query || search.status || search.theme || search.video)
+  const hasFilters = Boolean(query || search.status || selectedThemes.length || search.video)
 
   /** Atualiza os critérios na URL, sem campos vazios. */
   function applySearch(patch: Partial<Search>) {
@@ -77,7 +106,7 @@ function Home() {
     const next: Search = {}
     if (merged.q?.trim()) next.q = merged.q.trim()
     if (merged.status) next.status = merged.status
-    if (merged.theme) next.theme = merged.theme
+    if (merged.theme?.trim()) next.theme = merged.theme.trim()
     if (merged.video) next.video = true
     navigate({ to: '/', search: next })
   }
@@ -87,8 +116,25 @@ function Home() {
     applySearch({ q: queryInput.trim() || undefined })
   }
 
+  function toggleTheme(theme: string) {
+    const nextThemes = selectedThemes.includes(theme)
+      ? selectedThemes.filter((t) => t !== theme)
+      : [...selectedThemes, theme]
+    nextThemes.sort((a, b) => a.localeCompare(b, 'pt-BR'))
+    applySearch({
+      q: queryInput.trim() || undefined,
+      theme: nextThemes.length > 0 ? nextThemes.join(',') : undefined,
+    })
+  }
+
+  function clearFilters() {
+    setQueryInput('')
+    navigate({ to: '/', search: {} })
+  }
+
   const completeCount = entries.filter((e) => e.lyricsStatus === 'complete').length
-  const videoCount = entries.filter((e) => hasKaraokeVideo(e)).length
+  const videoCount = entries.filter((e) => hasParodyVideo(e)).length
+  const recordingCount = entries.filter((e) => parodyAudioAssets(e).length > 0).length
 
   return (
     <div className="flex flex-col gap-6">
@@ -104,8 +150,9 @@ function Home() {
           O karaokê de paródias da Ameciclo
         </h1>
         <p className="mt-3 max-w-2xl text-teal-50">
-          Letras, vídeos de karaokê e arquivos do acervo do Ki-Karro-Okê. Busque
-          por título, música original, autoria, tema ou por um trecho da letra.
+          Letras, vídeos e gravações das paródias, além de links da música de
+          referência e arquivos do acervo do Ki-Karro-Okê. Busque por título,
+          música original, autoria, tema ou por um trecho da letra.
         </p>
         <dl className="mt-6 flex flex-wrap gap-3 text-sm">
           <div className="rounded-lg bg-white/15 px-3 py-2">
@@ -117,8 +164,12 @@ function Home() {
             <dd className="text-xl font-bold">{completeCount}</dd>
           </div>
           <div className="rounded-lg bg-white/15 px-3 py-2">
-            <dt className="text-teal-100">Com vídeo de karaokê</dt>
+            <dt className="text-teal-100">Com vídeo da paródia</dt>
             <dd className="text-xl font-bold">{videoCount}</dd>
+          </div>
+          <div className="rounded-lg bg-white/15 px-3 py-2">
+            <dt className="text-teal-100">Com paródia gravada</dt>
+            <dd className="text-xl font-bold">{recordingCount}</dd>
           </div>
         </dl>
       </section>
@@ -126,115 +177,166 @@ function Home() {
       <form
         role="search"
         onSubmit={onSubmit}
-        className="flex flex-col gap-4 rounded-xl border border-zinc-200 bg-white p-4 shadow-xs sm:p-5"
+        className="flex flex-col gap-5 rounded-xl border border-zinc-200 bg-white p-4 shadow-xs sm:p-5"
         aria-label="Buscar e filtrar paródias"
       >
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-          <label className="flex flex-1 items-center gap-2 rounded-lg border border-zinc-300 bg-white px-3 py-2 focus-within:border-ameciclo focus-within:ring-2 focus-within:ring-ameciclo/20">
-            <Search className="h-4 w-4 shrink-0 text-zinc-400" aria-hidden="true" />
-            <span className="sr-only">Buscar no catálogo</span>
-            <input
-              type="search"
-              name="q"
-              value={queryInput}
-              onChange={(e) => setQueryInput(e.target.value)}
-              placeholder="Ex.: ciclovia, magrela, 'vai lá pra ciclovia'…"
-              autoComplete="off"
-              className="w-full bg-transparent text-sm outline-none"
-            />
-          </label>
-          <button
-            type="submit"
-            className="rounded-lg bg-ameciclo px-4 py-2 text-sm font-semibold text-white transition hover:bg-ameciclo-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ameciclo"
+        <div className="flex flex-col gap-2">
+          <label
+            htmlFor="busca-catalogo"
+            className="text-xs font-bold uppercase tracking-wide text-zinc-500"
           >
-            Buscar
-          </button>
+            Buscar no catálogo
+          </label>
+          <div className="flex flex-col gap-2 sm:flex-row">
+            <div className="relative flex-1">
+              <Search
+                className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-400"
+                aria-hidden="true"
+              />
+              <input
+                id="busca-catalogo"
+                type="search"
+                name="q"
+                value={queryInput}
+                onChange={(e) => setQueryInput(e.target.value)}
+                placeholder="Ex.: ciclovia, magrela ou um trecho da letra…"
+                autoComplete="off"
+                className="h-11 w-full rounded-lg border border-zinc-300 bg-white pl-9 pr-10 text-sm text-zinc-900 outline-none transition placeholder:text-zinc-400 focus:border-ameciclo focus:ring-2 focus:ring-ameciclo/20 [&::-webkit-search-cancel-button]:hidden"
+              />
+              {queryInput ? (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setQueryInput('')
+                    applySearch({ q: undefined })
+                  }}
+                  aria-label="Limpar busca"
+                  className="absolute right-2 top-1/2 -translate-y-1/2 rounded-md p-1.5 text-zinc-400 transition hover:bg-zinc-100 hover:text-zinc-700 focus-visible:outline-2 focus-visible:outline-ameciclo"
+                >
+                  <X className="h-4 w-4" aria-hidden="true" />
+                </button>
+              ) : null}
+            </div>
+            <button
+              type="submit"
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-ameciclo px-5 text-sm font-semibold text-white transition hover:bg-ameciclo-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ameciclo"
+            >
+              <Search className="h-4 w-4 sm:hidden" aria-hidden="true" />
+              Buscar
+            </button>
+          </div>
+          <p className="text-xs text-zinc-500">
+            Busca por título, música original, autoria, tema ou trecho da letra.
+          </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-3 text-sm">
-          <span className="inline-flex items-center gap-1.5 text-zinc-500">
-            <Filter className="h-4 w-4" aria-hidden="true" />
-            Filtrar:
-          </span>
-
-          <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Situação da letra">
-            <span className="text-zinc-500">Situação</span>
-            {(['complete', 'incomplete', 'under_review'] as const).map((status) => {
-              const active = search.status === status
-              return (
-                <button
-                  key={status}
-                  type="button"
-                  aria-pressed={active}
-                  onClick={() =>
-                    applySearch({
-                      q: queryInput.trim() || undefined,
-                      status: active ? undefined : status,
-                    })
-                  }
-                  className={`rounded-full border px-3 py-1 text-xs font-semibold transition ${
-                    active
-                      ? 'border-ameciclo bg-ameciclo text-white'
-                      : 'border-zinc-300 bg-white text-zinc-700 hover:border-ameciclo hover:text-ameciclo-dark'
-                  }`}
-                >
-                  {STATUS_LABELS[status]}
-                </button>
-              )
-            })}
+        <div className="flex flex-col gap-3 border-t border-zinc-100 pt-4 text-sm">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-zinc-500">
+              <Filter className="h-4 w-4" aria-hidden="true" />
+              Filtros
+            </span>
+            {hasFilters ? (
+              <button
+                type="button"
+                onClick={clearFilters}
+                className="ml-auto text-xs font-semibold text-ameciclo underline underline-offset-2 hover:text-ameciclo-dark"
+              >
+                Limpar filtros
+              </button>
+            ) : null}
           </div>
 
-          <label className="flex items-center gap-2 text-zinc-700">
-            <span className="text-zinc-500">Tema</span>
-            <select
-              name="theme"
-              value={search.theme ?? ''}
-              onChange={(e) =>
-                applySearch({
-                  q: queryInput.trim() || undefined,
-                  theme: e.target.value || undefined,
-                })
-              }
-              className="rounded-lg border border-zinc-300 bg-white px-2.5 py-1.5 text-xs text-zinc-700 focus:border-ameciclo focus:outline-none focus:ring-2 focus:ring-ameciclo/20"
-            >
-              <option value="">Todos</option>
-              {themes.map((theme) => (
-                <option key={theme} value={theme}>
-                  {theme}
-                </option>
-              ))}
-            </select>
-          </label>
+          <div
+            className="flex flex-wrap items-center gap-x-3 gap-y-2"
+            role="group"
+            aria-label="Situação da letra"
+          >
+            <span className="w-16 shrink-0 text-xs font-semibold text-zinc-500">
+              Situação
+            </span>
+            <div className="flex flex-wrap gap-2">
+              {STATUSES.map((status) => {
+                const active = search.status === status
+                return (
+                  <button
+                    key={status}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() =>
+                      applySearch({
+                        q: queryInput.trim() || undefined,
+                        status: active ? undefined : status,
+                      })
+                    }
+                    className={`${CHIP_BASE} ${active ? CHIP_ACTIVE : CHIP_IDLE}`}
+                  >
+                    {STATUS_LABELS[status]}
+                  </button>
+                )
+              })}
+            </div>
+          </div>
 
-          <label className="flex cursor-pointer items-center gap-2 text-zinc-700">
-            <input
-              type="checkbox"
-              name="video"
-              checked={search.video ?? false}
-              onChange={(e) =>
-                applySearch({
-                  q: queryInput.trim() || undefined,
-                  video: e.target.checked ? true : undefined,
-                })
-              }
-              className="h-4 w-4 accent-ameciclo"
-            />
-            <Video className="h-4 w-4 text-ameciclo" aria-hidden="true" />
-            Só com vídeo
-          </label>
+          <div
+            className="flex flex-wrap items-start gap-x-3 gap-y-2"
+            role="group"
+            aria-label="Temas (múltipla seleção)"
+          >
+            <span className="w-16 shrink-0 pt-1.5 text-xs font-semibold text-zinc-500">
+              Temas
+            </span>
+            <div className="flex flex-wrap gap-2">
+              {themes.map((theme) => {
+                const active = selectedThemes.includes(theme)
+                return (
+                  <button
+                    key={theme}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => toggleTheme(theme)}
+                    className={`${CHIP_BASE} capitalize ${active ? CHIP_ACTIVE : CHIP_IDLE}`}
+                  >
+                    {theme}
+                  </button>
+                )
+              })}
+            </div>
+          </div>
 
-          {hasFilters ? (
-            <button
-              type="button"
-              onClick={() => {
-                setQueryInput('')
-                navigate({ to: '/', search: {} })
-              }}
-              className="ml-auto text-xs font-semibold text-ameciclo underline underline-offset-2 hover:text-ameciclo-dark"
-            >
-              Limpar filtros
-            </button>
-          ) : null}
+          <div
+            className="flex flex-wrap items-center gap-x-3 gap-y-2"
+            role="group"
+            aria-label="Mídias"
+          >
+            <span className="w-16 shrink-0 text-xs font-semibold text-zinc-500">
+              Mídia
+            </span>
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                aria-pressed={Boolean(search.video)}
+                onClick={() =>
+                  applySearch({
+                    q: queryInput.trim() || undefined,
+                    video: search.video ? undefined : true,
+                  })
+                }
+                className={`inline-flex items-center gap-1.5 ${CHIP_BASE} ${
+                  search.video ? CHIP_ACTIVE : CHIP_IDLE
+                }`}
+              >
+                <Video className="h-3.5 w-3.5" aria-hidden="true" />
+                Com vídeo da paródia
+              </button>
+              {recordingCount > 0 ? (
+                <span className="inline-flex items-center gap-1.5 px-1 py-1.5 text-xs text-zinc-500">
+                  <Headphones className="h-3.5 w-3.5 text-ameciclo" aria-hidden="true" />
+                  {recordingCount} com paródia gravada
+                </span>
+              ) : null}
+            </div>
+          </div>
         </div>
       </form>
 
@@ -244,10 +346,7 @@ function Home() {
           <p>Nenhuma paródia encontrada para essa busca.</p>
           <button
             type="button"
-            onClick={() => {
-              setQueryInput('')
-              navigate({ to: '/', search: {} })
-            }}
+            onClick={clearFilters}
             className="text-sm font-semibold text-ameciclo underline hover:text-ameciclo-dark"
           >
             Ver o catálogo completo
@@ -260,8 +359,8 @@ function Home() {
             {filtered.length === 1 ? 'paródia encontrada' : 'paródias encontradas'}
             {query ? ' para a sua busca' : ''}
             {search.status ? ` · situação: ${STATUS_LABELS[search.status].toLowerCase()}` : ''}
-            {search.theme ? ` · tema: ${search.theme}` : ''}
-            {search.video ? ' · com vídeo' : ''}
+            {selectedThemes.length ? ` · temas: ${selectedThemes.join(', ')}` : ''}
+            {search.video ? ' · com vídeo da paródia' : ''}
           </p>
           <div className="grid gap-4 md:grid-cols-2">
             {filtered.map((entry) => {

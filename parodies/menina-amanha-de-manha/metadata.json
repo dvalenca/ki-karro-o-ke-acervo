@@ -15,5 +15,56 @@
   "catalogSource": {
     "section": "duplicate"
   },
-  "assets": []
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Me ensina a pedalar sem as mãos (Menina, amanhã de manhã)",
+      "url": "https://www.youtube.com/watch?v=gh3YdvFMduk",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "sung_audio",
+      "provider": "github",
+      "title": "Paródia gravada (MP3)",
+      "path": "assets/gravacao-cantada.mp3",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021). Arquivo original: Paródia - Menina, amanha de manha - Bernardo Valença.mp3"
+    },
+    {
+      "type": "timed_lyrics",
+      "provider": "github",
+      "title": "Letra sincronizada (LRC)",
+      "path": "assets/letra.lrc",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gerada a partir do projeto .kleproj recebido em 2023."
+    },
+    {
+      "type": "kary_project",
+      "provider": "github",
+      "title": "Projeto do Kary (letra sincronizada)",
+      "path": "assets/projeto.kary",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Convertido do projeto .kleproj recebido em 2023; importável no Kary. O áudio de referência não está incluído."
+    },
+    {
+      "type": "original_audio",
+      "provider": "github",
+      "title": "Música de referência (áudio original)",
+      "path": "assets/musica-referencia.m4a",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Gravação original da música de referência recebida em 2023; direitos autorais a confirmar."
+    }
+  ]
 }

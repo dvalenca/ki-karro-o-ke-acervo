@@ -1,0 +1,56 @@
+{
+  "catalogId": "cai-na-vala",
+  "title": "Caí na Vala",
+  "slug": "cai-na-vala",
+  "originalTitle": "DORMI NA PRAÇA",
+  "authors": "Gaia Lourenço",
+  "lyrics": "Eu pedalei sozinho pela rua\nFalei com as estrelas e com a lua\n\nDei uma volta na praça\nTentando espairecer\n\nMe distraí e lá veio você\n\nDe carro você veio provocante\nMe deu um fino, o dedo e me xingou\n\nNa hora de frear, pisou no acelerador\nSaiu com tudo e no chão me jogou\n\nSeu guarda, eu não sou vagabundo\nEu não sou delinquente, sou um ciclista inocente\n\nEu caí na vala, quebrei costela\nSeu guarda, seja meu amigo\n\nDê multa e suspenda a CNH do inimigo\nE não me venha com chorumelas\n\nDe carro você veio provocante\nMe deu um fino, o dedo e me xingou\n\nNa hora de frear, pisou no acelerador\nSaiu com tudo e no chão me jogou\n\nSeu guarda, eu não sou vagabundo\nEu não sou delinquente, sou um ciclista inocente\n\nEu caí na vala, quebrei costela\nSeu guarda, seja meu amigo\n\nDê multa e suspenda a CNH do inimigo\nE não me venha com chorumelas\n\nSeu guarda, eu não sou vagabundo\nEu não sou delinquente, sou um ciclista inocente\n\nEu caí na vala, quebrei costela\nSeu guarda, seja meu amigo\n\nDê multa e suspenda a CNH do inimigo\nE não me venha com chorumelas",
+  "description": "Paródia de Dormi na Praça: um ciclista derrubado por um carro apela ao guarda.",
+  "themes": [
+    "motorista",
+    "cidade"
+  ],
+  "lyricsStatus": "complete",
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Caí na vala",
+      "url": "https://www.youtube.com/watch?v=MF41m08QtIE",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "timed_lyrics",
+      "provider": "github",
+      "title": "Letra sincronizada (LRC)",
+      "path": "assets/letra.lrc",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gerada a partir do projeto .kleproj recebido em 2023."
+    },
+    {
+      "type": "kary_project",
+      "provider": "github",
+      "title": "Projeto do Kary (letra sincronizada)",
+      "path": "assets/projeto.kary",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Convertido do projeto .kleproj recebido em 2023; importável no Kary. O áudio de referência não está incluído."
+    },
+    {
+      "type": "original_audio",
+      "provider": "github",
+      "title": "Música de referência (áudio original)",
+      "path": "assets/musica-referencia.m4a",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Gravação original da música de referência recebida em 2023; direitos autorais a confirmar."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "catalogId": "dopamina",
+  "title": "Dopamina",
+  "slug": "dopamina",
+  "originalTitle": "EU AMO VOCÊ",
+  "authors": "André Valença",
+  "lyrics": "Toda vez que eu saio\nToda vez que eu quero\nToda vez que eu penso em\nPedalaaaaaaaaaar\nFico melhooooooor\n\nDo coração\n(dopamina é o meu combustível)\nPra relaxar\n(dopamina é o meu combustível)\nPra trabalhar\n(dopamina é o meu combustível)\nPra me encontrar\n\nEu amo serotonina\nEu amo você\nEu amo serotonina\nEu amo você\n\nToda vez que eu saio\nToda vez que eu quero\nToda vez que eu penso em\nPedalaaaaaaaaaar\nFico melhooooooor\n\nDo coração\n(dopamina é o meu combustível)\nPra relaxar\n(dopamina é o meu combustível)\nPra trabalhar\n(dopamina é o meu combustível)\nPra me encontrar\n\nEu amo serotonina\nEu amo você, juro\nEu amo serotonina\nEu amo você\nJuro que amo\nEu amo, baby, eu amo",
+  "description": "Paródia de Eu Amo Você: a dopamina de pedalar.",
+  "themes": [],
+  "lyricsStatus": "complete",
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Dopamina (Eu Amo Você)",
+      "url": "https://www.youtube.com/watch?v=Kspib1TmT1w",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Vídeo do canal da Ameciclo no YouTube (playlist Ki Karro Okê)."
+    },
+    {
+      "type": "sung_audio",
+      "provider": "github",
+      "title": "Paródia gravada (MP3)",
+      "path": "assets/gravacao-cantada.mp3",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gravação recebida no acervo Assets Solta o Frei (2021); WAV original convertido para MP3 128 kbps. Arquivo original: Paródia - Eu amo voce (dopamina é meu combustível).wav"
+    },
+    {
+      "type": "cover",
+      "provider": "github",
+      "title": "Capa da paródia",
+      "path": "assets/cover.webp",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Capa recebida no acervo de assets (2023); otimizada em WebP."
+    },
+    {
+      "type": "timed_lyrics",
+      "provider": "github",
+      "title": "Letra sincronizada (LRC)",
+      "path": "assets/letra.lrc",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Gerada a partir do projeto .kleproj recebido em 2023."
+    },
+    {
+      "type": "kary_project",
+      "provider": "github",
+      "title": "Projeto do Kary (letra sincronizada)",
+      "path": "assets/projeto.kary",
+      "allowPlayback": true,
+      "allowDownload": true,
+      "rightsStatus": "cleared",
+      "notes": "Convertido do projeto .kleproj recebido em 2023; importável no Kary. O áudio de referência não está incluído."
+    },
+    {
+      "type": "instrumental",
+      "provider": "github",
+      "title": "Base instrumental da referência",
+      "path": "assets/instrumental-referencia.m4a",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "pending",
+      "notes": "Acompanhamento instrumental da referência recebido em 2023; direitos a confirmar."
+    }
+  ]
+}
