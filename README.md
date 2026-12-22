@@ -19,13 +19,18 @@ catalog.schema.json             contrato do catálogo
 catalog.json                    agregado gerado (não edite à mão)
 scripts/build-catalog.mjs       agrega fichas → catalog.json + site/src/data/catalog.json
 scripts/importar-assets.py      categoriza os assets recebidos e gera docs/inventario-assets.json
-scripts/import-docx/            conversão do catálogo histórico (DOCX 2019) para revisão
+scripts/import-docx/            conversão do catálogo histórico (DOCX 2019), mantida como referência
 scripts/inventariar-midias.py   cruza playlist baixada × fichas → docs/inventario-midias.json
-import/catalogo-2019.json       intermediário da importação (revisão humana obrigatória)
 import/links-referencia.json    classificação dos links históricos (referência × karaokê da referência)
 site/                           app TanStack Start
 docs/                           PRD, checklist e inventários de mídias/assets
 ```
+
+> O DOCX original, o intermediário `import/catalogo-2019.json`, a conversa
+> inicial, as pastas brutas de assets (`ki-karro-oke-assets/` e
+> `parodias-gravadas/`) e a cópia local `midias/` foram arquivados fora do
+> repositório em 2026-12-21 (não versionados); as fichas e os assets finais em
+> `parodies/` são a fonte da verdade.
 
 ## Como adicionar/atualizar uma paródia
 
@@ -70,17 +75,20 @@ antigos órfãos: Pedalar, Dopamina e Caí na Vala).
 
 ## Importação do catálogo histórico
 
+A importação do DOCX de 2019 já foi concluída e o arquivo original e o JSON
+intermediário foram arquivados fora do repositório (não versionados) em
+2026-12-21. Os scripts em `scripts/import-docx/` permanecem para referência
+caso seja necessário reprocessar o DOCX arquivado:
+
 ```bash
-# 1. DOCX → JSON intermediário (para revisão; não cria fichas)
-python3 scripts/import-docx/parse_catalogo.py \
-  "Catálogo - 2019. 08.12 - Ki Karro-o-kê_ - O Karaokê de paródias da Ameciclo.docx" \
-  import/catalogo-2019.json
+# 1. DOCX arquivado → JSON intermediário (para revisão; não cria fichas)
+python3 scripts/import-docx/parse_catalogo.py "<caminho-do-DOCX>" /tmp/catalogo-2019.json
 
-# 2. Gerar uma ficha por paródia (preserva as 8 fichas do seed revisado;
-#    --force reescreve as fichas geradas automaticamente, sem tocar no seed)
-python3 scripts/import-docx/import_all.py import/catalogo-2019.json --force
+# 2. Gerar fichas (preserva o seed; --force reescreve as geradas)
+python3 scripts/import-docx/import_all.py /tmp/catalogo-2019.json --force
 
-# 3. Regenerar o catálogo
+# 3. Reaplicar assets/links e regenerar o catálogo
+python3 scripts/importar-assets.py
 node scripts/build-catalog.mjs
 ```
 
@@ -102,8 +110,10 @@ node scripts/build-catalog.mjs
 ## Importação dos assets recebidos
 
 As pastas brutas das exportações do Telegram (`ki-karro-oke-assets/` e
-`parodias-gravadas/`) ficam **fora do Git** (ver `.gitignore`). O script
-`scripts/importar-assets.py` categoriza e importa o conteúdo:
+`parodias-gravadas/`) ficam **fora do Git** (ver `.gitignore`) e foram
+arquivadas em pasta temporária local após a importação em 2026-12-21. Para
+reprocessá-las, informe os caminhos com `--assets-dir` e `--recordings-dir`.
+O script `scripts/importar-assets.py` categoriza e importa o conteúdo:
 
 - **capas PNG** → `assets/cover.webp` (1280 px, públicas, `cleared`);
 - **projetos `.kleproj`** → `assets/projeto.kary` (`kary_project`, convertido
@@ -144,13 +154,13 @@ ignorada pelo Git).
 
 ## Cópia local das mídias (curadoria)
 
-Os vídeos da playlist da Ameciclo baixados para segurança ficam em
-`midias/youtube/<videoId>/` (**fora do Git** — ver `.gitignore`). O inventário
-versionado em `docs/inventario-midias.json` registra o mapa playlist × fichas,
-órfãos, duplicatas, tamanhos e hashes:
+Os vídeos da playlist da Ameciclo baixados para segurança ficam fora do Git
+(originalmente em `midias/youtube/<videoId>/`; arquivados em pasta temporária
+local em 2026-12-21). O inventário versionado em `docs/inventario-midias.json`
+registra o mapa playlist × fichas, órfãos, duplicatas, tamanhos e hashes:
 
 ```bash
-python3 scripts/inventariar-midias.py
+python3 scripts/inventariar-midias.py --midias <pasta-dos-videos>
 ```
 
 ## Contribuição de paródias

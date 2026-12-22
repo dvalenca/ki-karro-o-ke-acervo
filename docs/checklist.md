@@ -34,7 +34,7 @@ Acompanha o [PRD](./PRD.md). Status: `[ ]` não iniciado · `[~]` em andamento �
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
 | F3-01 | Script `scripts/import-docx/`: DOCX → intermediário estruturado (título, seção, autoria, links, letra) | Agente | §7 | [x] `parse_catalogo.py` (títulos/autoria/links/letras; rodapé e manual removidos) |
-| F3-02 | Converter o DOCX completo (~96 fichas) para revisão, sem criar fichas ainda | Agente | §7 | [x] 97 fichas em `import/catalogo-2019.json` e em `parodies/<slug>/metadata.json` |
+| F3-02 | Converter o DOCX completo (~96 fichas) para revisão, sem criar fichas ainda | Agente | §7 | [x] 97 fichas em `parodies/<slug>/metadata.json`; DOCX e intermediário arquivados fora do Git em 2026-12-21 |
 | F3-03 | Revisar e aprovar fichas em lotes (contínuo); registrar pendências do DOCX na fila da karaoke-03 | Daniel | §7 | [ ] |
 
 ## F4 · Páginas do site

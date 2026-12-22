@@ -244,9 +244,9 @@ Rotas do site: `/` (lista + busca), `/p/<slug>` (ficha), `/contribua`, `/sobre`.
 
 ## 14. Referências
 
-- Conversa de definição (ChatGPT): `conversa ChatGPT.md` (repositório) e registro de decisão em `~/code/plano_de_voo/registros/karaoke-01/decisao.md`
+- Conversa de definição (ChatGPT): `conversa ChatGPT.md` (arquivada fora do repositório em 2026-12-21) e registro de decisão em `~/code/plano_de_voo/registros/karaoke-01/decisao.md`
 - Plano de voo: `~/code/plano_de_voo/projetos/karaoke.md`
-- Catálogo histórico: `Catálogo - 2019. 08.12 - Ki Karro-o-kê_ - O Karaokê de paródias da Ameciclo.docx`
+- Catálogo histórico: `Catálogo - 2019. 08.12 - Ki Karro-o-kê_ - O Karaokê de paródias da Ameciclo.docx` (arquivado fora do repositório em 2026-12-21; fichas resultantes em `parodies/`)
 - Playlist YouTube: `https://www.youtube.com/playlist?list=PLZs0o6dYBhuHc6qNo3iy9jn99_T8ek43Y` (59 vídeos)
 - Editor Kary: `~/code/kary-ki-karro-o-ke` · Servidor de produção: `~/code/kary-ki-karro-o-ke/ki-karro-oke-server`
 - Padrões do site: `~/code/ameciclo/apps/web` (TanStack Start, fuse.js, Tailwind/Radix)
