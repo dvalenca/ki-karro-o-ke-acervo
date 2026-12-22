@@ -1,3 +1,10 @@
 .DS_Store
 *.local
 .env
+
+# Cópia local de segurança dos vídeos (não versionar sem revisão de direitos)
+midias/
+
+# Python
+__pycache__/
+*.py[cod]

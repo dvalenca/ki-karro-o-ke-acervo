@@ -1,0 +1,26 @@
+{
+  "catalogId": "dizem-que-sou-louca",
+  "title": "Dizem que Sou Louca",
+  "slug": "dizem-que-sou-louca",
+  "originalTitle": "DIZEM QUE SOU LOUCA",
+  "lyrics": "Dizem que sou louca\nPor andar de bici\nCuidado com a rua\nPor isso que me chamam louca\nPorque de bike eu vou embora,\nPorque não dependo de nada\nE eu pedalo mesmo a qualquer hora\nPor isso que me chama louca\nPorque pra sempre tô na rua\nE correndo alucinada",
+  "themes": [
+    "cidade"
+  ],
+  "lyricsStatus": "incomplete",
+  "catalogSource": {
+    "section": "incomplete"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=0yS_b8M7FOU",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

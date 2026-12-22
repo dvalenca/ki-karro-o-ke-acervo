@@ -1,7 +1,83 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T00:20:00.115Z",
+  "generatedAt": "2026-12-22T01:49:03.806Z",
   "entries": [
+    {
+      "catalogId": "a-ciclofaixa",
+      "title": "A Ciclofaixa",
+      "slug": "a-ciclofaixa",
+      "originalTitle": "A BARATA",
+      "authors": "Daniel Valença",
+      "lyrics": "Toda vez que eu chego em casa\nO carro da vizinha tá na ciclofaixa\nToda vez que eu chego em casa\nO carro da vizinha tá na ciclofaixa\nE aí _____________, o que você vai fazer?\nEu vou pegar a __________ para me defender\nE aí _____________, o que você vai fazer?\nEu vou pegar a __________ para me defender\nEl@ vai dar uma ___________ no carro dela\nEl@ vai dar uma ___________ no carro dela\nEl@ vai dar uma ___________ no carro dela\nEl@ vai dar uma ___________ no carro dela",
+      "themes": [
+        "ciclovia",
+        "motorista"
+      ],
+      "lyricsStatus": "under_review",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "a-rua-e-reta",
+      "title": "A Rua É Reta",
+      "slug": "a-rua-e-reta",
+      "originalTitle": "PARA TIRAR COCO",
+      "authors": "Camilalalá",
+      "lyrics": "………….\neu quero é andar na bicicleta,\neu quero é andar de bicicleta.\nEu quero andar de bicicleta\npra saber se a rua é reta\npra saber se a rua é reta\nparece que a rua é toda tronxa,\nparece que em todo canto tem buraco,\nnão tem nenhuma ciclofaixa\nisso aqui é um descaso\nisso aqui é um descaso\n………….\neu quero é andar na bicicleta,\neu quero é andar de bicicleta.\nEu quero andar de bicicleta\npra saber se a rua é reta\npra saber se a rua é reta\nparece que a rua é toda tronxa,\nparece que em todo canto tem buraco,\nnão tem nenhuma ciclofaixa\nisso aqui é um descaso\nisso aqui é um descaso\n………….\neu quero é andar na bicicleta,\neu quero é andar de bicicleta.\nEu quero andar de bicicleta\npra saber se a rua é reta\npra saber se a rua é reta\nparece que a rua é toda tronxa,\nparece que em todo canto tem buraco,\nnão tem nenhuma ciclofaixa\nisso aqui é um descaso\nisso aqui é um descaso\n………….\neu quero é andar na bicicleta,\neu quero é andar de bicicleta.\nEu quero andar de bicicleta\npra saber se a rua é reta\npra saber se a rua é reta\nparece que a rua é toda tronxa,\nparece que em todo canto tem buraco,\nnão tem nenhuma ciclofaixa\nisso aqui é um descaso\nisso aqui é um descaso",
+      "themes": [
+        "ciclovia",
+        "infraestrutura",
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=q9j8A13lrWo",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "amor-perfeito",
+      "title": "Amor Perfeito",
+      "slug": "amor-perfeito",
+      "originalTitle": "AMOR PERFEITO",
+      "lyrics": "Os carros tão passando e eu me tremendo\nNão consigo mais parar\nFoi o meu freio bom que deu defeito\nNão da pra acreditar\nEu comprei um da shimano pra arrasar\nMAs não parece funcionar\nTem um busão parado ali\nE eu né fudiiii iiiiiiii\nTo tentando desacelerar\nPra minha bike não amassar",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "ana-maria",
+      "title": "Ana Maria",
+      "slug": "ana-maria",
+      "originalTitle": "ANA MARIA",
+      "lyrics": "Eu pedalei\nEu pedalei\nPedalei mais que devia\nPor causa disso\nQuase raspei na lataria\nCarrocracia, se achava dono da via\nMas quem diria\nPra bem dizer\nFoi sem querer, mas terminou em confusão\nA solução foi confundir esse irmão\nDaí então\nQueimei aquele carrão\nAgora vem carrocracia\nO seu carro já queimou\nNo céu a fumacinha\nAqui na terra só o amor\nCarrocracia\nComo eu queria,\nacabar com o ensejo\nMatar meu desejo\nAi como eu queria\nCarrocracia\nQuanta alegria\nFoi só querer\nQuebrar retrovisor e queimar S-U-V",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": []
+    },
     {
       "catalogId": "anna-julia",
       "title": "Anna Julia",
@@ -25,7 +101,7 @@
       "slug": "apesar-de-voce-lado-a",
       "originalTitle": "APESAR DE VOCÊ",
       "authors": "André Valença",
-      "lyrics": "Amanhã vai ser outro dia\nAmanhã vai ser outro dia\nHoje, aquele que anda\nTopou, tá ferrado\nCalçada do cão, cão\nAi, é preciso ter manha,\nFugir de buraco\nOlhando pro chão, viu\nVocê que tá todo enrolado\nNão pode passear\nsem levar tropeção\nVocê que tá bem chateado,\ntá na hora de eu te dar uma sugestão\nUm pedal e você\nÉ o que há de ser todo dia\nEu garanto a você,\npior não pode ser\nQue esperar travessia\nO asfalto é ruim\nMas também né assim a calçada\nImagina esse ano\nVocê pedalando sem parar\nTanto busão sem assento,\nsem chegar à tempo\nE você tá duro. Duro!\nTodo esse amor coletivo\nMas não tem motivo\nPra tanto esconjuro\nVocê já pagou a despesa\nMas não tem a destreza\nPra se amorcegar\nVocê pode juntar um trocado\nPruma bike descolada\nE se amostrar\nUm pedal e você\nÉ o que há de ser\nTodo dia\nCê ainda vai ver\nSua coxa crescer\nComo sempre queria\nVocê pode frevar\nE nem vai se importar,\nnem vai pedir clemência\nVocê vai contrair\nSem doer, sem sentir\nPode crer que compensa\nUm pedal e você\nÉ o que há de ser todo dia\nNão preciso dizer\nCarro é demodé\nÉ uma porcaria\nEle vai degradar\na cidade, teu ar, de repente\nImpunemente\nE do jeito que está\nNão tem IPVA\nQue ainda aguente\nUm pedal e você\nÉ o que há de ser todo dia\nCê vai ser pontual, etc e tal\nLa, laiá, la laiá, la laiá……\nMais sucessos em:\nki-karro-o-ke.ameciclo.org",
+      "lyrics": "Amanhã vai ser outro dia\nAmanhã vai ser outro dia\nHoje, aquele que anda\nTopou, tá ferrado\nCalçada do cão, cão\nAi, é preciso ter manha,\nFugir de buraco\nOlhando pro chão, viu\nVocê que tá todo enrolado\nNão pode passear\nsem levar tropeção\nVocê que tá bem chateado,\ntá na hora de eu te dar uma sugestão\nUm pedal e você\nÉ o que há de ser todo dia\nEu garanto a você,\npior não pode ser\nQue esperar travessia\nO asfalto é ruim\nMas também né assim a calçada\nImagina esse ano\nVocê pedalando sem parar\nTanto busão sem assento,\nsem chegar à tempo\nE você tá duro. Duro!\nTodo esse amor coletivo\nMas não tem motivo\nPra tanto esconjuro\nVocê já pagou a despesa\nMas não tem a destreza\nPra se amorcegar\nVocê pode juntar um trocado\nPruma bike descolada\nE se amostrar\nUm pedal e você\nÉ o que há de ser\nTodo dia\nCê ainda vai ver\nSua coxa crescer\nComo sempre queria\nVocê pode frevar\nE nem vai se importar,\nnem vai pedir clemência\nVocê vai contrair\nSem doer, sem sentir\nPode crer que compensa\nUm pedal e você\nÉ o que há de ser todo dia\nNão preciso dizer\nCarro é demodé\nÉ uma porcaria\nEle vai degradar\na cidade, teu ar, de repente\nImpunemente\nE do jeito que está\nNão tem IPVA\nQue ainda aguente\nUm pedal e você\nÉ o que há de ser todo dia\nCê vai ser pontual, etc e tal\nLa, laiá, la laiá, la laiá……",
       "description": "Paródia de Apesar de Você, lado A.",
       "themes": [
         "cidade",
@@ -95,6 +171,33 @@
       ]
     },
     {
+      "catalogId": "ate-o-fim",
+      "title": "Até o Fim",
+      "slug": "ate-o-fim",
+      "originalTitle": "ATÉ O FIM",
+      "authors": "Bernardo Valença",
+      "lyrics": "quando eu saí\nveio a porra de um carro\npassou bem perto de mim\neu pedalando todo\ndespreocupado\nquase caí do selim\nver lá na frente ele bater com o motor\ne ouvir o estopim\nparei ao lado\ncom a bicicleta\n\"escuta engracadim\ntu passou perto\ndemais na minha reta\nquer me atirar no jardim?\nnão se preocupa\ncom minha vida, doutor?\nvai amassar o jasmim\neu percebi que o teu carro quebrou\ne tá com um cheiro ruim\nanda estressado\nsempre tá atrasado\ncom esse bafo de gim\nsó tem um jeito\nde andar pro senhor:\npó de pirlimpimpim",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "duplicate"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=yHFVHKpCPa0",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
       "catalogId": "atropelado",
       "title": "Atropelado",
       "slug": "atropelado",
@@ -119,6 +222,902 @@
           "allowDownload": false,
           "rightsStatus": "cleared",
           "notes": "Vídeo público do canal da Ameciclo no YouTube."
+        }
+      ]
+    },
+    {
+      "catalogId": "barulho-da-kikada",
+      "title": "Barulho da Kikada",
+      "slug": "barulho-da-kikada",
+      "originalTitle": "BARULHO DA KIKADA",
+      "lyrics": "Ela tá dirigindo dis-tra-í-da\nMexendo no whatsapp e apertando a buzina\nPápápá pápápá\nÉ o barulho do seu carro quando eu começo a quebrar",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "belle-de-jour",
+      "title": "Belle de Jour",
+      "slug": "belle-de-jour",
+      "originalTitle": "BELLE DE JOUR",
+      "lyrics": "Eu lembro da moça bonita na praia de boa viagem\na moça parou o carro na zona azul\na zona azul",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "bike-ou-magrela",
+      "title": "Bike ou Magrela",
+      "slug": "bike-ou-magrela",
+      "originalTitle": "BAILE DE FAVELA",
+      "authors": "André Valença",
+      "lyrics": "Se o trânsito tá foda é só subir na sua sela\nEu tô preso, no engarrafamento\nEu tô preso, no engarrafamento\nEu não vou chegar, o trânsito tá lento\nFui sair de carro pra viver um sofrimento\nBicicleta, bike ou magrela\nBicicleta, bike ou magrela\nBicicleta, bike ou magrela\nSe o trânsito tá foda é só subir na sua sela\nUma bike passou na minha janela\nEntre os carros se forma uma ruela\nEsse corredor tá feito uma passarela\nOlha só vem desfilando mais uma magrela\nComprei carro, caí numa esparrela\nMe deu sono, tô cheio de remela\nJá faz muito tempo que eu tô de sentinela\nVou dormir no volante e sonhar com a magrela\nBicicleta, bike ou magrela\nBicicleta, bike ou magrela\nBicicleta, bike ou magrela\nSe o trânsito tá foda é só subir na sua sela\nUma bike passou na minha janela\nEntre os carros se forma uma ruela\nEsse corredor tá feito uma passarela\nOlha só vem desfilando mais uma magrela\nComprei carro, caí numa esparrela\nMe deu sono, tô cheio de remela\nJá faz muito tempo que eu tô de sentinela\nVou dormir no volante e sonhar com a magrela\nBicicleta, bike ou magrela\nBicicleta, bike ou magrela\nBicicleta, bike ou magrela\nSe o trânsito tá foda é só subir na sua sela\nEu tô preso, no engarrafamento\nEu tô preso, no engarrafamento\nEu não vou chegar, o trânsito tá lento\nFui sair de carro pra viver um sofrimento",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "bom-senso",
+      "title": "Bom Senso",
+      "slug": "bom-senso",
+      "originalTitle": "BOM SENSO",
+      "authors": "DJ Mendigão",
+      "lyrics": "Já peguei calçada maltratada\nE de virada, assim, do nada\nEle vem na contramão\nJá subi a ponte e o Temudo\nE, no entanto, num segundo\nEle me derrubou no chão\nEu senti vontade\nDe fazer coisa errada\nEu caí na curva\nMe ralei na rua\nMas tento atingir o bom senso\nMas tento atingir o bom senso\nA imunização do pedal\nJá peguei calçada maltratada\nE de virada, assim, do nada\nEle vem na contramão\nJá subi a ponte e o Temudo\nE, no entanto, num segundo\nEle me derrubou no chão\nEu senti vontade\nDe fazer coisa errada\nMe ralei na rua\nEu caí na curva\nMas tento atingir o bom senso\nMas tento atingir o bom senso\nA imunização do pedal\nEu senti vontade\nDe fazer coisa errada\nMe ralei na rua\nEu caí na curva\nMas tento atingir o bom senso\nMas tento atingir o bom senso\nA imunização do pedal\n(Leia o livro Apocalipse Motorizado)\nEu senti vontade\nDe fazer coisa errada\nEu caí na curva\nMe ralei na rua\nMas tento atingir o bom senso\nMas tento atingir o bom senso\nA imunização do pedal\nEu senti vontade\nDe fazer coisa errada\nEu caí na curva\nMe ralei na rua\nMas tento atingir o bom senso\nMas tento atingir o bom senso\nA imunização do pedal\n(Não perca tempo, leia o livro Apocalipse Motorizado)",
+      "themes": [
+        "infraestrutura",
+        "cidade",
+        "pedestre"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=mK4Uko8mN34",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "bom-senso-2",
+      "title": "Bom Senso",
+      "slug": "bom-senso-2",
+      "originalTitle": "BOM SENSO",
+      "authors": "Bernardo Valença",
+      "lyrics": "Já peguei calçada maltratada\nE de virada, assim, do nada\nEle vem na contramão\nJá subi o Capitão Temudo\nE, no entanto, num segundo\nJá me derrubou no chão\nEu senti vontade\nDe fazer coisa errada\nEu caí na curva\nMe ralei na rua\nMas tento atingir o bom senso\nMas tento atingir o bom senso\nA imunização do pedal",
+      "themes": [
+        "infraestrutura",
+        "cidade",
+        "pedestre"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "borbulhas-de-amor",
+      "title": "Borbulhas de Amor",
+      "slug": "borbulhas-de-amor",
+      "originalTitle": "BORBULHAS DE AMOR",
+      "lyrics": "Tenho um coração\ndividido entre a beleza e a função\ntenho um joelhao\nbem melhor que não tiveras\nesse coração\nnão consegue se conter larara\npobre joelhao\nsempre escravo da descida\nQuem dera ter um freio\npara no fim do viaduto eu freiar\ndescer na banguela meu amor pra nao cansar\ncolocar o pé no aro\naté o fim\num freio\nPara brekar e não lascar minha coluna\nfazer silhuetas de amor a luz da rua\nsaciar essa loucura\ndentro de ti",
+      "themes": [
+        "cidade"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=NPfJgH9JtQQ",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "brincadeira-de-crianca",
+      "title": "Brincadeira de Criança",
+      "slug": "brincadeira-de-crianca",
+      "originalTitle": "BRINCADEIRA DE CRIANÇA",
+      "authors": "Gaia Lourenço",
+      "lyrics": "anderson leonardo\nfala marquinho\nacorda essa criançada aí, vai\nvou acordar, ou quero dizer, vamos acordar\nsol-to-frei\nacorda criançada 'tá na hora da gente cobrar\ncobrar do poder público a cidade como é que tá, tá, tá, tá\nacessibilidade tem que ser nossa bandeira\nda criança ao idoso vai chegar\ne na cidade inteira pedalar\nacorda criançada 'tá na hora da gente cobrar (oba!)\ncobrar do poder público a cidade como é que tá, tá, tá, tá\nacessibilidade tem que ser nossa bandeira\nda criança ao idoso vai chegar\nô paulete\nfala gevaldo túlio\nsabe qual o direito básico que eu mais gosto?\nclaro que não\nde na cidade inteira transitar\ntem rampa? não\ntem faixa? não\nlombada? não\nciclofaixa? já falei que não\ncalçada? não\nburaco? tem\npoxa, tá errado isso aí, hein\ncomo é que fica a vida do ciclista?\nse vira na pista!\nbeija beija\na cidade pra criança\ncomo é bom, como é bom\nbom pra todos, sempre avança\ncomo é bom, como é bom\ncadeirante entra na dança\ncomo é bom, como é bom\nbom é ser feliz com condição\na cidade pra criança\ncomo é bom, como é bom\na mulher com segurança\ncomo é bom, como é bom\no idoso entra na dança\ncomo é bom, como é bom\nbom é ser feliz com condição\nvamos juntinho, então\nacorda criançada 'tá na hora da gente cobrar\ncobrar do poder público a cidade como é que tá, tá, tá, tá\nacessibilidade tem que ser nossa bandeira\nda criança ao idoso vai chegar\nô paulete\nfala gevaldo túlio\nsabe qual o direito básico que eu mais gosto?\nclaro que não\nde na cidade inteira transitar\ntem rampa? não\ntem faixa? não\niluminação? num qué, num qué, num qué\nciclofaixa? não\ncalçada? já falei que não\ntem um plano? é\naté que enfim\ntu chora pra executar, é?\nque que falta pro plano ir pra pista?\npoxa, tá errado isso aí, hein\ncomo é que fica a vida do ciclista?\nse vira na pista!\nbeija beija",
+      "themes": [
+        "ciclovia",
+        "infraestrutura",
+        "segurança",
+        "cidade",
+        "pedestre"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=89vb9HoRjV8",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "cabelo-no-pente",
+      "title": "Cabelo no Pente",
+      "slug": "cabelo-no-pente",
+      "originalTitle": "CABELO NO PENTE",
+      "lyrics": "Vim pedalando pela ruas\nCriando consciência onde quer que eu vou\nSou resistência a esses tempos oleosos\nEu quero ver você trocar o seu carrão",
+      "themes": [
+        "cidade"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "calice-taxi",
+      "title": "Cálice (Táxi)",
+      "slug": "calice-taxi",
+      "originalTitle": "CÁLICE (TÁXI)",
+      "lyrics": "Pai, afasta de mim esse táxi\nPai, afasta de mim esse táxi\nPai, afasta de mim esse táxi\nVou beber vinho no mangue\nPai, afasta de mim esse táxi\nPai, afasta de mim esse táxi\nPai, afasta de mim esse táxi\nVou beber vinho no mangue\nQuero beber uma birita braba\nQuero tomar uma cachaça bruta\nMas sem tirar do meu trocado véio\nQue eu ganhei depois de muita luta\nNada melhor do que beber tranquilo\nSem palhaçada de amigo da vez\nSem pedir carro no aplicativo\nE sem gastar o que sobrou do mês\nPai (pai), afasta de mim esse táxi\nPai, afasta de mim esse táxi\nPai, afasta de mim esse táxi\nVou beber vinho no mangue\nNão vou gastar pagando gasolina\nMelhor cerveja ser meu combustível\nGin, vinho tinto ou branco, não importa\nWhisky ou rum, posso ser flexível\nEssa bebida não me atordoa\nEmbriagado eu permaneço atento\nBicicletada me treinou faz tempo\nPedalo bêbado e bem de boa\nPai (pai), afasta de mim esse táxi\nPai, afasta de mim esse táxi\nPai, afasta de mim esse táxi\nVou beber vinho no mangue\nDe muito gorda a porca já não anda (Cálice)\nDe muito usada a faca já não corta\nComo é difícil, pai, abrir a porta (Cálice)\nEssa palavra presa na garganta\nEsse pileque homérico no mundo\nDe que adianta ter boa vontade\nMesmo calado o peito, resta a cuca\nDos bêbados do centro da cidade\nPai (pai), afasta de mim esse táxi\nPai, afasta de mim esse táxi\nPai, afasta de mim esse táxi\nVou beber vinho no mangue\nTalvez o mundo não seja pequeno (Cálice)\nNem seja a vida um fato consumado (Cálice)\nQuero inventar o meu próprio pecado (Cálice)\nQuero morrer do meu próprio veneno (Pai, cálice)\nQuero perder de vez tua cabeça (Cálice)\nMinha cabeça perder teu juízo (Cálice)\nNão vou cheirar fumaça de óleo diesel (Táxi)\nMe embriagar com os meus companheiros (Táxi)",
+      "themes": [
+        "motorista",
+        "segurança",
+        "cidade"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "cara-caramba-sou-camaleao",
+      "title": "Cara Caramba, Sou Camaleão",
+      "slug": "cara-caramba-sou-camaleao",
+      "originalTitle": "CARA CARAMBA, SOU CAMALEÃO",
+      "lyrics": "Cara caramba caramanhola\nBem nesse verão\nA boca secou\nVou pedalar um tantão\nA garrafa secou",
+      "themes": [],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "caravana",
+      "title": "Caravana",
+      "slug": "caravana",
+      "originalTitle": "CARAVANA",
+      "lyrics": "Corra na bike, não pense demais\nPõe o pedivela pra trás\nLá vem um Santana\nÉ uma savana\nÉ pedra e buraco no sol\nMas os contra perdem pros prós\nDe bike e pedala , vai lá",
+      "themes": [
+        "infraestrutura"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "duplicate"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "cartaz",
+      "title": "Cartaz",
+      "slug": "cartaz",
+      "originalTitle": "CARTAZ",
+      "lyrics": "Eu sonhei com você\nIndo comigo pro mar\nVamos pegar as bikes já\nEntre eu sair daqui\nE você chegar lá\nEssa praia vai rolar\nAmanhã é que eu vou pegar você\nNossa cidade é tão plana\nE depois a gente pode correr\nPra Maria Farinha com um galeto ou mais\nCadê o PDC?\nEu quero pedalar\nCom a minha gata agora",
+      "themes": [
+        "cidade"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=gdAbYmdRNeY",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "cheia-de-manias",
+      "title": "Cheia de Manias",
+      "slug": "cheia-de-manias",
+      "originalTitle": "CHEIA DE MANIAS",
+      "lyrics": "Cheia de manias\nToda nervosa\nBuzina infinita\nNa sua motoca\nCom esse bi-bi não vai passar por mim\nDo sinal você não passa, não\nEu fico sem saber o que fazer\nQuero respeitar, você não quer\nNão quer\nEntão me ajude a segurar\nA risada ao passar por você\nEntão me ajude a segurar\nA risada ao passar por você\nHiê\nbi-bi-bi-bi-bi-biê\nbi-bi-bi-bi-bi-biê, ê ê\nbi-bi-bi-bi-bi-biê\nTudo engarrafado, quero passar\nVocê não deixa\nUm rolezinho e eu dou a volta\nEntão me ajude a segurar\nA risada ao passar por você\nEntão me ajude a segurar\nA risada ao passar por você\nHiê\nbi-bi-bi-bi-bi-biê\nbi-bi-bi-bi-bi-biê, ê ê\nbi-bi-bi-bi-bi-biê\nCheia de manias\nToda nervosa\nBuzina infinita\nNa sua motoca\nCom esse bi-bi não vai passar por mim\nDo sinal você não passa, não\nEu fico sem saber o que fazer\nQuero respeitar, você não quer\nNão quer\nEntão me ajude a segurar\nA risada ao passar por você\nEntão me ajude a segurar\nA risada ao passar por você\nHiê\nbi-bi-bi-bi-bi-biê\nbi-bi-bi-bi-bi-biê, ê ê\nbi-bi-bi-bi-bi-biê\nTudo engarrafado, quero passar\nVocê não deixa\nUm rolezinho e eu dou a volta\nEntão me ajude a segurar\nA risada ao passar por você\nEntão me ajude a segurar\nA risada ao passar por você\nHiê\nbi-bi-bi-bi-bi-biê\nbi-bi-bi-bi-bi-biê, ê ê\nbi-bi-bi-bi-bi-biê",
+      "themes": [
+        "motorista",
+        "segurança"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=8Qqof-Re98s",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "como-a-culpa-e-minha",
+      "title": "Como a Culpa É Minha?",
+      "slug": "como-a-culpa-e-minha",
+      "originalTitle": "COMO A CULPA É MINHA?",
+      "lyrics": "Pensando bem,\nbem que eu não mereço\nPerder minha bike,\nnão pode acabar assim\nPois eu já paguei,\nfoi parcelada\nPaguei logo uma entrada\nE depois paguei mais\numas 10 parcelas\nE já agora eu\nvou ligar pra ela\nPra minha amiga,\nque ela é muito esperta\nEla é ligada,\nela sabe tudinho\nVou checar\nse tá contigo\nBaby, alô\nOi, amiga\nMinha bike tá contigo?\nNão tá, não\nEntão deixa eu te contar como eu tô fodida\nTá fodida?\nEu perdiiiiiiii\nVeja bem, é que\nontem eu saí\nE então bebi\nMinha u-lock não tá'qui\nEntão esqueci\nOnde que eu deixei\nOnde eu amarrei\nSerá que encontrarei\nMinha magrela?\nA culpa é do polo\nA culpa é do polo\nDo polo\nLitrão 6 reais\nÉ do polo\nPensando bem,\nbem que eu não mereço\nPerder minha bike,\nnão pode acabar assim\nPois eu já paguei,\nfoi parcelada\nPaguei logo uma entrada\nE depois paguei mais\numas 10 parcelas\nE já agora eu\nvou ligar pra ela\nPra minha amiga,\nque ela é muito esperta\nEla é ligada,\nela sabe tudinho\nVou checar\nse tá contigo\nBaby, alô\nOi, amiga\nMinha bike tá contigo?\nNão tá, não\nEntão deixa eu te contar como eu tô fodida\nTá fodida?\nEu perdiiiiiiii\nVeja bem, é que\nontem eu saí\nE então bebi\nMinha u-lock não tá'qui\nEntão esqueci\nOnde que eu deixei\nOnde eu amarrei\nSerá que encontrarei\nMinha magrela?\nA culpa é do polo\nA culpa é do polo\nDo polo\nLitrão 6 reais\nÉ do polo",
+      "themes": [],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=loGSy0eVzEQ",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "cromado-bombril",
+      "title": "Cromado Bombril",
+      "slug": "cromado-bombril",
+      "originalTitle": "LOURINHA BOMBRIL",
+      "authors": "Gaia Lourenço",
+      "lyrics": "……...\nPara e repara\nOlha como ela anda\nOlha como ela brilha\nOlha que maravilha\nMinha bicicleta tem o aro azul\nE esse cromado eu lustrei com bombril\nEsse canote eu importei lá do sul\nEssa manopla não comprei no Brasil\nO cubo nexus comprei num saldão\nFita de couro veio com o firmapé\nFoi muito caro, mas que satisfação\nMas tô sem grana nem pra um picolé\nVou ostentar a magrela\nTodo rolê tô dentro\nCachaça toda quarta lá no\npólo, não aguento\nPedal fim de semana\nNa praia, o calçadão\nEita, a maresia!\nJá vai pra manutenção\nPara e repara\nOlha como ela anda\nOlha como ela brilha\nOlha que maravilha\nMinha bicicleta tem o aro azul\nE esse cromado eu lustrei com bombril\nEsse canote eu importei lá do sul\nEssa manopla não comprei no Brasil\nO cubo nexus comprei num saldão\nFita de couro veio com o firmapé\nFoi muito caro, mas que satisfação\nMas tô sem grana nem pra um picolé\nVou ostentar a magrela\nTodo rolê tô dentro\nCachaça toda quarta\nLá no pólo, não aguento\nPedal fim de semana\nNa praia, o calçadão\nEita, a maresia!\nJá vai pra manutenção\nPara e repara\nOlha como ela anda\nOlha como ela brilha\nOlha que maravilha\n……...\nArriba!\n………\nVou ostentar a magrela\nTodo rolê tô dentro\nCachaça toda quarta lá no pólo, não aguento\nPedal fim de semana\nNa praia, o calçadão\nEita, a maresia!\nJá vai pra manutenção\nPara e repara\nOlha como ela anda\nOlha como ela brilha\nOlha que maravilha",
+      "themes": [
+        "infraestrutura",
+        "pedestre"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=D5geml8Pbyc",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "danca-da-manivela",
+      "title": "Dança da Manivela",
+      "slug": "danca-da-manivela",
+      "originalTitle": "DANÇA DA MANIVELA",
+      "authors": "Bernardo Valença",
+      "lyrics": "Dança do pedivela\nDança do pedivela\nDança do pedivela\nDança do pedivela\nfui buscar minha magrela consertou\nfoi a roda da bicicleta que empenou\nfui buscar minha magrela consertou\nfoi a roda da bicicleta que empenou\nvivendo entre\no asfalto quente\ne o meio fio\npega no manete\nazul anil\no asfalto quente\ne o meio fio\npega no manete\nazul anil\nmexe na cubo dela\nconserta freio dela\nsobe o banquinho dela\ndesce mais um pouquinho\nmexe na cubo dela\nconserta freio dela\nsobe o banquinho dela\ndesce mais um pouquinho\nfui buscar minha magrela consertou\nfoi a roda da bicicleta que empenou\nfui buscar minha magrela consertou\nfoi a roda da bicicleta que empenou\nvivendo entre\no asfalto quente\ne o meio fio\npega no manete\nazul anil\no asfalto quente\ne o meio fio\npega no manete\nazul anil\nmexe na cubo dela\nconserta freio dela\nsobe o banquinho dela\ndesce mais um pouquinho\nmexe no cubo dela\nconserta freio dela\nsobe o banquinho dela\ndesce mais um pouquinho\nDança do pedivela\nDança do pedivela\nDança do pedivela\nDança do pedivela",
+      "themes": [
+        "infraestrutura"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=KLm9g846lMs",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "depois-do-amor",
+      "title": "Depois do Amor",
+      "slug": "depois-do-amor",
+      "originalTitle": "DEPOIS DO AMOR",
+      "authors": "Lígia Lima e Daniel Valença",
+      "lyrics": "O trânsito engarrafou\nTrancou a pessoa\nE eu aqui sem bici\nQuase me enlouqueceu\nO que o trânsito faz\nO povo perdoa\nVou passar o busão\nTanto fino levei\nE é com essa bici\nQue eu chego\nO trânsito já passei\nFica aí no seu peito só essa vontade\nDe ter como prefeito o Fernando Haddad",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "desperdicou",
+      "title": "Desperdiçou",
+      "slug": "desperdicou",
+      "originalTitle": "DESPERDIÇOU",
+      "lyrics": "Você desperdiçou o pneu\nDeu skid e agora se fodeu\nVocê desperdiçou o pneu\nDeu skid e agora\nChora aa aa\nÉ assim, não tem freio, não\nSó anda de fixa e paga de gatão",
+      "themes": [],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "dizem-que-sou-louca",
+      "title": "Dizem que Sou Louca",
+      "slug": "dizem-que-sou-louca",
+      "originalTitle": "DIZEM QUE SOU LOUCA",
+      "lyrics": "Dizem que sou louca\nPor andar de bici\nCuidado com a rua\nPor isso que me chamam louca\nPorque de bike eu vou embora,\nPorque não dependo de nada\nE eu pedalo mesmo a qualquer hora\nPor isso que me chama louca\nPorque pra sempre tô na rua\nE correndo alucinada",
+      "themes": [
+        "cidade"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=0yS_b8M7FOU",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "e-me-de-motivos",
+      "title": "É",
+      "slug": "e-me-de-motivos",
+      "originalTitle": "ME DÊ MOTIVOS",
+      "lyrics": "Engraçado\nàs vezes a gente sente\nQuando está pedalando\nQue pode ser feliz\nQue está seguro\nE que encontrou\ntudo que a vida poderia oferecer\nE em cima disso\nA gente constrói\nOs nossos sonhos\nOs nossos castelos\nE cria\num mundo de encanto\nOnde tudo é belo\naté que um motorista dá aquele fino\nVacila\nE põe tudo a perder\nE põe tudo a perder\n\nQuebrei um vidro\nE fui-me embora\nPeguei a Hora\nNa contramão\n\nQuebrei um vidro\nAgora chora\nVê-se melhora\nNa direção\n\nEstou indo embora\nNão faz sentido\nFicar contigo\nNa discussão\n\nE é nessa hora\nQue o homem chora\nEstou indo embora\nNa contramão\n\nJá que você quis assim\ntudo bem\nCada um para o seu lado\nVocê tinha mais de 1m e meio\nPra me passar\nMas preferiu me imprensar\nEntre o meio fio e seu carrão\nEspero que seja feliz\nCom o seu vidro quebrado\nDiscutir contigo\nNão faz sentido\nMelhor assim\n\nLevei um fino\nFoi jogo sujo\nFoi num segundo\nQuase caí\n\nFui teu amigo\nFoi só o vidro\nCê passou perto\nDemais pra mim\n\nAgora é tarde\nNão tem mais jeito\nO teu defeito\nNão tem perdão\n\nSeu motorista\nNão é disputa\nNão vale a pena\nCorrer em vão\n\nPode crer\nvocê pois tudo a perder\nNa podia me fazer\no que fez\nE por mais\nque você tente negar\nMe deu um fino\n\nPode crer eu vou sair por\nVou continuar a pedalar bem feliz\nE encontrar alguém pra pedalar\nPedalar comigo\n\nPedalar comigo....\n\nTchurururu\nTchurururu riiiiiiiiii\n\nTchurururu\nTchurururu riiiiiiii",
+      "themes": [
+        "motorista",
+        "segurança"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=tCT9vrtDm-I",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "e-pau-e-pedra",
+      "title": "É Pau, É Pedra",
+      "slug": "e-pau-e-pedra",
+      "originalTitle": "É PAU, É PEDRA",
+      "lyrics": "Eu tinha uma bicicletinha\nBarra circular, toda douradinha\nAí comprei uma fixa, comecei a gastar\nComprei o manete…\nÉ selim de couro, roda de carbono,\nUm pedal bem foda, um cubo shimano",
+      "themes": [],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "encaixa",
+      "title": "Encaixa",
+      "slug": "encaixa",
+      "originalTitle": "ENCAIXA",
+      "lyrics": "Então ela STRAVA\nNo aplicativo ligado ela STRAVA\nNo GPS ligado ela STRAVA\nE quando a bike começa a andar\nNaturalmente ela STRAVA",
+      "themes": [],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "escravos-da-carrocracia",
+      "title": "Escravos da carrocracia",
+      "slug": "escravos-da-carrocracia",
+      "originalTitle": "ESCRAVOS DE JÓ",
+      "authors": "Rodrigo Melo",
+      "lyrics": "Escravos de jó\nParados na Caxangá\nTira, bota, deixa o GeJu ficar\nGuerreiros são Guerreiros,\nsempre param no sinal",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "escravos-de-jo-versao-b",
+      "title": "Escravos de Jó — versão B",
+      "slug": "escravos-de-jo-versao-b",
+      "originalTitle": "ESCRAVOS DE JÓ",
+      "authors": "André Valença",
+      "lyrics": "Noiados de pó\nMexem na Caxangá\nTiram faixa\nPro busão normal passar\nBRT que passa lá na frente vai travar\nNoiados de pó\nSe mexem sem parar\nBoa Vista\nToda gestão quer reformar\nMas uma ciclofaixa não consigo avistar",
+      "themes": [
+        "ciclovia"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "essa-tal-liberdade",
+      "title": "Essa Tal Liberdade",
+      "slug": "essa-tal-liberdade",
+      "originalTitle": "ESSA TAL LIBERDADE",
+      "lyrics": "O que é que eu vou fazer\nCom essa tal liberdade?\nSe estou na bicicleta\nPensando em você\nEu nunca imaginei\nSentir tanta saudade\nMas tu não anda de bike\nO que é que eu vou fazer?\nEu andei errado\nEu peguei carrocrata\nNão anda de bike e nem de busão\nMas a gente aprende\nA vida é uma escola\nSe não anda de bike não vira paixão\nQuero te levar para pedalar\nAndar de bike todo dia\nQuero te levar em todo rolê\nVocê de bike é que eu queria\nQuero te levar para pedalar\nAndar de bike todo dia\nQuero te levar em todo rolê\nVocê de bike é que eu queria\nO que é que eu vou fazer\nCom essa tal liberdade?\nSe estou na bicicleta\nPensando em você\nEu nunca imaginei\nSentir tanta saudade\nMas tu não anda de bike\nO que é que eu vou fazer?\nEu andei errado\nEu peguei carrocrata\nNão anda de bike e nem de busão\nMas a gente aprende\nA vida é uma escola\nSe não anda de bike não vira paixão\nQuero te levar para pedalar\nAndar de bike todo dia\nQuero te levar em todo rolê\nVocê de bike é que eu queria\nQuero te levar para pedalar\nAndar de bike todo dia\nQuero te levar em todo rolê\nVocê de bike é que eu queria\nO que é que eu vou fazer\nCom essa tal liberdade?\nSe estou na bicicleta\nPensando em você\nEu nunca imaginei\nSentir tanta saudade\nMas tu não anda de bike\nO que é que eu vou fazer?\nEu andei errado\nEu peguei carrocrata\nNão anda de bike e nem de busão\nMas a gente aprende\nA vida é uma escola\nSe não anda de bike não vira paixão\nQuero te levar para pedalar\nAndar de bike todo dia\nQuero te levar em todo rolê\nVocê de bike é que eu queria\nQuero te levar para pedalar\nAndar de bike todo dia\nQuero te levar em todo rolê\nVocê de bike é que eu queria",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=br0TdeKBpt0",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        },
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=GasEYXd8QIE",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "estrada-de-santos",
+      "title": "Estrada de Santos",
+      "slug": "estrada-de-santos",
+      "originalTitle": "ESTRADA DE SANTOS",
+      "authors": "Fabi Tubino",
+      "lyrics": "Se você pretende\nSaber quem eu sou\nEu posso lhe dizer\nPegue a sua bike\nna estrada de Santos\nE você vai me conhecer\nVocê vai pensar que eu\nNão gosto nem mesmo de mim\nE que na minha idade\nSó a mobilidade\nAnda junto a mim.\nPedalo sozinha\ne no meu caminho\nNão tem ciclovia\nPreciso de ajuda,\npor favor me acuda\nEu pedalo muito só\nE se acaso numa curva\nEu lembro do meu mundo\nPedalo profundo,\ncorrijo num segundo\nNão posso parar\nEu prefiro as curvas\nda estrada de Santos\nOnde eu tento esquecer\nUm amor que eu tive\nE vi descendo a serra\nNa distância se perder\nMas se o amor que eu perdi\nEu novamente encontrar\nO choque chega armado\ne na estrada de Santos\nnão posso mais passar\nCof cof cof\n…………………..\nEu prefiro as curvas\nda estrada de Santos\nOnde eu tento esquecer\nUm amor que eu tive\nE vi descendo a serra\nNa distância se perder\nMas se o amor que eu perdi\nEu novamente encontrar\nCof cof cof\nO choque chega armado\nE na estrada de Santos\nNão posso mais passar\nNão! Não posso mais passar\nCof cof cof\nO choque chega armado\nE na estrada de Santos\nNão posso mais passar\nO choque chega armado\nE na estrada de Santos...",
+      "themes": [
+        "ciclovia"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=BPT53sXmhv4",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "eu-me-apaixonei-pela-pessoa-errada",
+      "title": "Eu Me Apaixonei pela Pessoa Errada",
+      "slug": "eu-me-apaixonei-pela-pessoa-errada",
+      "originalTitle": "EU ME APAIXONEI PELA PESSOA ERRADA",
+      "lyrics": "…………….\nEu não tenho culpa de estar te amando\nDe te ver passando na Rua da Hora\nMas foi triste porque eu flagrei você\nDe carro e isso me apavora\nVocê sim tem culpa por estar correndo\nPassou no pardal a mais de mil por hora\nVocê é carrocrata e está errado\nEu tenho que multar você\nFoi só uma ilusão e agora é mais uma dor\nEu te conheci domingo\nE a ciclofalsa me enganou\nEu me apaixonei pelo ciclista errado\nSó anda de carro, eu não tava sabendo\nEu quis pedalar pra sempre do seu lado\nMorro de vergonha, tô enlouquecendo\nEu me apaixonei pelo ciclista errado\nSó anda de carro, eu não tava sabendo\nEu quis pedalar pra sempre do seu lado\nMorro de vergonha, tô enlouquecendo\nFica comigo\nMe deixa ao menos te ensinar\nPedala do meu lado\nÉ o seu lugar\nEu me apaixonei pelo ciclista errado\nSó anda de carro, eu não tava sabendo\nEu quis pedalar pra sempre do seu lado\nMorro de vergonha, tô enlouquecendo\nEu me apaixonei pelo ciclista errado\nSó anda de carro, eu não tava sabendo\nEu quis pedalar pra sempre do seu lado\nMorro de vergonha, tô enlouquecendo\n………………….\nEu não tenho culpa de estar te amando\nTu nãDe te ver passando na Rua da Hora\nMas foi triste porque eu flagrei você\nDe carro e isso me apavora\nVocê sim tem culpa por estar correndo\nPassou no pardal a mais de mil por hora\nVocê é carrocrata e está errado\nEu tenho que multar você\nFoi só uma ilusão e agora é mais uma dor\nEu te conheci domingo\nE a ciclofalsa me enganou\nEu me apaixonei pelo ciclista errado\nSó anda de carro, eu não tava sabendo\nEu quis pedalar pra sempre do seu lado\nMorro de vergonha, tô enlouquecendo\nEu me apaixonei pelo ciclista errado\nSó anda de carro, eu não tava sabendo\nEu quis pedalar pra sempre do seu lado\nMorro de vergonha, tô enlouquecendo",
+      "themes": [
+        "motorista",
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=xUxMsIF3srM",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "eu-que-nao-amo-voce",
+      "title": "Eu que Não Amo Você",
+      "slug": "eu-que-nao-amo-voce",
+      "originalTitle": "EU QUE NÃO AMO VOCÊ",
+      "lyrics": "Eu que não curto\nVendi o meu carro\nEu que queria beber\nEmagreci dez quilos ou mais\nNesse último mês",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "eu-so-quero-andar-de-bike-em-paz",
+      "title": "Eu Só Quero Andar de Bike em Paz",
+      "slug": "eu-so-quero-andar-de-bike-em-paz",
+      "originalTitle": "USE YOUR LOVE",
+      "authors": "Gaia Lourenço",
+      "lyrics": "………..\nCheguei dando skid\ne esfarelei\nMeu joelho já tá podre\nEssas bikes fixas\nnão fazem bem\nMas são bonita e style,\neu quero o meu biscoito\nEu só quero andar\nde bike em paz\nEu só quero andar\nde bike em paz\nJá vesti minhas meia,\npochete e cap\nE sprintei no\nencanamento\nFui descer a Sé pra\ndar um alô pra tu\nQuebrei o braço, os dente\ne fiquei com o olho roxo\nEu só quero andar\nde bike em paz\nEu só quero andar\nde bike em paz\n……………...\nFui treinar o\ntrack standing\nTava estável, tão\ncontente, mas\nDe repente, o\npé deslizou\nE eu fodi o\noutro joelho\nDepois a polícia\nda bike chegou\nBotou defeito\nem tudo\nPor causa do freio\nme chamou de otário\nE eu expliquei o\nvalor do plano dentário\nEu só quero andar\nde bike em paz\nEu só quero andar\nde bike em paz\nEu só quero andar\nde bike em paz\nEu só quero andar\nde bike em paz\nEu só quero andar\nde bike em paz\nEu só quero andar\nde bike em paz\n………..\nSe associe na Ameciclo\nem paaaaaaaz\nPra se associar é\nde graaaaçaaaaa",
+      "themes": [],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=sLhG17pDj9A",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "evidencias",
+      "title": "Evidências",
+      "slug": "evidencias",
+      "originalTitle": "EVIDÊNCIAS",
+      "lyrics": "………………...\nQuando eu digo que eu amo pedalar\nÉ porque eu pedalo\nPelas ruas vou pra longe de você\nVocê vem pra perto\nNão tenho medo de\nandar na contramão\nNem motoqueiro ou motorista vacilão\nMas não posso imaginar o que vai ser de mim\nSem pedalar um dia\nEu me afasto, me defendo de você\nMas o fino eu levo\nPassa perto, fala coisas que eu não sou\nE se acha certo\nMas a verdade é que eu tô no CTB\nE você sabe que não pode me foder\nTu precisa aceitar que não dá mais\nPara eu depender de ciclovia\nMotô ficou puto,\nvem dizer que eu não presto\nQue eu não tô de capacete,\nvocê sabe todo o resto\nEle arrisca a minha vida\npra parar ali na frente, no sinal\nÉ muito otário\nChega dessas finas,\nquer matar, meu companheiro?\nEu te peço mais que tudo,\nsó respeita um metro e meio\nQue eu não tenho ciclovia\ne a maior mentira vem sempre no fim\nVocê diz que é ciclista também\nDiz que é verdade, cita o Haddad\nMas sua bunda nunca tocou num selim\nDiz que é verdade, fala do Haddad\nMas jogou o carro pra cima de mim\n………………...\nEu me afasto, me defendo de você\nMas o fino eu levo\nPassa perto, fala coisas que eu não sou\nE se acha certo\nMas a verdade é que eu tô no CTB\nE você sabe que não pode me foder\nTu precisa aceitar que não dá mais\nPara eu depender de ciclovia\nMotô ficou puto,\nvem dizer que eu não presto\nQue eu não tô de capacete,\nvocê sabe todo o resto\nEle arrisca a minha vida\npra parar ali na frente, no sinal\nÉ muito otário\nChega dessas finas,\nquer matar, meu companheiro?\nEu te peço mais que tudo,\nsó respeita um metro e meio\nQue eu não tenho ciclovia\ne a maior mentira vem sempre no fim\nVocê diz que é ciclista também\nDiz que é verdade, cita o Haddad\nMas sua bunda nunca tocou num selim\nDiz que é verdade, fala do Haddad\nMas jogou o carro pra cima de mim\nDiz que é verdade, cita o Haddad\nMas sua bunda nunca tocou num selim",
+      "themes": [
+        "ciclovia",
+        "motorista",
+        "segurança",
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "festa-do-interior",
+      "title": "Festa do Interior",
+      "slug": "festa-do-interior",
+      "originalTitle": "FESTA DO INTERIOR",
+      "authors": "Bernardo Valença",
+      "lyrics": "fagulhas da fumaça suja\nque sai do teu carro\nem combustão\nacaba com o ar da cidade\nfaz um barulho\ne racha o chão\nciclistas\nnuma gritaria\nmas a prefeitura\nnão escutaria\nfoi faltando ciclovia\ne ninguém cumpria\no plano diretor\nfoi faltando ciclovia\ne ninguém cumpria\no plano diretor\nfagulhas da fumaça suja\nque sai do teu carro\nem combustão\nacaba com o ar da cidade\nfaz um barulho\ne racha o chão\nciclistas\nnuma gritaria\nmas a prefeitura\nnão escutaria\nfoi faltando ciclovia\ne ninguém cumpria\no plano diretor\nfoi faltando ciclovia\ne ninguém cumpria\no plano diretor\ntá vendo que sai a fumaça de dentro\ndo carro essa fumaceira dia e noite\nvai com certeza\nse afogar com teu motor\ntá vendo que sai a fumaça de dentro\ndo carro essa fumaceira dia e noite\nvai com certeza\nse afogar com teu motor\nfagulhas da fumaça suja\nque sai do teu carro\nem combustão\nacaba com o ar da cidade\nfaz um barulho\ne racha o chão\nciclistas\nnuma gritaria\nmas a prefeitura\nnão escutaria\nfoi faltando ciclovia\ne ninguém cumpria\no plano diretor\nfoi faltando ciclovia\ne ninguém cumpria\no plano diretor\ntá vendo que sai a fumaça de dentro\ndo carro essa fumaceira dia e noite\nvai com certeza\nse afogar com teu motor\ntá vendo que sai a fumaça de dentro\ndo carro essa fumaceira dia e noite\nvai com certeza\nse afogar com teu motor",
+      "themes": [
+        "ciclovia",
+        "motorista",
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=UXw4DZtYBEo",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "freia-que-eu-pedalo",
+      "title": "Freia que eu Pedalo",
+      "slug": "freia-que-eu-pedalo",
+      "originalTitle": "FEIRA DE MANGAIO",
+      "lyrics": "Na feira do rolo, dou uma garimpada\nSe te encontro pra vender, vou pedalar\nBoa no giro, skid ou derrapada\nMeu dia vai render, é só pedalar\nMinha buzina faz trim-trim, alerta\nMotora sai daqui me deixa pedalar\nE Zé foi pedalando pra cicloviagem\nE foi cicloviagem pra todo lugar\nTinha um fiteirinho no canto da rua, onde a gente para pra se hidratar\nTomar água de côco ou caldo de cana, e também do Amazonas o guaraná\nTinha um fiteirinho no canto da rua, onde a gente para pra se hidratar\nTomar água de côco ou caldo de cana, e também do Amazonas o guaraná\nO selim do meu cavalo é um banco de  mola\nO que mais eu vou querer pra pedalar\nFarinha, rapadura e graviola\nEu tenho que comer pra pedalar\nParalama dianteiro pra parar o barro\nCamarada tem garupa, pra te carregar\nEngraxar todos o elos pra passar os carros\nAlpargata ou de chinelo eu posso pedalar\nPorque tem bicicleta no meio da rua, fazendo floreio pra não engarrafar\nA bicicleta já tá no meu esquema e a gente pedala sem parar\nPorque tem um engarrafamento no meio da rua, e a bike faz floreio pra gente passar\nA bicicleta já tá no meu esquema e a gente pedala sem parar",
+      "themes": [
+        "ciclovia",
+        "motorista",
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "garota-de-ipanema",
+      "title": "Garota de Ipanema",
+      "slug": "garota-de-ipanema",
+      "originalTitle": "GAROTA DE IPANEMA",
+      "authors": "Bernardo Valença",
+      "lyrics": "………………….\nolha pra tua buzina\nrespira que passa\nessa coceirinha\nda tua cabeça\nno meio do trânsito\ntu vai esperar\nmoço com seu cadilac\nparado é um dilema\ncomprou mil cavalos\nque não valem uma ema\njá faz uma hora\ne tu não sai do lugar\nah\neu to rindo sozinho\nah\npra mim sempre tá livre\nah\ntu no carro anda triste\neu pedalo a bicicletinha\ne chego cedo, na minha\nolha se tu já soubesse\nque a tua fumaça\nbafora na rua\nbafora na praça\ne o mundo acabando\ncom o teu motor\n………………….\nah\neu to rindo sozinho\nah\npra mim sempre tá livre\nah\ntu no carro anda triste\neu pedalo a bicicletinha\ne chego cedo, na minha\nolha se tu já soubesse\nque a tua fumaça\nbafora na rua\nbafora na praça\ne o mundo acabando\ncom o teu motor\ncom o teu motor\ncom ele eu não vou",
+      "themes": [
+        "motorista",
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wdP55AJBNhk",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "hino-do-ceroulas",
+      "title": "Hino do Ceroulas",
+      "slug": "hino-do-ceroulas",
+      "originalTitle": "HINO DO CEROULAS",
+      "lyrics": "Eu vou esse ano de bike,\nnão é por coragem nem disposição.\nEu vou porque o trânsito é horrivel\ne de bicicleta eu chego rapidão\nEu vou descer com a u-lock no bolso\nE prendo minha bici lá no Varadouro\nPois para mim já seria legal\nPassarei a ir de bike todo carnaval\nPois para mim já seria legal\nPassarei a ir de bike todo carnaval",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=Bu3yZOyj_v0",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "i-saw-you-saying",
+      "title": "I Saw You Saying",
+      "slug": "i-saw-you-saying",
+      "originalTitle": "I SAW YOU SAYING",
+      "lyrics": "…………….\nEncontrei\nA pick up que tirou fino de mim\nNão resisti\nE quebrei o parabrisa até o fim\nQuando eu vi era o meu pai\nEle me disse: o que é isso meu rapaz?\nFoi sem querer\nQue passei\nPerto\nFoi sem querer\nEu não vi que era você\nEu não te vi\nNão precisava agir assim\nEu não te vi\nNão precisava agir assim\n…………….\n“Eu não te vi” é um carai\nNão tem parentesco que perdoe o meu pai\nAperta o freio e para atrás\nAperta o freio, é fácil demais\nNão buzina\nNão buzin’ao passar por mim\nNão buzina\nNão buzin’ao passar por mim\nNão buzina\nNão buzin’ao passar por mim\n…………….\nThe Lula Livre song\nmake me feel so strong\nThe Lula Livre rei\nBolsonaro is going away\nThe Lula Livre song\nmake me feel so strong\nThe Lula Livre rei\nBolsominion is going away\nNão buzina\nNão buzin’ao passar por mim\nNão buzina\nNão buzin’ao passar por mim\nNão buzina\nNão buzin’ao passar por mim\nyeah yeah yeah yeah",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=p3bcktbeOM0",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "i-want-it-that-way",
+      "title": "I Want It That Way",
+      "slug": "i-want-it-that-way",
+      "originalTitle": "I WANT IT THAT WAY",
+      "authors": "Gaia Lourenço",
+      "lyrics": "O ar quebrado\nMotor parado\nNem sei quanto gastei\nCom o carro que eu ganhei\nCaiu parachoque\nChamei o reboque\nFali, me arruinei\nCom o carro que eu ganhei\nFoi meu pai\nMe deu o carro de presente\nOh, meu pai\nAgora eu vivo só doente\nAi, papai\nQuero saber quem vai pagar\nO meu ipva\nE mais... seguro\nPneu com furo\nMeu senhor, me lasquei\nCom o carro que eu ganhei\nFoi meu pai\nMe deu o carro de presente\nOh, meu pai\nAgora eu vivo só doente\nAi, papai\nQuero saber quem vai pagar\nO meu ipva\nEu mereci, passei na federal\nE então só quis dirigir yeah\nPra qualquer distância\nEu ia de carro\nMesmo que só daqui prali\nO ar quebrado\nMotor parado\nO ar, o ar, o ar, o ar…\nTô sem dinheiro",
+      "themes": [
+        "motorista",
+        "segurança"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "i-want-to-break-free",
+      "title": "I Want To Break Free",
+      "slug": "i-want-to-break-free",
+      "originalTitle": "I WANT TO BREAK FREE",
+      "lyrics": "Eu quero uma ciclovia\nEu quero uma ciclovia\nVovô\nVovô já queria uma ciclovia",
+      "themes": [
+        "ciclovia"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "i-will-survive",
+      "title": "I Will Survive",
+      "slug": "i-will-survive",
+      "originalTitle": "I WILL SURVIVE",
+      "lyrics": "Eu tive medo fiquei assustado\nQuando um busão passou por mim\nBem ao meu lado",
+      "themes": [
+        "segurança"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "informal",
+      "title": "Informal",
+      "slug": "informal",
+      "originalTitle": "MANGUETOWN",
+      "authors": "André Valença",
+      "lyrics": "Ha ha ha…\nTô enfiado na sanha\nMeu trabalho é duro\nQue instiga danada\nPra sair de casa\nE o Rappi aqui deu uma apitada\nTenho que sair de casa\nVou pegando, preparando a mochila\ntérmica e laboral\nInformal\nPedalo engolindo seco\nSó fino de coletivos\nUm cara me corta numa SUV\nE me chama de marginal\nPedalo engolindo seco\nSó fino de coletivos\nUm cara me corta numa SUV\nE me chama de marginal\nEssa noite faz um mês\nQue entrei no aplicativo...\nHa!\nSó falavam: \"O cafuçu\nnão dura\num dia\"\nMas olha eu aqui nessa correria\nSem plano de saúde\nPara o caso de me acidentar\nQuem mandou acreditar\nEm uma multinacional\nDesleal\nPedalo engolindo seco\nSó fino de coletivos\nUm cara me corta numa SUV\nE me chama de marginal\nPedalo engolindo seco\nSó fino de coletivos\nUm cara me corta numa SUV\nE me chama de marginal\n…………..\nPedalo engolindo seco\nSó fino de coletivos\nUm cara me corta numa SUV\nE me chama de marginal\nPedalo engolindo seco\nSó fino de coletivos\nUm cara me corta numa SUV\nE me chama de marginal\nÉ do iFood, Uber Eats\nRappi, James, só faz tomar no cu\nÉ do iFood, Uber Eats\nRappi, James, só faz tomar no cu\nÉ do iFood, Uber Eats\nRappi, James, só faz tomar no cu\nÉ do iFood, Uber Eats\nRappi, James, só faz tomar no cu",
+      "themes": [],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "duplicate"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=vx9w1OP9V_g",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "is-this-love",
+      "title": "Is This Love",
+      "slug": "is-this-love",
+      "originalTitle": "IS THIS LOVE",
+      "authors": "Bernardo Valença",
+      "lyrics": "com a bike eu corro\ncom meus pedais\ncom a bike eu corro\ne você ficando pra trás\neu malho a perna\ne me transporto também\neu bebo uma cerva\ne tá tudo bem\nposso ir na relva\num defeito não tem\no guidão\no guidão\no guidão\no guidão é o meu guia\n(2x)\no meu guidão\nmeu guidão\nmeu guidão vai\nvoar\nsem ajuda das rodinhas\ncom a bike eu corro\ncom meus pedais\ncom a bike eu corro\ne você ficando pra trás\neu malho a perna\ne me transporto também\neu bebo uma cerva\ne tá tudo bem\nposso ir na relva\num defeito não tem",
+      "themes": [],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "jogo-da-rima",
+      "title": "Jogo da Rima",
+      "slug": "jogo-da-rima",
+      "originalTitle": "JOGO DA RIMA",
+      "lyrics": "Alo alo galera\nEsse é o jogo da pista\nPra você que é fera\nE que não tira fina\nAgora vamos lá\neu quero ver me ultrapassar 1,5m de distância\nNão vale roubar\nEu quero ouvirr\nVocê frear\nToda vez que a rua eu tiver que cruzar\nEu quero ouvir",
+      "themes": [
+        "cidade"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": [
+        {
+          "type": "other",
+          "provider": "youtube",
+          "title": "Link relacionado (YouTube)",
+          "url": "https://www.youtube.com/watch?v=W0nnoJvqY7s",
+          "allowPlayback": false,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "lua-de-cristal",
+      "title": "Lua de Cristal",
+      "slug": "lua-de-cristal",
+      "originalTitle": "LUA DE CRISTAL",
+      "authors": "Gaia Lourenço",
+      "lyrics": "…………..\nTudo pode ser, se quiser será\nA multa sempre vai pra quem errar\nTudo pode ser, o guarda vai chegar\nA indústria da multa vai pegar\n…………..\nCicloativista\nÉ o melhor fiscal que eu já vi\nPior racinha pra incomodar\nAmarelinho, tu vai trabalhar\nTudo que eu quiser\nO guarda lá da esquina vai me dar\nMe dar todas as multas que eu pedir\nPro motorista que avacalhar\nConto com vocês\nNós somos invencíveis, pode crer\nMulta de um em um\nNo Neno, no Alemão e no Zero-Um\nConto com vocês\nNós somos invencíveis, pode crer\nO carro está guinchado\nMotô, foi rebocado\nMulta os do mal\nQuem me faz parar\nUsa a ciclovia\nPra estacionar\nMulta os do mal\nDá-lhe o canetão\nDeixa a ciclovia\nLivre dos cuzão\nMulta os do mal\nQuem me faz parar\nUsa a ciclovia\nPra estacionar\nMulta os do mal\nDá-lhe o canetão\nDeixa a ciclovia\nLivre dos cuzão\n…………..\nCicloativista\nÉ o melhor fiscal que eu já vi\nPior racinha pra incomodar\nAmarelinho, tu vai trabalhar\nTudo que eu quiser\nO guarda lá da esquina vai me dar\nMe dar todas as multas que eu pedir\nPro motorista que avacalhar\nConto com vocês\nNós somos invencíveis, pode crer\nMulta de um em um\nNo Neno, no Alemão e no Zero-Um\nConto com vocês\nNós somos invencíveis, pode crer\nO carro está guinchado\nMotô, foi rebocado\nMulta os do mal\nQuem me faz parar\nUsa a ciclovia\nPra estacionar\nMulta os do mal\nDá-lhe o canetão\nDeixa a ciclovia\nLivre dos cuzão\nMulta os do mal\nQuem me faz parar\nUsa a ciclovia\nPra estacionar\nMulta os do mal\nDá-lhe o canetão\nDeixa a ciclofaixa\nLivre dos cuzão\nMulta os do mal\nQuem me faz parar\nUsa a ciclovia\nPra estacionar\nMulta os do mal\nDá-lhe o canetão\nDeixa a ciclofaixa\nLivre dos cuzão\nMulta os do mal\nQuem me faz parar\nUsa a ciclovia\nPra estacionar\nMulta os do mal\nDá-lhe o canetão\nDeixa a ciclofaixa\nLivre dos cuzão",
+      "themes": [
+        "ciclovia",
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=GYeYiPczpY8",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
         }
       ]
     },
@@ -179,6 +1178,289 @@
       ]
     },
     {
+      "catalogId": "mamede-cicloes",
+      "title": "Mamede Ciclões",
+      "slug": "mamede-cicloes",
+      "originalTitle": "COHAB CITY",
+      "authors": "Daniel Valença e Marcelo Melo",
+      "lyrics": "Tô chegando na Ameciclo\nPara curtir minha galera\nTomar um chope Turvalina\nE ajeitar minha magrela\nCelove também tô chegando\nPara a gente dar um rolêzinho\nTô levando Robgol, Fabi, Aldênio\nE também o Dequinho\nPede para Bárbara levar o Brownie\nQue o pedal vai ser até mais tarde\nE avisa a Daniel que tem turvalina a vontade\nVai ficar legal, karaokê na Ameciclo no maior astral\nEm frente a civl\nFazendo e fumando um gigante herbal",
+      "themes": [],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "marinheiro",
+      "title": "Marinheiro",
+      "slug": "marinheiro",
+      "originalTitle": "MARINHEIRO",
+      "lyrics": "Ah se eu fosse um fixeiro\nEra eu quem tinha caído\nMas eu ia pedalar\nDe domingo a domingo\nE o joelho ralado\nA boca toda sem dente\nO rosto desfigurado\nMas eu tô muito contente",
+      "themes": [],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "me-abraca-me-beija",
+      "title": "Me Abraça, Me Beija",
+      "slug": "me-abraca-me-beija",
+      "originalTitle": "ME ABRAÇA, ME BEIJA",
+      "lyrics": "Eu ando de bike\nSó quero paz e amor\nNão tira essa fina\nNão vem se amostrar com o teu motor\nEu vejo na rua\nTanto espaço e, por favor,\nNão anda colado\nTem pra todo mundo, meu amor\nMas se vem pra cima\nVou quebrar o retrovisor\nSe andar colado\nEu vou estourar lanterna e motor",
+      "themes": [
+        "cidade"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "me-move",
+      "title": "Me Move",
+      "slug": "me-move",
+      "originalTitle": "SÓ LOVE",
+      "authors": "Gaia Lourenço",
+      "lyrics": "Me move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nQuero de novo com você\nMe atracar com clip, firmapé e coração\nUhh\nVenero demais o PDC\nPedalo minha bike sem utilizar as mãos\nQuero de novo com você\nMe atracar com clip, firmapé e coração\nUhh\nVenero demais o PDC\nPedalo minha bike sem utilizar as mãos\nAmor, vou esperar cumprir PDC\nMas o GeJu é frouxo que só\nEu sei, vai demorar\nVou ter que te esquecer\nE o Paulo Câmara é o pior\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nQuero de novo com você\nMe atracar com clip, firmapé e coração\nUhh\nVenero demais o PDC\nPedalo minha bike sem utilizar as mãos\nQuero de novo com você\nMe atracar com clip, firmapé e coração\nUhh\nVenero demais o PDC\nPedalo minha bike sem utilizar as mãos\nAmor, vou esperar cumprir PDC\nMas o GeJu é frouxo que só\nEu sei, vai demorar\nVou ter que te esquecer\nE o Paulo Câmara é o pior\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMesmo que eu vá pra toda audiência\nNão adianta, GeJu é um mané\nO Coutinho não manda em ninguém\nQue que eu faço, Ivan? Tô sem fé\nPra mostrar que a Lígia tem razão\nE a câmara comparecer\nPosso até chorar de emoção\nQuando então se cumprir o PDC\n………………..\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move\nMe move, me move",
+      "themes": [],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=d2r4PjFBEkA",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "meia-lua-inteira",
+      "title": "Meia Lua Inteira",
+      "slug": "meia-lua-inteira",
+      "originalTitle": "MEIA LUA INTEIRA",
+      "lyrics": "Minha bike inteira no carro\nNão vai caber\nComo é que eu vou levar\nEssa porra até lá?\nVou levar Bruno e Bento\nNão cabe nada mais aqui dentro\nMas essa porra eu vou levar\nEssa porra eu vou levar\nEu vou levar essa porra até lá\nNo maior estilo do docecleta\nTira a roda dianteira\nDesmonta a bike inteira\nNa mala que eu vou levar",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "meia-lua-inteira-versao-b",
+      "title": "Meia Lua Inteira — versão B",
+      "slug": "meia-lua-inteira-versao-b",
+      "originalTitle": "MEIA LUA INTEIRA",
+      "lyrics": "Na rua inteira só papo\nHoje tá até fraco\nSó tem um jogador\nVem a mãe de Bento\nVem sacar o movimento\nMarcelo passou mal\nSumiu na mata adentro\nFoi pego nem no momento\nQue cheirou lolozal\nCamila lá lá lá\nCamila lá lá lá\nQuarta feira, poleira lá lá lá\nNão joga, só bebe lá lá lá\nCachaceira lá lá lá\nCachaceira lá lá lá",
+      "themes": [
+        "cidade"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "menina-amanha-de-manha",
+      "title": "Menina Amanhã de Manhã",
+      "slug": "menina-amanha-de-manha",
+      "originalTitle": "MENINA AMANHÃ DE MANHÃ",
+      "authors": "Bernardo Valença",
+      "lyrics": "me ensina a andar sem as mãos\npreu assoviar\npra poder dizer\nque essa cidade, vai\nacordar pedalando, vai\nacordar pedalando, vai\nacordar pedalando\nnão vai existir mais buraco\nnão mais ter carro\nmais mato e mais grama\na nossa cidade vai\nacordar pedalando, vai\nacordar pedalando, vai\nacordar pedalando\nme ensina a andar sem medo\nme ensina a trocar a roda\nme ensina a dar o grau\ntipo monociclo inclinado\nme ensina, não tem segredo\nme ensina, não me amola\nprocura lá no youtube\ne larga essas mãos do guidom\nsem as mãos\nme ensina que essa cidade\né  toda de esgoto\né  tem muito uísque\ne tem motorista\ncom muito sono\nme ensina que essa cidade\no motorista perde a vista\nsai da pista\natropela e some\nme sina que andar de bike\nnão patrocina a indústria fria da guerra podre pelo petróleo\nme ensina que essa cidade\né cheia pra cá\né  cheia pra lá\né cheia de lixo\né  cheia afogado\né cheia afogar\né cheia afobe\né cheia afoguei\né cheia afogando",
+      "themes": [
+        "motorista",
+        "infraestrutura",
+        "segurança",
+        "cidade"
+      ],
+      "lyricsStatus": "under_review",
+      "catalogSource": {
+        "section": "duplicate"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "meu-casamento",
+      "title": "Meu Casamento",
+      "slug": "meu-casamento",
+      "originalTitle": "MEU CASAMENTO",
+      "authors": "Bernardo Valença",
+      "lyrics": "…….\nTô bem atrasado, nada não\na minha bike ta aqui\ne eu troquei o rolimã\nta mais veloz que o saci\ne nessas horas de manhã\no povo quer ir trabalhar\nmas acabou o teu lugar\nnao sobra mais espaço aqui\nsai pra lá com teu motor\nvai roncar em outro lugar\npreciso ir,\nno corredor,\nme execitar\ne nessa vida vou seguir,\ncom meu guidão\nque vai guiar\na direção\né esse combustível só quer acabar\ntodo oxigênio que contém no ar\na rua parou e tá congestionada\nnada, nada, nada\né eu vou pedalando e passo por você\nvocê  aumenta o som e finge não me ver\nquando abre o sinal você dá buzinada\npedala comigo, amorrr\nmeu amooor\né esse combustível só quer acabar\ntodo oxigênio que contém no ar\na rua parou e tá congestionada\nnada, nada, nada\né eu vou pedalando e passo por você\nvocê  aumenta o som e finge não me ver\nquando abre o sinal você dá buzinada\npedala comigo, amorrr\n…….\nTô bem atrasado, nada não\na minha bike ta aqui\ne eu troquei o rolimã\nta mais veloz que o saci\ne nessas horas de manhã\no povo quer ir trabalhar\nmas acabou o teu lugar\nnao sobra mais espaço aqui\nsai pra lá com teu motor\nvai roncar em outro lugar\npreciso ir,\nno corredor,\nme execitar\ne nessa vida vou seguir,\ncom meu guidão\nque vai guiar\na direção\né esse combustível só quer acabar\ntodo oxigênio que contém no ar\na rua parou e tá congestionada\nnada, nada, nada\né eu vou pedalando e passo por você\nvocê  aumenta o som e finge não me ver\nquando abre o sinal você dá buzinada\npedala comigo, amorrr\nmeu amooor\né esse combustível só quer acabar\ntodo oxigênio que contém no ar\na rua parou e tá congestionada\nnada, nada, nada\né eu vou pedalando e passo por você\nvocê  aumenta o som e finge não me ver\nquando abre o sinal você dá buzinada\npedala comigo, amorrr\né esse combustível só quer acabar\ntodo oxigênio que contém no ar\na rua parou e tá congestionada\nnada, nada, nada",
+      "themes": [
+        "motorista",
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "meu-erro",
+      "title": "Meu Erro",
+      "slug": "meu-erro",
+      "originalTitle": "MEU ERRO",
+      "lyrics": "Eu quis encher\nTeu pneu de manhã\nAgora não peça\nPra te salvar dessa\nNão remendo de novo\nSe furou, tanto faz\nReconheça seu erro\nNão me ligue mais\nVocê diz não saber\nO pneu calibrar\nE a culpa não é minha\nYouTube vai ajudar\nBastaria\nApenas uma calibradinha\nAgora já tá tarde\nE tu tá longe demais!!!\nMesmo podendo\nEu não vou te ajudar\nTô com muita preguiça\nJá fui me deitar\nChama o Giba, a Fabi,\nRobgol ou Nonato\nSó eu que não vou\nE isso é um fato\nVocê diz não saber\nO pneu calibrar\nE a culpa não é minha\nYouTube vai ajudar\nBastaria\nApenas uma calibradinha\nAgora já tá tarde\nE tu tá longe demais!!!\nMesmo podendo\nEu não vou te ajudar\nTô com muita preguiça\nJá fui me deitar\nChama o Giba, a Fabi,\nRobgol ou Nonato\nSó eu que não vou\nE isso é um fato\nVocê diz não saber\nO pneu calibrar\nE a culpa não é minha\nYouTube vai ajudar\nBastaria\nApenas uma calibradinha\nAgora já tá tarde\nE tu tá longe demais!!!\nE tu tá longe demais!!!\nE tu tá longe demais!!!\nE tu tá longe demais!!!",
+      "themes": [],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=Adzrpphlqn0",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "minha-bicicleta-pesa-uma-tonelada",
+      "title": "Minha bicicleta pesa uma tonelada",
+      "slug": "minha-bicicleta-pesa-uma-tonelada",
+      "originalTitle": "MEU MARACATU PESA UMA TONELADA",
+      "authors": "Renato Zerbinato",
+      "lyrics": "Pedalo pra onde vou\nE o peso do meu corpo\nLevo na minha bagagem\nO meu pedal pesado passa por você\nQue tá na rua engarrafada\nPedalo pra onde vou\nE o peso do meu corpo\nLevo na minha bagagem\nO meu pedal pesado passa por você\nQue tá na rua engarrafada\nDe Recife à Exú eu vou numa pedalada\nDe Recife à Exú eu vou numa pedalada\n………...\nVocê fica atônito\nMeu pedal biônico, pedal supersônico\nEncarando as subida\nNo azougue pesado\nEm ritmo crônico\nTropa de todas as baiques existentes\nDe longe girando e sorrindo com os dentes\nPedalando até lá adiante\nPois a bicicleta já vem bem distante\nLevando o pedal do solzão\nSempre certo na contramão\nPedalo pra onde vou\nO peso do meu corpo\nLevo na minha bagagem\nO meu pedal pesado passa por você\nQue tá na rua engarrafada\nDe Recife à Exú eu vou numa pedalada\nDe Recife à Exú eu vou numa pedalada",
+      "themes": [
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "moda-so-de-burgues",
+      "title": "Moda Só de Burguês",
+      "slug": "moda-so-de-burgues",
+      "originalTitle": "À PALO SECO",
+      "authors": "Ju Dolores",
+      "lyrics": "Se você vier me perguntar por onde andei\nNo tempo em que você MOSCAVA\nDe olhos abertos, lhe direi\nAmigo, eu SÓ PEDALAVA\nSei que assim falando pensas\nQue esse EXAGERO é moda SÓ DE BURGUÊS\nMas PEGO MESMO NO BATENTE\nDesesperadamente, eu LUTO POR VOCÊS\nMas PEGO MESMO NO BATENTE\nDesesperadamente, eu LUTO POR VOCÊS\nTenho APENAS SEIS ANOS\nDe sonho e de sangue\nE de MUITO TOMAR NO CU\nPor força deste destino\nEU MORO EM RECIFE\nE AQUI TÁ CHEIO DE URUBU\nSei que assim falando pensas\nQue esse EXAGERO É moda SÓ DE BURGUÊS\nE eu quero é que esse MUNDO TODO\nFeito MÁGICA, PARE OS CARROS DE UMA VEZ.\nE eu quero é que esse MUNDO TODO\nFeito MÁGICA, PARE OS CARROS DE UMA VEZ.\nTenho APENAS SEIS ANOS\nDe sonho e de sangue\nE de MUITO TOMAR NO CU\nPor força deste destino\nEU MORO EM RECIFE\nE AQUI TÁ CHEIO DE URUBU\nSei que assim falando pensas\nQue esse EXAGERO É moda SÓ DE BURGUÊS\nE eu quero é que esse MUNDO TODO\nFeito MÁGICA, PARE OS CARROS DE UMA VEZ.\nE eu quero é que esse MUNDO TODO\nFeito MÁGICA, PARE OS CARROS DE UMA VEZ.",
+      "themes": [
+        "motorista",
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=aTCOY41OgS0",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "morena-tropicana",
+      "title": "Morena Tropicana",
+      "slug": "morena-tropicana",
+      "originalTitle": "MORENA TROPICANA",
+      "lyrics": "Na Rui Barbosa\nEu levei um fino\nNa Rosa e Silva\nNão consegui passar\nNa Encanamento\nQuebrei a clavícula\nLá é que não vou mais pedalar\nPedalar é suave\nJá diria Raul\nDirigir feito doido\nÉ pra quem é pau no cu\nSeu motorista,\nVocê pensa que me engana\nVocê finge que é bacana\nSó quero pedalar\nSeu motorista,\nVocê pensa que me engana\nVocê finge que é bacana\nSó quero pedalar\nMotô cheio de cana\nVocê me atropelou\n(Ai ai que dor)\nMotô cheio de cana\nVocê me atropelou\n(Ai ai que dor)",
+      "themes": [
+        "motorista",
+        "segurança"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=ZXiMbZcxDkU",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "motorista-piada-olha-o-busao",
+      "title": "Motorista Piada (Olha o Busão)",
+      "slug": "motorista-piada-olha-o-busao",
+      "originalTitle": "TESOURO DO PIRATA (OLHA A ONDA)",
+      "authors": "Renato Zerbinato e Daniel Valença",
+      "lyrics": "……………\nVou te pegar\nEu sou o motorista do busão\nDirijo doido, estressado e suado\nNo meio da Agamenon\nô ô ô\nSe vacilar\nTiro a fina aí do seu guidão\nCiclista chato que vive sorrindo\nE ultrapassa meu busão\nFina, fina Olha a fina\nFina, fina  Olha a fina\nFina, fina Olha a fina\nFina, fina Olha a fina\nVai te pegar, vai te pegar\nNa sarjeta vai te jogar\nVai te pegar, vai te pegar\nNa sarjeta vai te jogar\nPassou muito pertinho\nPassou bem coladinho\nSentiu o meu ventinho\nEu dou a fina mesmo\nEu quero te derrubar\nPassou muito pertinho\nPassou bem coladinho\nSentiu o meu ventinho\nEu dou a fina mesmo\nEu quero te derrubar\nPedala pra lá, pedala pra cá\nO busão tá vindo\nBuzinando sem parar\nDá uma fina de cá,\nUma esfolada de lá\nSeu motorista doido\nNão venha me atropelar\nO CTB mandou\nUm metro e meio, sim senhor\nO CTB mandou\nUm metro e meio, sim senhor\nO CTB mandou\nUm metro e meio, sim senhor\nFugi pro Pina\nCuidado, o tubarão vai te pegar\nNa Praia do Chifre\nCuidado, o tubarão vai te pegar\nCorri pra Piedade\nCuidado, o tubarão vai te pegar\nE em Boa Viagem?\nCuidado, o tubarão vai te pegar\nFina, fina Olha a fina\nFina, fina Olha a fina\nFina, fina Olha a fina\nFina, fina Olha a fina\nVou te pegar\nEu sou o motorista do busão\nDirijo doido, estressado e suado\nNo meio da Agamenon\nô ô ô\nSe vacilar\nTiro a fina aí do seu guidão\nCiclista chato que vive sorrindo\nE ultrapassa meu busão\nFina, fina Olha a fina\nFina, fina  Olha a fina\nFina, fina Olha a fina\nFina, fina Olha a fina\nVai te pegar, vai te pegar\nNa sarjeta vai te jogar\nVai te pegar, vai te pegar\nNa sarjeta vai te jogar\nPassou muito pertinho\nPassou bem coladinho\nSentiu o meu ventinho\nEu dou a fina mesmo\nEu quero te derrubar\nPassou muito pertinho\nPassou bem coladinho\nSentiu o meu ventinho\nEu dou a fina mesmo\nEu quero te derrubar\nPedala pra lá, pedala pra cá\nO busão tá vindo\nBuzinando sem parar\nDá uma fina de cá,\nUma esfolada de lá\nSeu motorista doido\nNão venha me atropelar\nO CTB mandou\nUm metro e meio, sim senhor\nO CTB mandou\nUm metro e meio, sim senhor\nO CTB mandou\nUm metro e meio, sim senhor\nFugi pro Pina\nCuidado, o tubarão vai te pegar\nPraia do Chifre\nCuidado, o tubarão vai te pegar\nCorri pra Piedade\nCuidado, o tubarão vai te pegar\nE em Boa Viagem?\nCuidado, o tubarão vai te pegar",
+      "themes": [
+        "motorista",
+        "segurança"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=YkD9Yu7Se44",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "na-grama",
+      "title": "Na Grama",
+      "slug": "na-grama",
+      "originalTitle": "TELEGRAMA",
+      "authors": "Bernardo Valença e Daniel Valença",
+      "lyrics": "…………...\nEu só pedalo sozinho\nmetade bike e metade humano\npraticamente um centauro urbano\nposso voltar no caminho\nse passo a rua ou se quero um suco\njá pedalei por todo Pernambuco\ntava chegando lá no Coque\nLevei um baculejo do Choque\ne ontem eu pedalando\npela grama\npensei que a vida pode ser\nmenos insana\nse pedalasse por todo país\npedalo o mundo vou até Paris\nvou pra Tijuana,\nparo em Araruama,\nsubindo por Roraima\ndesço em terra alagoana\npor isso hoje eu acordei\ncom uma vontade danada\nde pedalar pra todo lado\nde suar o corpo todinho gastar caloria\ndepois tomar um banho de água fria\npor isso hoje eu acordei\ncom uma vontade danada\nde pedalar pra todo lado\nde suar o corpo todinho gastar caloria\ndepois tomar um banho de água fria\nGrama, na grama, na grama\nQuero ver se\nQuero ver se\nQuero ver se\nVou pedalar lá\nGrama, na grama, na grama\nQuero ver se\nQuero ver se\nQuero ver se\nVou pedalar lá\nEu só pedalo sozinho\nmetade bike e metade humano\npraticamente um centauro urbano\nposso voltar no caminho\nse passo a rua ou se quero um suco\njá pedalei por todo Pernambuco\ntava chegando lá no Coque\nLevei um baculejo do Choque\ne ontem eu pedalando\npela grama\npensei que a vida pode ser\nmenos insana\nse pedalasse por todo país\npedalo o mundo vou até Paris\nvou pra Tijuana,\nparo em Araruama,\nsubindo por Roraima\ndesço em terra alagoana\npor isso hoje eu acordei\ncom uma vontade danada\nde pedalar pra todo lado\nde suar o corpo todinho gastar caloria\ndepois tomar um banho de água fria\nHoje eu acordei\ncom uma vontade danada\nde pedalar pra todo lado\nde suar o corpo todinho gastar caloria\ndepois tomar um banho de água fria\nMe dê a mão vamos sair\nPrá ver o sol...\nGrama, na grama, na grama\nQuero ver se\nQuero ver se\nQuero ver se\nVou pedalar lá\nGrama, na grama, na grama\nQuero ver se\nQuero ver se\nQuero ver se\nVou pedalar lá\nHoje eu acordei\ncom uma vontade danada\nde pedalar pra todo lado\nde suar o corpo todinho gastar caloria\ndepois tomar um banho de água fria\nHoje eu acordei\ncom uma vontade danada\nde pedalar pra todo lado\nde suar o corpo todinho gastar caloria\ndepois tomar um banho de água fria\nGrama, na grama, na grama\nQuero ver se\nQuero ver se\nQuero ver se\nVou pedalar lá\nGrama, na grama, na grama\nQuero ver se\nQuero ver se\nQuero ver se\nVou pedalar lá",
+      "themes": [
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=XFXUxMC3Qd8",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
       "catalogId": "nao-leve-a-mal",
       "title": "Não Leve a Mal",
       "slug": "nao-leve-a-mal",
@@ -204,6 +1486,626 @@
           "allowDownload": false,
           "rightsStatus": "cleared",
           "notes": "Vídeo público do canal da Ameciclo no YouTube."
+        }
+      ]
+    },
+    {
+      "catalogId": "nao-quero-dinheiro",
+      "title": "Não Quero Dinheiro",
+      "slug": "nao-quero-dinheiro",
+      "originalTitle": "NÃO QUERO DINHEIRO",
+      "lyrics": "A semana inteira\nEu tô pedalando\nNão é só no domingo\nSigo reclamando\nE esse prefeito\nSó pensa em dinheiro\nE eu em pedalar\nEm pedalar, em pedalar\nDe jeito maneira\nNão sou empreiteiro\nQue tem rios de dinheiro\n-\nGrito ao mundo inteiro\nNão tenho dinheiro\nEu só tenho o mar",
+      "themes": [],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "nao-to-atropelando-ninguem",
+      "title": "Não Tô Atropelando Ninguém",
+      "slug": "nao-to-atropelando-ninguem",
+      "originalTitle": "NÃO DEVO NADA A NINGUÉM",
+      "authors": "Canote e Castanha",
+      "lyrics": "Se a minha via é errada\nNinguém tem nada com isso\nEu posso fazer o que quero\nEu posso dizer o que penso\nNa contramão eu ando sim\nNão vai ser você\nJá passei pela sua via\nE o capacete? Nem aí\nE quem quiser que fale de mim\nTô nem aí, tô nem aí\nE pra eles só tenho a dizer\nSe for ṕedalar eu fumo\nSe for pedalar eu bebo\nMinha liberdade tá aí, tá aí\nSe quiser sair eu saio\nSe engarrafou a cidade\nMinha liberdade tá aí, tá aí\nJá passei na sua via\nOs buracos esqueci\nQuem quiser que fale de mim\nQuando eu cair, quando eu cair\nE pra eles só tenho a dizer\nSe for ṕedalar eu fumo\nSe for pedalar eu bebo\nMinha liberdade tá aí, tá aí\nSe quiser sair eu saio\nQuando me der vontade\nMinha liberdade tá aí, tá aí\nNão devo nada a ninguém\nNão devo nada a ninguém\nNão tô atropelando ninguém\nNão devo mais nada a ninguém\n(nem à CTTU)",
+      "themes": [
+        "infraestrutura",
+        "segurança",
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=t0Vm--TZ2IM",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "no-caminho-do-bem",
+      "title": "No Caminho do Bem",
+      "slug": "no-caminho-do-bem",
+      "originalTitle": "NO CAMINHO DO BEM",
+      "lyrics": "No caminho do bem\nPassa carro, passa moto\nNo caminho também\nPassa bike\nNo cantinho\nNo caminho convém\nSinaliza, comunica\nNo caminho porém\nQuase bate, se estrumbica\nDá a porra do sinal\n(Dá a porra do sinal, carai)\nO que está acontecendo?\nQuase me dou mal\nPor não estar vendo\nNo caminho do bem\nPassa carro, passa moto\nNo caminho também\nPassa bike\nNo cantinho\nNo caminho convém\nSinaliza, comunica\nNo caminho porém\nQuase bate, se estrumbica\n(O caminho do bem é um só caminho)\n(O caminho do bem é para as bicicletas)\n(O caminho do bem é a ciclovia)\nNo caminho do bem\nPassa carro, passa moto\nNo caminho também\nPassa bike\nNo cantinho\nNo caminho convém\nSinaliza, comunica\nNo caminho porém\nQuase bate, se estrumbica\nDá a porra do sinal\n(Dá a porra do sinal, carai)\nO que está acontecendo?\nQuase me dou mal\nPor não estar vendo\nNo caminho do bem\nPassa carro, passa moto\nNo caminho também\nPassa bike\nNo cantinho\nNo caminho convém\nSinaliza, comunica",
+      "themes": [
+        "ciclovia",
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=12giTr1n7GM",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "o-bom",
+      "title": "O Bom",
+      "slug": "o-bom",
+      "originalTitle": "O BOM",
+      "lyrics": "Seu carro é vermelho\nCheio de sangue de me atropelar\nMe tira uma fina\nE na calçada é que eu vou parar\nCom um corte na testa\nFiquei sem bicicleta\nIsso doeu dema-a-ais\nMas se você quiser z atropelar\nEu não vou deixar QQ\nzZZASeu carro é vermelho\nCheio de sangue de me atropelar\nMe tira uma fina\nE na calçada é que eu vou parar\nCom um corte na testa\nFiquei sem bicicleta\nTeu carro “é dema-a-ais”\nMas se você quiser me atropelar\nEu não vou deixar\nEnquanto tu aparece dirigindo doidão\nEu fico atento e pedalo mais\nFicar todo esfolado pra mim é normal\nEu tô atento e pedalo demais.\nÉ a ulock, É a ulock, É a ulock\nÉ a ulock, ulock, ulock\nSeu carro é vermelho\nCheio de sangue de me atropelar\nMe tira uma fina\nE na calçada é que eu vou parar\nCom um corte na testa\nFiquei sem bicicleta\nIsso doeu dema-a-ais\nMas se você quiser me atropelar\nEu não vou deixar\nEnquanto tu aparece dirigindo doidão\nEu fico atento e pedalo mais\nFicar todo esfolado pra mim é normal\nEu tô atento e pedalo demais.\nÉ a ulock, É a ulock, É a ulock\nÉ a ulock, ulock, ulock\nÉ a ulock, É a ulock, É a ulock\nÉ a ulock, ulock, ulock\nÉ a ulock, É a ulock, É a ulock\nÉ a ulock, ulock, ulock\nÉ a ulock, É a ulock, É a ulock\nÉ a ulock, ulock, ulock",
+      "themes": [
+        "motorista",
+        "infraestrutura",
+        "segurança",
+        "pedestre"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=HdBFPbMb138",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "o-canto-dessa-cidade",
+      "title": "O Canto Dessa Cidade",
+      "slug": "o-canto-dessa-cidade",
+      "originalTitle": "O CANTO DESSA CIDADE",
+      "lyrics": "Quem transa nessa cidade sou eu\nQuem vai pro motel de bike é eu\nQuem transa nessa cidade sou eu\nQuem vai pro motel de bike é eu\nDe bike ou a pé\nEu vou dando rolé\nPela cidade, bonita\nChegando lá na Sé\nPrendi a minha bike\nNa esquina,\nVi a menina\nDe bike ou a pé\nEu vou dando rolé\nPela cidade, bonita\nChegando lá na Sé\nPrendi a minha bike\nNa esquina,\nVi a menina\nÔôô\nDe bike eu vou\nÔôô\nNo bagageiro o amor\nÔôô\nDe bike eu vou\nÔôô\nNa garupa o amor\nNão diga que vai a pé\nNão vou de carro jamais\nA gente chega de noite\nE sai só de manhã\nToma uma ducha e vem\nEu não cansei do pedal\nEu sou ciclista\nAguento até o final\nQuem transa nessa cidade sou eu\nQuem vai pro motel de bike é eu\nQuem transa nessa cidade sou eu\nQuem vai pro motel de bike é eu\n………………………..\nNão diga que vai a pé\nNão vou de carro jamais\nA gente chega de noite\nE sai só de manhã\nToma uma ducha e vem\nEu não cansei do pedal\nEu sou ciclista\nAguento até o final\nÔôô\nDe bike eu vou\nÔôô\nNo bagageiro o amor\nÔôô\nDe bike eu vou\nÔôô\nNa garupa o amor\nQuem transa nessa cidade sou eu\nQuem vai pro motel de bike é eu\nQuem transa nessa cidade sou eu\nQuem vai pro motel de bike é eu",
+      "themes": [
+        "motorista",
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=b25O3VcuqIw",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "o-homem-de-nazareth",
+      "title": "O Homem de Nazareth",
+      "slug": "o-homem-de-nazareth",
+      "originalTitle": "O HOMEM DE NAZARETH",
+      "lyrics": "Vem irmão\nVamos seguir a pé\nO carro enguiçou\nSó anda de marcha ré",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "o-telefone-tocou-novamente",
+      "title": "O Telefone Tocou Novamente",
+      "slug": "o-telefone-tocou-novamente",
+      "originalTitle": "O TELEFONE TOCOU NOVAMENTE",
+      "lyrics": "O meu pneu furou novamente\nFui remendar e não dava pra colar\nSerá eu consigo levar empurrando comigo?\nQue pena, que pena",
+      "themes": [],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "olha-o-que-o-alcool-faz",
+      "title": "Olha o que o Álcool Faz",
+      "slug": "olha-o-que-o-alcool-faz",
+      "originalTitle": "OLHA O QUE O AMOR FAZ",
+      "authors": "Gaia Lourenço",
+      "lyrics": "…………...\nUm caminhão passou\nligeiramente apressado\nExtremamente\nmal educado\nTirou um fino\ne eu fui pro chão\nPrimeira vez\nque o caminhão bateu\nde frente comigo\nDisse que ia parar\ne era amigo\nPuxou o carro e\nfoi embora de vez\nSerá um metro e meio\né tão difícil pra você?\nSerá que é rancor\nQue eu quebrei seu\nretrovisor?\nÔ\nOlha o que o álcool faz\nTe deixa sem saber dirigir\nÔôô\nQuando ele me pegar\nRestauração, olha nóis aí\nÔô\nOlha o que o álcool faz\nFiquei quebrada, fiquei assim\nÔôô\nAgora eu vou rezar\nPra você ser parado na blitz\n……………\nÔôôôô\n……………\nUm caminhão passou\nligeiramente apressado\nExtremamente\nmal educado\nTirou um fino\ne eu fui pro chão\nPrimeira vez\nque o caminhão bateu\nde frente comigo\nDisse que ia parar\ne era amigo\nPuxou o carro e\nfoi embora de vez\nSerá um metro e meio\né tão difícil pra você?\nSerá que é rancor\nQue eu quebrei seu\nretrovisor?\nÔ\nOlha o que o álcool faz\nTe deixa sem saber dirigir\nÔôô\nQuando ele me pegar\nRestauração, olha nóis aí\nÔô\nOlha o que o álcool faz\nFiquei quebrada, fiquei assim\nÔôô\nAgora eu vou rezar\nPra você ser parado na blitz",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=8u4xmEOfmRI",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "pegasus-fantasy",
+      "title": "Pegasus Fantasy",
+      "slug": "pegasus-fantasy",
+      "originalTitle": "PEGASUS FANTASY",
+      "authors": "André Valença",
+      "lyrics": "Vamos elevar\nO canote e o guidão\nÉ ajuste sem fim\nTem também o selim\nSua inclinação\nTem que ser pensada, sim\nErgonomia tá aí pra te ajudar\nBike fit! Regule o pedivela\nBike fit! Cuide do seu joelho\nBike fit! Afine a sua magrela\nBike fit! Faça um com muito zelo\nBike fit",
+      "themes": [],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "pelando-com-prazer",
+      "title": "Pelando com Prazer",
+      "slug": "pelando-com-prazer",
+      "originalTitle": "ME USA",
+      "authors": "Daniel Valença",
+      "lyrics": "…………….\nO sinal fechou, eu aqui com você\nEngarrafamento eterno prá nunca esquecer\nTrânsito não anda, demora disgrama\nSair dessa lama é só querer\nSe chover vou de pedalinho\nDirigir para que?\nNossos corpos suadinhos\nPedalando com prazer\nEu vou, pedalar por onde bem eu quiser\nNão tem multa, mas se tiver bem pertinho\nEu vou andar a pé\nEu vou, pedalar por onde bem eu quiser\nNão tem multa, mas se tiver bem pertinho\nEu vou andar a pé\n…………….\nO sinal fechou, eu aqui com você\nEngarrafamento eterno prá nunca esquecer\nTrânsito não anda, demora disgrama\nSair dessa lama é só querer\nSe chover vou de pedalinho\nDirigir para que?\nNossos corpos suadinhos\nPedalando com prazer\nEu vou, pedalar por onde bem eu quiser\nNão tem multa, mas se tiver bem pertinho\nEu vou andar a pé\nEu vou, pedalar por onde bem eu quiser\nNão tem multa, mas se tiver bem pertinho\nEu vou andar a pé\nEu vou, pedalar por onde bem eu quiser\nNão tem multa, mas se tiver bem pertinho\nEu vou andar a pé",
+      "themes": [
+        "motorista",
+        "chuva"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/results?search_query=me+usa+karaoke",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "pelas-ruas-que-andei",
+      "title": "Pelas Ruas que Andei",
+      "slug": "pelas-ruas-que-andei",
+      "originalTitle": "PELAS RUAS QUE ANDEI",
+      "authors": "André Valença",
+      "lyrics": "Na Madalena, não tem nenhuma\nNa Boa Vista, falta ampliar\nCentro não é só Rua da Aurora\nJá tá na hora de melhorar\nNa Madalena, não tem nenhuma\nNa Boa Vista, falta ampliar\nCentro não é só Rua da Aurora\nJá tá na hora de melhorar\nNessa cidade, que crueldade\nBike só passa no corredor\nE pra cruzar pra Boa Viagem\nTem piedade, é um horror\nPor aqui pedalei, procurei\nProcurei, procurei ciclofaixa\nPor aqui pedalei, procurei\nProcurei, procurei ciclofaixa",
+      "themes": [
+        "ciclovia",
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=KKwUW0Ff7gE",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "pelas-ruas-que-andei-2",
+      "title": "Pelas Ruas que Andei",
+      "slug": "pelas-ruas-que-andei-2",
+      "originalTitle": "PELAS RUAS QUE ANDEI",
+      "lyrics": "NaMadalena revi teu nome\nNa Boa Vista quis te encontrar\nRua do Sol da Boa Hora\nRua da Aurora, vou caminhar\nRua das Ninfas, matriz saudade\nNa soledade de quem passou\nRua Benfica, Boa Viagem\nNa Piedade tanta dor\nPelas ruas que andei, procurei\nProcurei, procurei ciclofaixa",
+      "themes": [
+        "ciclovia",
+        "cidade",
+        "pedestre"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "quando-voce-passa-bibi-bibi",
+      "title": "Quando Você Passa (Bibi Bibi)",
+      "slug": "quando-voce-passa-bibi-bibi",
+      "originalTitle": "QUANDO VOCÊ PASSA (TURU TURU)",
+      "authors": "Gaia Lourenço e Camilalalá",
+      "lyrics": "Esse bibi bibi bibi só lamento\nQue faz bibi bibi quando você passa\nEsse bibi não dá nenhum movimento\nPr’esse trânsito que é uma desgraça\nSe eu pudesse te prender\nNo xadrez, cê tava dentro\nSei que não ia mais ter\nEsse engarrafamento\nQuando abre o sinal\nAcelera e sai correndo\nE faz bibi bibi bibi bibi bibi bibi bi\nEsse bibi tá gravado no meu peito\nQue faz bibi bibi bibi não tem jeito\nTira a sua buzina do meu dia-a-dia\nVocê chama de prazer, eu de agonia\nNão estou te ouvindo mais\nVocê estourou meu tímpano\nE agora tanto faz\nSe buzina ou fica mudo\nEsse trânsito entre nós\nVem crescendo pouco a pouco\nVou jogar a minha u-lock\nPois você me deixou louco\nEsse bibi bibi bibi só lamento\nQue faz bibi bibi quando você passa\nEsse bibi não dá nenhum movimento\nPr’esse trânsito que é uma desgraça\nNão estou te ouvindo mais\nVocê estourou meu tímpano\nE agora tanto faz\nSe buzina ou fica mudo\nEsse trânsito entre nós\nVem crescendo pouco a pouco\nVou jogar a minha u-lock\nPois você me deixou louco\nSeu motô, pára\nSua buzina não vai helicopterizar\nSeu motô, sei lá\nO que você tá achando que isso vai adiantar?\nEsse bibi tá gravado no meu peito\nQue faz bibi bibi bibi não tem jeito\nTira a sua buzina do meu dia-a-dia\nVocê chama de prazer, eu de agonia\nEu desisto de entender\nÉ o sinal que está fechado\nEsse trânsito a crescer\nNão há lógica nos carros\nNo hospital ou na DP\nVocê é um insensível\nCom o bibi bibi bibi bibi bibi bibi bi\nEsse bibi tá gravado no meu peito\nQue faz bibi bibi bibi não tem jeito\nNão estou te ouvindo mais\nVocê estourou meu tímpano\nSinto falta desse bibi bibi bibi bi",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=3mGElqQE_dw",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "quatro-carrocratas",
+      "title": "Quatro Carrocratas",
+      "slug": "quatro-carrocratas",
+      "originalTitle": "QUATRO ESTAÇÕES",
+      "authors": "Gaia Lourenço e Camilalalá",
+      "lyrics": "…………….\nA noite cai,  eu vou pra night\nVisto a minha roupa\nPorque vou com minha bike\nVou beber um litrão\nA noite cai, tá tudo em paz\nA rua tá vazia,\ndeve tá tudo perfeito\nPra mandar um sprintão\nPego a Rui Barbosa\nque decepção\nTá cheio de carro\ne de vacilão\nMas eu não tenho medo, não\nTô com o meu u-lock na mão\nE na Amélia calmaria\nSem carro e motocicleta\nQueria sempre essa alegria\nTudo sem carros\nquem me dera\nCarrocrata é tudo igual\nAcelera e para no sinal\nNão respeita outro modal\nÉ assassino em potencial\nCarrocrata é tudo igual\nAcelera e para no sinal\nNão respeita outro modal\nÉ assassino em potencial\nUh uh uh uh sou um mortal\n……………..\nA noite cai,  eu vou pra night\nVisto a minha roupa\nPorque vou com minha bike\nVou beber um litrão\nA noite cai, tá tudo em paz\nA rua tá vazia,\ndeve tá tudo perfeito\nPra mandar um sprintão\nPego a Rui Barbosa\nque decepção\nTá cheio de carro\ne de vacilão\nMas eu não tenho medo, não\nTô com o meu u-lock na mão\nE na Amélia calmaria\nSem carro e motocicleta\nQueria sempre essa alegria\nTudo sem carros\nquem me dera\nCarrocrata é tudo igual\nAcelera e para no sinal\nNão respeita outro modal\nÉ assassino em potencial\nCarrocrata é tudo igual\nAcelera e pára no sinal\nNão respeita outro modal\nÉ assassino em potencial\nUh uh uh uh eu sou mortal\nUh uh uh uh eu sou mortal\nCarrocrata é tudo igual\nAcelera e pára no sinal\nNão respeita outro modal\nÉ assassino em potencial\nCarrocrata é tudo igual\nAcelera e pára no sinal\nNão respeita outro modal\nÉ assassino em potencial\nUh uh uh uh eu sou mortal\nUh uh uh uh eu sou mortal\nKi Karro-o-kê?",
+      "themes": [
+        "motorista",
+        "segurança",
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=zrdQasickAI",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "raposa-e-as-uvas",
+      "title": "Raposa e as Uvas",
+      "slug": "raposa-e-as-uvas",
+      "originalTitle": "RAPOSA E AS UVAS",
+      "lyrics": "Sinto muita saudades\nDaquele caminho\nOnde a gente pedalava\nBem apertadinho\nOnde a gente ia mesmo\nEra costurar\nVocê numa barra forte\nPintada dourado\nE eu no meu siri\nPedalando ao seu lado\nEu só queria  mesmo\nEra me amostrar\nE tudo o que faltava\nEram três, quatro curvas\nE tinha folga\nEm todas as juntas\nEu tinha certeza\nQu’ia desmontar\nPor mais que a bike\nQuebrasse\nEu tinha certeza\nChamava Nibbering\nCom sua monareta\nE ele viria\nPra me ajudar\nQuando deu a mulesta\nO pneu tava be'murcho\nO passo apertava\nAcompanhava o fluxo\nTorcendo pra peste\nDos raio aguentar\nEu todo orgulhoso\nDa minha \"biker\"\nChamada \"Leonel\"\nEu era um menino\nMas fazia o papel\nDe Brizolista\nSó pra lhe agradar\nE tudo que o que faltava\nEram três, quatro curvas\nE tinha folga\nEm todas as juntas\nEu tinha certeza\nQu’ia desmontar\nPor mais que a bike\nQuebrasse\nEu tinha certeza\nChamava Nibbering\nCom sua monareta\nE ele viria\nPra me ajudar\nE ao chegar em tua casa\nEm frente ao portão\nUma allen, uma quinze\nMinha mão, tua mão\nTu tem algum remendo?\nPreu consertar\nE o furo já existia\nMas eu nem falava\nPois nos muitos conselhos\nQue Daniel me dava\nTinha um que dizia:\n\"Só Schwalbe vai salvar\"\nE tudo que o que faltava\nEram três, quatro curvas\nE tinha folga\nEm todas as juntas\nEu tinha certeza\nQu’ia desmontar\nPor mais que a bike\nQuebrasse\nEu tinha certeza\nChamava Nibbering\nCom sua monareta\nE ele viria\nPra me ajudar\nE tudo que o que faltava\nEram três, quatro curvas\nE tinha folga\nEm todas as juntas\nEu tinha certeza\nQu’ia desmontar\nPor mais que a bike\nQuebrasse\nEu tinha certeza\nChamava Nibbering\nCom sua monareta\nE ele viria\nPra me ajudar",
+      "themes": [],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=zPY81tj56X8",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "rasga-a-tanga",
+      "title": "Rasga a tanga",
+      "slug": "rasga-a-tanga",
+      "originalTitle": "RAGATANGA",
+      "authors": "Daniel Valença",
+      "lyrics": "Olha lá quem vem virando a esquina\nVem Laura com toda a alegria, festejando\nCom a lua em seus olhos, roupa de água marinha\nQuando vem um malandro\nE não vê aquela alma\nEle chega e tranca\nPossuído, me dá uma rasgatanga\nE o resto você conhece\nTem a entrega ou o açoite\nPra Laura, a perna quebrada\nE ele bate, ela quebra, a perna...\nEu me relei\nAí, quebrei\nMe relei e quebrei\nO joelho esfolei\nFoi o motoqueiro\nQue bateu em mim\nEu me relei\nAí, quebrei\nMe relei e quebrei\nO joelho esfolei\nFoi o motoqueiro\nQue bateu em mim\nEu me relei\nAí, quebrei\nMe relei e quebrei\nO joelho esfolei\nFoi o motoqueiro\nQue bateu em mim\nNão é por acaso que encontro todo dia (todo dia)\nCuando me voy caminhando\nDiego tem sua magia e esta alegria\nRasta, rastafari Afro-cigana\nE com magia e pura alma\nEle chega com a dança\nPossuído pelo ritmo ragatanga\nE o DJ que já conoce\nTocadinho de la danza\nPara Diego la canción mas deseada\nElla baila, ele curte, ela canta\nEu me relei\nAí, quebrei\nMe relei e quebrei\nO joelho esfolei\nFoi o motoqueiro\nQue bateu em mim\nEu me relei\nAí, quebrei\nMe relei e quebrei\nO joelho esfolei\nFoi o motoqueiro\nQue bateu em mim\nEu me relei\nAí, quebrei\nMe relei e quebrei\nO joelho esfolei\nFoi o motoqueiro\nQue bateu em mim\nEu me relei\nAí, quebrei\nMe relei e quebrei\nO joelho esfolei\nFoi o motoqueiro\nQue bateu em mim\nEu me relei\nAí, quebrei\nMe relei e quebrei\nO joelho esfolei\nFoi o motoqueiro\nQue bateu em mim\nEu me relei\nAí, quebrei\nMe relei e quebrei\nO joelho esfolei\nFoi o motoqueiro\nQue bateu em mim",
+      "themes": [],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "sao-joao-do-cicloacao",
+      "title": "São João do Cicloação",
+      "slug": "sao-joao-do-cicloacao",
+      "originalTitle": "SÃO JOÃO NA ROÇA",
+      "authors": "Gaia Lourenço",
+      "lyrics": "A fogueira tá queimando\nEm homenagem a São João\nO carro já se estragou\nToca fogo em cem, em mil, em um milhão\nA fogueira tá queimando\nEm homenagem a São João\nO carro já se estragou\nToca fogo em cem, em mil, em um milhão\nEstraga logo o Chevet\nQuebra o Ford Ka\nTaca fogo no Mercedes\nBem no Classe A\nTraz a gasosa, Mané\nQue eu quero ver\nQuero ver carro queimar\nEstraga logo o Chevet\nQuebra o Ford Ka\nTaca fogo no Mercedes\nBem no Classe A\nTraz a gasosa, Mané\nQue eu quero ver\nQuero ver carro queimar\n…………..\nA fogueira tá queimando\nEm homenagem a São João\nO carro já se estragou\nToca fogo em cem, em mil, em um milhão\nA fogueira tá queimando\nEm homenagem a São João\nO carro já se estragou\nToca fogo em cem, em mil, em um milhão\nEstraga logo o Chevet\nQuebra o Ford Ka\nTaca fogo no Mercedes\nBem no Classe A\nTraz a gasosa, Mané\nQue eu quero ver\nQuero ver carro queimar\nEstraga logo o Chevet\nQuebra o Ford Ka\nTaca fogo no Mercedes\nBem no Classe A\nTraz a gasosa, Mané\nQue eu quero ver\nQuero ver carro queimar",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=hKZGv_WLV_E",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "seta",
+      "title": "Seta",
+      "slug": "seta",
+      "originalTitle": "FILHA",
+      "authors": "Fabitubino",
+      "lyrics": "Havia paz\nHavia paz e alegria\nAté voce me dar uma fina\nE dizer, não vi, não vi\nEssa rua não é sua\nVou voltar a ocupar\nVoce tem que dividir\nTu não dá seta não\nE há tristeza em minha vida\nTu não dá seta não\nE há tristeza em minha vida\nHavia paz\nHavia paz e alegria\nAté voce me dar uma fina\nE dizer, não vi, não vi\nEssa rua não é sua\nVou voltar a ocupar\nVoce tem que dividir\nTu não dá seta não\nE há tristeza em minha vida\nTu não dá seta não\nE há tristeza em minha vida\nNão há mistério algum\nTu pode dar a seta\nPra ver, tu pode até\nFingir que não me viu\nQue não me viu\nNão há mistério algum\nTu pode dar a seta\nPra ver, tu pode até\nFingir que não me viu\nQue não me viu\nQue não me viu",
+      "themes": [
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "duplicate"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "show-das-poderosas-pedala",
+      "title": "Show das Poderosas (Pedala)",
+      "slug": "show-das-poderosas-pedala",
+      "originalTitle": "SHOW DAS PODEROSAS",
+      "authors": "Bernardo Valença",
+      "lyrics": "pedala\nque agora é hora\ndo povo ir pra escola\num trânsito danado\nsinal com cheira cola\ne o povo, parado\nno ar condicionado\nque ficam de carro\nvários carros tá conges-tio-nan-do\nsó eu passo pois vou pe da lan do\no corredor anda a-fu-ni-lando\no teu carro é um peso morto\ntu nunca vai chega a ponto\nvários carros tá conges-tio-nan-do\nsó eu passo pois vou pe da lan do\no corredor anda a-fu-ni-lando\no teu carro é um peso morto\ntu nunca vai chega a ponto\npedala\nque agora é hora\ndo povo ir pra escola\num trânsito danado\nsinal com cheira cola\ne o povo, parado\nno ar condicionado\nque ficam de carro\nbuzinando\nBuzina Louca-a-a",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=PjTAF-rIELo",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "tacatacataca",
+      "title": "Tacatacataca ????",
+      "slug": "tacatacataca",
+      "originalTitle": "TACATACATACA ????",
+      "lyrics": "Bota o pé no pedalzinho\nPedalando com carinho\nAlô Dj pode tocar\nPode pedalar\nPode pode pedalar\nSó no tacatacatá…",
+      "themes": [],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "the-scatman",
+      "title": "The Scatman",
+      "slug": "the-scatman",
+      "originalTitle": "THE SCATMAN",
+      "lyrics": "pega no guidom\npega no guidom\no pneu da bike é torto\npega no guidom\npega no guidom\no pneu da bike é torto",
+      "themes": [],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "total-eclipse-of-the-heart",
+      "title": "Total Eclipse Of The Heart",
+      "slug": "total-eclipse-of-the-heart",
+      "originalTitle": "TOTAL ECLIPSE OF THE HEART",
+      "lyrics": "(carrocrata)\nPensa que existe a indústria da multa\nMas só quer manter a mamata\n(carrocrata)\nBuzina mas não freia, me dá um fino\nDiz que não viu e quase me mata\n(carrocrata)\nevery now and then I get a little bit nervous\nThat the best of all the years have gone by\n(carrocrata)\nevery now and then I get a little bit terrified\nAnd then I see the look in your eyes\n(carrocrata, bate mais)\nevery now and then I fall apart\n(carrocrata, bate mais)\nevery now and then I fall apart\nE eu vou destruir seu carro\nVou colocar ele em chamas\nPode me chamar de francês\nNo Recife acabou tua vez\nAntes eu só leva uns finos\nMas agora estou quebrando os carros\nEu vou usar a ulock agora\nNa Ameciclo era onde começava\nOnce upon a time there was light in my life\nBut now there's only love in the dark\nNothing I can say\nNa Ameciclo era onde começava\nevery now and then I fall apart\n(carrocrata, até mais)\nBut now I'm only falling apart\nNothing I can say\nNa Ameciclo era onde começava\nNa Ameciclo era onde começava\nNa Ameciclo era onde começava\nCarrocrata, até mais\nCarrocrata\nToda vez que passou dou dedada\nCarrocrata\nFicar reclamando por mais uma faixa\nCarrocrata\nQuer estacionamento na frente de casa\nCarrocrata\nCarrocrata bate mais\nCarrocrata bate mais\nE vou quebrar a carcaça\nVou quebrar os carros\nVou quebrar todo os carros\nQueimar",
+      "themes": [
+        "motorista",
+        "cidade"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=pnJRZU4oAi8",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "tremendo-vacilao",
+      "title": "Tremendo Vacilão",
+      "slug": "tremendo-vacilao",
+      "originalTitle": "TREMENDO VACILÃO",
+      "lyrics": "……………...\nDe madrugada\nEu tô chapada\nE não consigo pedalar\nAgora chega\nEu vou pra casa\nEu não aguento mais chapar\nQuis ser esperta\nPeguei atalho\nMas essa rua tá um breu\nA essa hora\nNóis senta e chora\nOlha no que nóis se meteu\nAchei que era perto\nMas não é bem assim\nAgora eu tô cansada\nE tem um mala atrás de mim\nComprei pedal e freio\nE fita pro guidão\nAgora eu tô fodida\nVai levar da minha mão\nAchei que era perto\nMas não é bem assim\nAgora eu tô cansada\nE tem um mala atrás de mim\nComprei pedal e freio\nE fita pro guidão\nAgora eu tô fodida, vai levar da minha mão\nTchurap tchurum\nTchurap tchurum\nMala mala",
+      "themes": [
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "unsynchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=E0UaNZWskD8",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "ulock",
+      "title": "Ulock",
+      "slug": "ulock",
+      "originalTitle": "REVOLVER",
+      "authors": "Flaira Ferro",
+      "lyrics": "Heblisa\nO meu revólver\nÉ um estado de espírito\nE o pessimismo\nÉ luxo de quem tem dinheiro\nA covardia\nImpera sob a ignorância\nMas a esperança\nÉ substância pra mudar (é substância pra mudar)\nMudar as coisas de lugar (mudar as coisas de lugar)\nUma cidade triste\nÉ fácil de ser corrompida (é fácil de ser corrompida)\nUma cidade triste\nÉ fácil ser manipulada\nNo contra-ataque da guerra, arte!\nPra não viver dando murro em ponta de faca.\nNo contra-ataque da guerra, arte!\nNinguém nessa terra vai comer farinata\nEu quero ver você dizer que\nNão vai ter mais frevo\nEu quero ver você dizer que\nNão tem frevo mais\nEu quero ver você dizer que\nNão vai ter mais frevo\nEu quero ver você dizer que\nNão tem frevo mais\nEu quero ver você dizer que\nNão vai ter mais frevo\nEu quero ver você dizer que\nNão tem frevo mais\nEu quero ver você dizer que\nNão vai ter mais frevo\nEu quero ver você dizer\nEu quero ver quem vai\nO frevo é um ser humano\nO frevo é o nosso Rock\nO frevo é a luta armada\nDe Zenaide, de Capiba e de Spok\nMeu corpo é uma cidade\nCom pernadas de aço\nPra furar um buraco\nNa rocha do egoísmo\nA revolta do passo\nFerrolho, tramela\nRojão, abre alas\nTesoura, martelo\nEspalhando brasa\nFerrolho, tramela\nRojão, abre alas\nTesoura, martelo\nEspalhando brasa\nFerrolho, tramela\nRojão, abre alas\nTesoura, martelo\nEspalhando brasa\nFerrolho, tramela\nRojão, abre alas\nTesoura, martelo\nEspalhando brasa\nEu quero ver você dizer que não vai ter mais frevo\nEu quero ver você dizer que não tem frevo mais\nEu quero ver você dizer que não vai ter mais frevo\nEu quero ver você dizer que não tem frevo mais\nEu quero ver você dizer que não vai ter mais frevo\nEu quero ver você dizer que não tem frevo mais\nEu quero ver você dizer que não vai ter mais frevo\nEu quero ver, eu quero ver, eu quero ver quem vai\nUma cidade triste\nÉ fácil de ser corrompida\nUma cidade triste\nÉ fácil ser manipulada\nNo contra-ataque da guerra, arte!\nUm corpo liberto deixa a mente afiada\nNo contra-ataque da guerra, arte!\nO meu revólver é o u-lock no seu vidro!\nE o pessimismo diz que tu só vale dinheiro\nA covardia se mostra quando tu me afronta\nE a gentileza, coisa que tu não sabe dar...\nPois eu terei que revidar!\nTu não vai ser feliz assim queimando gasolina!\nPara de carburar e vem andar de bicicleta!\nUm motorista ruim é um potencial homicida\nLarga o carro e vem pedalar...\nLarga o carro e vem pedalar...\nLarga o carro e vem pedalar...",
+      "themes": [
+        "motorista",
+        "infraestrutura",
+        "cidade"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "umbrella",
+      "title": "Umbrella",
+      "slug": "umbrella",
+      "originalTitle": "UMBRELLA",
+      "lyrics": "Você de carro\nE quem tá no busão fechado\nAcham que é ruim\nEu de bicicleta\nBaby, você não sabe\nBasta um paralama\nEu até iria a pé\nOu de fixa até de ré\nMas não\nVou ficar aí no trânsito\nHoje eu vou de bicicleta-eta-eta\nÊ ê ê\nChoveu, mas vou de bicicleta-eta-eta\nÊ ê ê ê ê ê\nNão dá mais\nChoveu, mas eu vou mesmo assim\nEu sei que dá pra suportar\nPior é quando bate em mim\n-\n-\nJoga a lama que vem do chão\nMotorista vai sem piedade\nPorque você molhou meus sentimentos",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=Vbtz9-oOD2c",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "vem-sem-motor",
+      "title": "Vem sem Motor",
+      "slug": "vem-sem-motor",
+      "originalTitle": "VEM MEU AMOR",
+      "lyrics": "Vem, sem motor, conquistar meu coração\nVem, sem motor, conquistar meu coração\nCom esse Ziriguidum, quebrar retrovisor\nTocar terror, chega pra cá, te dou uma mão",
+      "themes": [],
+      "lyricsStatus": "incomplete",
+      "catalogSource": {
+        "section": "incomplete"
+      },
+      "assets": []
+    },
+    {
+      "catalogId": "vital-e-sua-bici",
+      "title": "Vital e Sua Bici",
+      "slug": "vital-e-sua-bici",
+      "originalTitle": "VITAL E SUA BICI",
+      "authors": "Gaia Lourenço",
+      "lyrics": "Vital andava a pé\nE achava que assim estava mal\nDe um ônibus pro outro aquilo para ele era o fim\nConselho de seu pai\nDe bicicleta é mais gostoso, Vital\nEu posso até comprar, filho\nE vou comprar outra pra mim\nE Vital pegou a bici\nE passou a se sentir total\nSe sentir total\nVital e sua bici mas que união feliz\nCorria e viajava era sensacional\nA vida em duas rodas\nEra tudo que ele sempre quis\nVital passou a se sentir total\nCom seu sonho de metal\nVital passou a se sentir total\nCom seu sonho de metal\nVital passou a se sentir total\nCom seu sonho de metal\nVital passou a se sentir total\nSeu sonho de metal\nOs Paralamas do Sucesso\nIam tentar tocar na capital\nNa capital\nE a caravana do amor\nEntão pra lá também se encaminhou\nEle foi com sua bici\nIr de carro era baixo astral\nMinha prima já está lá\nE é por isso então que eu também vou\nOs Paralamas do Sucesso\nVão tentar tocar na capital\nVital e sua bici\nMas que união feliz\nOs Paralamas do Sucesso\nVão tentar tocar na capital\nVital e sua bici\nMas que união feliz\nOs Paralamas do Sucesso\nVão tentar tocar na capital\nVital e sua bici\nMas que união feliz",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=q-O0NOvhjPc",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
+        }
+      ]
+    },
+    {
+      "catalogId": "what-s-up",
+      "title": "What’s Up",
+      "slug": "what-s-up",
+      "originalTitle": "WHAT’S UP",
+      "lyrics": "Mil carros na frente e do lado\nNa Rosa e Silva tá tudo parado\n(E eu também)\nIsso não tá bom\nMinha vida não podia ser assim\nTroquei meu carro na OLX\n(Pela bike)\nEscolhi ser feliz\nE de bike tudo é mais legal\nMinha vida ficou bem mais alto astral\n(Pra ir de bike)\nTem que ter moral\nMas com ela eu ainda ia mal\nMeu guidom parecia um varal\n(Foi aí)\nQu’eusserrei meu guidom\nE eu ser-re-iê-iê-ê-ê\nre-iê-iêi\nEu serrei\nSerrei meu guidom\nE eu ser-re-iê-iê-ê-ê\nre-iê-iêi\nEu serrei\nSerrei meu guidom\n(GEMA LIVRE AQUI QUEM\nJÁ BATEU NUM RETROVISOR)\nE eu tentei\nOh meu deus eu tentei\nEu tentei e me ferrei\nPassar por esses puto\nE o frei\nOh meu deus, cadê o frei\nO frei eu já nem sei\nEu bati nesses puto\nE de bike tudo é mais legal\nMinha vida ficou bem mais alto astral\n(Não pago mais), não mais\nMulta do pardal\nE os motoristas agora passam mal\nQuando no corredor, dou aquele tchau\n(Ai ai) foram dois palmos a menos\nQu’eusserrei de guidom\nE eu ser-re-iê-iê-ê-ê\nre-iê-iêi\nEu serrei\nSerrei meu guidom\nE eu ser-re-iê-iê-ê-ê\nre-iê-iêi\nEu serrei\nSerrei meu guidom\nE eu ser-re-iê-iê-ê-ê\nre-iê-iêi\nEu serrei\nSerrei meu guidom\nE eu ser-re-iê-iê-ê-ê\nre-iê-iêi\nEu serrei\nSerrei meu guidom\n(GEMA LIVRE AQUI QUEM\nJÁ QUEBROU UM RETROVISOR)\nMil carros na frente e do lado\nNa Rosa e Silva tá tudo parado\n(Mas eu não)\nEu serrei meu guidom",
+      "themes": [
+        "motorista"
+      ],
+      "lyricsStatus": "complete",
+      "catalogSource": {
+        "section": "synchronized"
+      },
+      "assets": [
+        {
+          "type": "karaoke_video",
+          "provider": "youtube",
+          "title": "Vídeo karaokê (YouTube)",
+          "url": "https://www.youtube.com/watch?v=HXZH0srhIVw",
+          "allowPlayback": true,
+          "allowDownload": false,
+          "rightsStatus": "cleared",
+          "notes": "Link público do catálogo histórico (YouTube)."
         }
       ]
     }

@@ -1,0 +1,24 @@
+{
+  "catalogId": "meu-erro",
+  "title": "Meu Erro",
+  "slug": "meu-erro",
+  "originalTitle": "MEU ERRO",
+  "lyrics": "Eu quis encher\nTeu pneu de manhã\nAgora não peça\nPra te salvar dessa\nNão remendo de novo\nSe furou, tanto faz\nReconheça seu erro\nNão me ligue mais\nVocê diz não saber\nO pneu calibrar\nE a culpa não é minha\nYouTube vai ajudar\nBastaria\nApenas uma calibradinha\nAgora já tá tarde\nE tu tá longe demais!!!\nMesmo podendo\nEu não vou te ajudar\nTô com muita preguiça\nJá fui me deitar\nChama o Giba, a Fabi,\nRobgol ou Nonato\nSó eu que não vou\nE isso é um fato\nVocê diz não saber\nO pneu calibrar\nE a culpa não é minha\nYouTube vai ajudar\nBastaria\nApenas uma calibradinha\nAgora já tá tarde\nE tu tá longe demais!!!\nMesmo podendo\nEu não vou te ajudar\nTô com muita preguiça\nJá fui me deitar\nChama o Giba, a Fabi,\nRobgol ou Nonato\nSó eu que não vou\nE isso é um fato\nVocê diz não saber\nO pneu calibrar\nE a culpa não é minha\nYouTube vai ajudar\nBastaria\nApenas uma calibradinha\nAgora já tá tarde\nE tu tá longe demais!!!\nE tu tá longe demais!!!\nE tu tá longe demais!!!\nE tu tá longe demais!!!",
+  "themes": [],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Adzrpphlqn0",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

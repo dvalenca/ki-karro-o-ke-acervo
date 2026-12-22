@@ -1,0 +1,26 @@
+{
+  "catalogId": "tremendo-vacilao",
+  "title": "Tremendo Vacilão",
+  "slug": "tremendo-vacilao",
+  "originalTitle": "TREMENDO VACILÃO",
+  "lyrics": "……………...\nDe madrugada\nEu tô chapada\nE não consigo pedalar\nAgora chega\nEu vou pra casa\nEu não aguento mais chapar\nQuis ser esperta\nPeguei atalho\nMas essa rua tá um breu\nA essa hora\nNóis senta e chora\nOlha no que nóis se meteu\nAchei que era perto\nMas não é bem assim\nAgora eu tô cansada\nE tem um mala atrás de mim\nComprei pedal e freio\nE fita pro guidão\nAgora eu tô fodida\nVai levar da minha mão\nAchei que era perto\nMas não é bem assim\nAgora eu tô cansada\nE tem um mala atrás de mim\nComprei pedal e freio\nE fita pro guidão\nAgora eu tô fodida, vai levar da minha mão\nTchurap tchurum\nTchurap tchurum\nMala mala",
+  "themes": [
+    "cidade"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "unsynchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=E0UaNZWskD8",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

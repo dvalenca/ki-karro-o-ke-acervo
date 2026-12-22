@@ -1,0 +1,28 @@
+{
+  "catalogId": "pelas-ruas-que-andei",
+  "title": "Pelas Ruas que Andei",
+  "slug": "pelas-ruas-que-andei",
+  "originalTitle": "PELAS RUAS QUE ANDEI",
+  "authors": "André Valença",
+  "lyrics": "Na Madalena, não tem nenhuma\nNa Boa Vista, falta ampliar\nCentro não é só Rua da Aurora\nJá tá na hora de melhorar\nNa Madalena, não tem nenhuma\nNa Boa Vista, falta ampliar\nCentro não é só Rua da Aurora\nJá tá na hora de melhorar\nNessa cidade, que crueldade\nBike só passa no corredor\nE pra cruzar pra Boa Viagem\nTem piedade, é um horror\nPor aqui pedalei, procurei\nProcurei, procurei ciclofaixa\nPor aqui pedalei, procurei\nProcurei, procurei ciclofaixa",
+  "themes": [
+    "ciclovia",
+    "cidade"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=KKwUW0Ff7gE",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "catalogId": "moda-so-de-burgues",
+  "title": "Moda Só de Burguês",
+  "slug": "moda-so-de-burgues",
+  "originalTitle": "À PALO SECO",
+  "authors": "Ju Dolores",
+  "lyrics": "Se você vier me perguntar por onde andei\nNo tempo em que você MOSCAVA\nDe olhos abertos, lhe direi\nAmigo, eu SÓ PEDALAVA\nSei que assim falando pensas\nQue esse EXAGERO é moda SÓ DE BURGUÊS\nMas PEGO MESMO NO BATENTE\nDesesperadamente, eu LUTO POR VOCÊS\nMas PEGO MESMO NO BATENTE\nDesesperadamente, eu LUTO POR VOCÊS\nTenho APENAS SEIS ANOS\nDe sonho e de sangue\nE de MUITO TOMAR NO CU\nPor força deste destino\nEU MORO EM RECIFE\nE AQUI TÁ CHEIO DE URUBU\nSei que assim falando pensas\nQue esse EXAGERO É moda SÓ DE BURGUÊS\nE eu quero é que esse MUNDO TODO\nFeito MÁGICA, PARE OS CARROS DE UMA VEZ.\nE eu quero é que esse MUNDO TODO\nFeito MÁGICA, PARE OS CARROS DE UMA VEZ.\nTenho APENAS SEIS ANOS\nDe sonho e de sangue\nE de MUITO TOMAR NO CU\nPor força deste destino\nEU MORO EM RECIFE\nE AQUI TÁ CHEIO DE URUBU\nSei que assim falando pensas\nQue esse EXAGERO É moda SÓ DE BURGUÊS\nE eu quero é que esse MUNDO TODO\nFeito MÁGICA, PARE OS CARROS DE UMA VEZ.\nE eu quero é que esse MUNDO TODO\nFeito MÁGICA, PARE OS CARROS DE UMA VEZ.",
+  "themes": [
+    "motorista",
+    "cidade"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=aTCOY41OgS0",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

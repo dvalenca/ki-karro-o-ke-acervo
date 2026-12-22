@@ -1,0 +1,26 @@
+{
+  "catalogId": "borbulhas-de-amor",
+  "title": "Borbulhas de Amor",
+  "slug": "borbulhas-de-amor",
+  "originalTitle": "BORBULHAS DE AMOR",
+  "lyrics": "Tenho um coração\ndividido entre a beleza e a função\ntenho um joelhao\nbem melhor que não tiveras\nesse coração\nnão consegue se conter larara\npobre joelhao\nsempre escravo da descida\nQuem dera ter um freio\npara no fim do viaduto eu freiar\ndescer na banguela meu amor pra nao cansar\ncolocar o pé no aro\naté o fim\num freio\nPara brekar e não lascar minha coluna\nfazer silhuetas de amor a luz da rua\nsaciar essa loucura\ndentro de ti",
+  "themes": [
+    "cidade"
+  ],
+  "lyricsStatus": "incomplete",
+  "catalogSource": {
+    "section": "incomplete"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=NPfJgH9JtQQ",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

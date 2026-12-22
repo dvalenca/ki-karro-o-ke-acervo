@@ -1,0 +1,28 @@
+{
+  "catalogId": "garota-de-ipanema",
+  "title": "Garota de Ipanema",
+  "slug": "garota-de-ipanema",
+  "originalTitle": "GAROTA DE IPANEMA",
+  "authors": "Bernardo Valença",
+  "lyrics": "………………….\nolha pra tua buzina\nrespira que passa\nessa coceirinha\nda tua cabeça\nno meio do trânsito\ntu vai esperar\nmoço com seu cadilac\nparado é um dilema\ncomprou mil cavalos\nque não valem uma ema\njá faz uma hora\ne tu não sai do lugar\nah\neu to rindo sozinho\nah\npra mim sempre tá livre\nah\ntu no carro anda triste\neu pedalo a bicicletinha\ne chego cedo, na minha\nolha se tu já soubesse\nque a tua fumaça\nbafora na rua\nbafora na praça\ne o mundo acabando\ncom o teu motor\n………………….\nah\neu to rindo sozinho\nah\npra mim sempre tá livre\nah\ntu no carro anda triste\neu pedalo a bicicletinha\ne chego cedo, na minha\nolha se tu já soubesse\nque a tua fumaça\nbafora na rua\nbafora na praça\ne o mundo acabando\ncom o teu motor\ncom o teu motor\ncom ele eu não vou",
+  "themes": [
+    "motorista",
+    "cidade"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=wdP55AJBNhk",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

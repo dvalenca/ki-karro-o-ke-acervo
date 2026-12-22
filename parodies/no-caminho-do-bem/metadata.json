@@ -1,0 +1,27 @@
+{
+  "catalogId": "no-caminho-do-bem",
+  "title": "No Caminho do Bem",
+  "slug": "no-caminho-do-bem",
+  "originalTitle": "NO CAMINHO DO BEM",
+  "lyrics": "No caminho do bem\nPassa carro, passa moto\nNo caminho também\nPassa bike\nNo cantinho\nNo caminho convém\nSinaliza, comunica\nNo caminho porém\nQuase bate, se estrumbica\nDá a porra do sinal\n(Dá a porra do sinal, carai)\nO que está acontecendo?\nQuase me dou mal\nPor não estar vendo\nNo caminho do bem\nPassa carro, passa moto\nNo caminho também\nPassa bike\nNo cantinho\nNo caminho convém\nSinaliza, comunica\nNo caminho porém\nQuase bate, se estrumbica\n(O caminho do bem é um só caminho)\n(O caminho do bem é para as bicicletas)\n(O caminho do bem é a ciclovia)\nNo caminho do bem\nPassa carro, passa moto\nNo caminho também\nPassa bike\nNo cantinho\nNo caminho convém\nSinaliza, comunica\nNo caminho porém\nQuase bate, se estrumbica\nDá a porra do sinal\n(Dá a porra do sinal, carai)\nO que está acontecendo?\nQuase me dou mal\nPor não estar vendo\nNo caminho do bem\nPassa carro, passa moto\nNo caminho também\nPassa bike\nNo cantinho\nNo caminho convém\nSinaliza, comunica",
+  "themes": [
+    "ciclovia",
+    "motorista"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=12giTr1n7GM",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

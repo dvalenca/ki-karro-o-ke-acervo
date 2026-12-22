@@ -1,0 +1,27 @@
+{
+  "catalogId": "estrada-de-santos",
+  "title": "Estrada de Santos",
+  "slug": "estrada-de-santos",
+  "originalTitle": "ESTRADA DE SANTOS",
+  "authors": "Fabi Tubino",
+  "lyrics": "Se você pretende\nSaber quem eu sou\nEu posso lhe dizer\nPegue a sua bike\nna estrada de Santos\nE você vai me conhecer\nVocê vai pensar que eu\nNão gosto nem mesmo de mim\nE que na minha idade\nSó a mobilidade\nAnda junto a mim.\nPedalo sozinha\ne no meu caminho\nNão tem ciclovia\nPreciso de ajuda,\npor favor me acuda\nEu pedalo muito só\nE se acaso numa curva\nEu lembro do meu mundo\nPedalo profundo,\ncorrijo num segundo\nNão posso parar\nEu prefiro as curvas\nda estrada de Santos\nOnde eu tento esquecer\nUm amor que eu tive\nE vi descendo a serra\nNa distância se perder\nMas se o amor que eu perdi\nEu novamente encontrar\nO choque chega armado\ne na estrada de Santos\nnão posso mais passar\nCof cof cof\n…………………..\nEu prefiro as curvas\nda estrada de Santos\nOnde eu tento esquecer\nUm amor que eu tive\nE vi descendo a serra\nNa distância se perder\nMas se o amor que eu perdi\nEu novamente encontrar\nCof cof cof\nO choque chega armado\nE na estrada de Santos\nNão posso mais passar\nNão! Não posso mais passar\nCof cof cof\nO choque chega armado\nE na estrada de Santos\nNão posso mais passar\nO choque chega armado\nE na estrada de Santos...",
+  "themes": [
+    "ciclovia"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=BPT53sXmhv4",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

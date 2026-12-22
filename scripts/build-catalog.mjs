@@ -38,21 +38,48 @@ function fail(msg) {
   errors.push(msg)
 }
 
-function validateEntry(entry, file) {
+function validateEntry(entry, file, dirName) {
   const where = `(${file})`
   for (const key of ['catalogId', 'title', 'slug', 'originalTitle', 'lyricsStatus', 'assets']) {
     if (entry[key] === undefined || entry[key] === null) {
       fail(`${where}: campo obrigatório ausente: ${key}`)
     }
   }
+  for (const key of [
+    'catalogId',
+    'title',
+    'slug',
+    'originalTitle',
+    'originalArtist',
+    'originalComposers',
+    'authors',
+    'lyrics',
+    'description',
+    'createdDate',
+  ]) {
+    if (entry[key] !== undefined && typeof entry[key] !== 'string') {
+      fail(`${where}: campo ${key} deve ser string`)
+    }
+  }
   if (entry.slug && !SLUG_RE.test(entry.slug)) {
     fail(`${where}: slug inválido: "${entry.slug}" (esperado [a-z0-9-])`)
+  }
+  if (entry.slug && entry.slug !== dirName) {
+    fail(`${where}: slug "${entry.slug}" difere do diretório "parodies/${dirName}/"`)
+  }
+  if (!Array.isArray(entry.assets)) {
+    fail(`${where}: assets deve ser lista`)
   }
   if (entry.lyricsStatus && !LYRICS_STATUS.has(entry.lyricsStatus)) {
     fail(`${where}: lyricsStatus inválido: ${entry.lyricsStatus}`)
   }
-  if (entry.themes !== undefined && !Array.isArray(entry.themes)) {
-    fail(`${where}: themes deve ser lista de strings`)
+  if (entry.themes !== undefined) {
+    if (
+      !Array.isArray(entry.themes) ||
+      entry.themes.some((theme) => typeof theme !== 'string' || !theme.trim())
+    ) {
+      fail(`${where}: themes deve ser lista de strings não vazias`)
+    }
   }
   if (entry.catalogSource && !SECTIONS.has(entry.catalogSource.section)) {
     fail(`${where}: catalogSource.section inválido: ${entry.catalogSource.section}`)
@@ -101,7 +128,7 @@ function main() {
       fail(`não foi possível ler ${file}: ${err.message}`)
       continue
     }
-    validateEntry(entry, `parodies/${slug}/metadata.json`)
+    validateEntry(entry, `parodies/${slug}/metadata.json`, slug)
     if (entry.catalogId) {
       if (seenIds.has(entry.catalogId)) {
         fail(`catalogId duplicado: "${entry.catalogId}" em ${seenIds.get(entry.catalogId)} e parodies/${slug}/`)
@@ -114,7 +141,13 @@ function main() {
       }
       seenSlugs.set(entry.slug, slug)
     }
-    entries.push(entry)
+    // O catálogo agregado é público: apenas mídias com direitos liberados
+    // (`cleared`) são exportadas; pendentes/incertas/restritas permanecem só
+    // na ficha-fonte (`parodies/<slug>/metadata.json`) para curadoria.
+    entries.push({
+      ...entry,
+      assets: entry.assets.filter((asset) => asset.rightsStatus === 'cleared'),
+    })
   }
 
   if (errors.length > 0) {

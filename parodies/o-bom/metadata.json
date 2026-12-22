@@ -1,0 +1,29 @@
+{
+  "catalogId": "o-bom",
+  "title": "O Bom",
+  "slug": "o-bom",
+  "originalTitle": "O BOM",
+  "lyrics": "Seu carro é vermelho\nCheio de sangue de me atropelar\nMe tira uma fina\nE na calçada é que eu vou parar\nCom um corte na testa\nFiquei sem bicicleta\nIsso doeu dema-a-ais\nMas se você quiser z atropelar\nEu não vou deixar QQ\nzZZASeu carro é vermelho\nCheio de sangue de me atropelar\nMe tira uma fina\nE na calçada é que eu vou parar\nCom um corte na testa\nFiquei sem bicicleta\nTeu carro “é dema-a-ais”\nMas se você quiser me atropelar\nEu não vou deixar\nEnquanto tu aparece dirigindo doidão\nEu fico atento e pedalo mais\nFicar todo esfolado pra mim é normal\nEu tô atento e pedalo demais.\nÉ a ulock, É a ulock, É a ulock\nÉ a ulock, ulock, ulock\nSeu carro é vermelho\nCheio de sangue de me atropelar\nMe tira uma fina\nE na calçada é que eu vou parar\nCom um corte na testa\nFiquei sem bicicleta\nIsso doeu dema-a-ais\nMas se você quiser me atropelar\nEu não vou deixar\nEnquanto tu aparece dirigindo doidão\nEu fico atento e pedalo mais\nFicar todo esfolado pra mim é normal\nEu tô atento e pedalo demais.\nÉ a ulock, É a ulock, É a ulock\nÉ a ulock, ulock, ulock\nÉ a ulock, É a ulock, É a ulock\nÉ a ulock, ulock, ulock\nÉ a ulock, É a ulock, É a ulock\nÉ a ulock, ulock, ulock\nÉ a ulock, É a ulock, É a ulock\nÉ a ulock, ulock, ulock",
+  "themes": [
+    "motorista",
+    "infraestrutura",
+    "segurança",
+    "pedestre"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=HdBFPbMb138",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

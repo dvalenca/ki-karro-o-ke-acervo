@@ -60,7 +60,7 @@ export function PlayableAssets({ entry }: { entry: CatalogEntry }) {
                   href={asset.url}
                   download
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 rounded-md bg-green-700 px-2.5 py-1 text-xs font-medium text-white hover:bg-green-800"
+                  className="inline-flex items-center gap-1 rounded-md bg-ameciclo px-2.5 py-1 text-xs font-medium text-white hover:bg-ameciclo-dark"
                 >
                   <Download className="h-3.5 w-3.5" aria-hidden="true" />
                   Baixar
@@ -74,7 +74,7 @@ export function PlayableAssets({ entry }: { entry: CatalogEntry }) {
               <audio controls preload="none" className="w-full">
                 <source src={asset.url} />
                 Seu navegador não suporta áudio.{' '}
-                <a href={asset.url} rel="noopener noreferrer" className="text-green-700 underline">
+                <a href={asset.url} rel="noopener noreferrer" className="text-ameciclo underline">
                   Abrir o arquivo ↗
                 </a>
               </audio>
@@ -84,7 +84,7 @@ export function PlayableAssets({ entry }: { entry: CatalogEntry }) {
                 href={asset.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-sm text-green-700 underline"
+                className="text-sm text-ameciclo underline"
               >
                 Abrir arquivo ↗
               </a>

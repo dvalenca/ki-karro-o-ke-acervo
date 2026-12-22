@@ -1,0 +1,29 @@
+{
+  "catalogId": "festa-do-interior",
+  "title": "Festa do Interior",
+  "slug": "festa-do-interior",
+  "originalTitle": "FESTA DO INTERIOR",
+  "authors": "Bernardo Valença",
+  "lyrics": "fagulhas da fumaça suja\nque sai do teu carro\nem combustão\nacaba com o ar da cidade\nfaz um barulho\ne racha o chão\nciclistas\nnuma gritaria\nmas a prefeitura\nnão escutaria\nfoi faltando ciclovia\ne ninguém cumpria\no plano diretor\nfoi faltando ciclovia\ne ninguém cumpria\no plano diretor\nfagulhas da fumaça suja\nque sai do teu carro\nem combustão\nacaba com o ar da cidade\nfaz um barulho\ne racha o chão\nciclistas\nnuma gritaria\nmas a prefeitura\nnão escutaria\nfoi faltando ciclovia\ne ninguém cumpria\no plano diretor\nfoi faltando ciclovia\ne ninguém cumpria\no plano diretor\ntá vendo que sai a fumaça de dentro\ndo carro essa fumaceira dia e noite\nvai com certeza\nse afogar com teu motor\ntá vendo que sai a fumaça de dentro\ndo carro essa fumaceira dia e noite\nvai com certeza\nse afogar com teu motor\nfagulhas da fumaça suja\nque sai do teu carro\nem combustão\nacaba com o ar da cidade\nfaz um barulho\ne racha o chão\nciclistas\nnuma gritaria\nmas a prefeitura\nnão escutaria\nfoi faltando ciclovia\ne ninguém cumpria\no plano diretor\nfoi faltando ciclovia\ne ninguém cumpria\no plano diretor\ntá vendo que sai a fumaça de dentro\ndo carro essa fumaceira dia e noite\nvai com certeza\nse afogar com teu motor\ntá vendo que sai a fumaça de dentro\ndo carro essa fumaceira dia e noite\nvai com certeza\nse afogar com teu motor",
+  "themes": [
+    "ciclovia",
+    "motorista",
+    "cidade"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=UXw4DZtYBEo",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

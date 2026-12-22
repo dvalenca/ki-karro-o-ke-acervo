@@ -1,0 +1,27 @@
+{
+  "catalogId": "ate-o-fim",
+  "title": "Até o Fim",
+  "slug": "ate-o-fim",
+  "originalTitle": "ATÉ O FIM",
+  "authors": "Bernardo Valença",
+  "lyrics": "quando eu saí\nveio a porra de um carro\npassou bem perto de mim\neu pedalando todo\ndespreocupado\nquase caí do selim\nver lá na frente ele bater com o motor\ne ouvir o estopim\nparei ao lado\ncom a bicicleta\n\"escuta engracadim\ntu passou perto\ndemais na minha reta\nquer me atirar no jardim?\nnão se preocupa\ncom minha vida, doutor?\nvai amassar o jasmim\neu percebi que o teu carro quebrou\ne tá com um cheiro ruim\nanda estressado\nsempre tá atrasado\ncom esse bafo de gim\nsó tem um jeito\nde andar pro senhor:\npó de pirlimpimpim",
+  "themes": [
+    "motorista"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "duplicate"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=yHFVHKpCPa0",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

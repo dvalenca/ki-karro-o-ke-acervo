@@ -1,0 +1,27 @@
+{
+  "catalogId": "cheia-de-manias",
+  "title": "Cheia de Manias",
+  "slug": "cheia-de-manias",
+  "originalTitle": "CHEIA DE MANIAS",
+  "lyrics": "Cheia de manias\nToda nervosa\nBuzina infinita\nNa sua motoca\nCom esse bi-bi não vai passar por mim\nDo sinal você não passa, não\nEu fico sem saber o que fazer\nQuero respeitar, você não quer\nNão quer\nEntão me ajude a segurar\nA risada ao passar por você\nEntão me ajude a segurar\nA risada ao passar por você\nHiê\nbi-bi-bi-bi-bi-biê\nbi-bi-bi-bi-bi-biê, ê ê\nbi-bi-bi-bi-bi-biê\nTudo engarrafado, quero passar\nVocê não deixa\nUm rolezinho e eu dou a volta\nEntão me ajude a segurar\nA risada ao passar por você\nEntão me ajude a segurar\nA risada ao passar por você\nHiê\nbi-bi-bi-bi-bi-biê\nbi-bi-bi-bi-bi-biê, ê ê\nbi-bi-bi-bi-bi-biê\nCheia de manias\nToda nervosa\nBuzina infinita\nNa sua motoca\nCom esse bi-bi não vai passar por mim\nDo sinal você não passa, não\nEu fico sem saber o que fazer\nQuero respeitar, você não quer\nNão quer\nEntão me ajude a segurar\nA risada ao passar por você\nEntão me ajude a segurar\nA risada ao passar por você\nHiê\nbi-bi-bi-bi-bi-biê\nbi-bi-bi-bi-bi-biê, ê ê\nbi-bi-bi-bi-bi-biê\nTudo engarrafado, quero passar\nVocê não deixa\nUm rolezinho e eu dou a volta\nEntão me ajude a segurar\nA risada ao passar por você\nEntão me ajude a segurar\nA risada ao passar por você\nHiê\nbi-bi-bi-bi-bi-biê\nbi-bi-bi-bi-bi-biê, ê ê\nbi-bi-bi-bi-bi-biê",
+  "themes": [
+    "motorista",
+    "segurança"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=8Qqof-Re98s",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

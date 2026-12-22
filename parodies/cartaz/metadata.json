@@ -1,0 +1,26 @@
+{
+  "catalogId": "cartaz",
+  "title": "Cartaz",
+  "slug": "cartaz",
+  "originalTitle": "CARTAZ",
+  "lyrics": "Eu sonhei com você\nIndo comigo pro mar\nVamos pegar as bikes já\nEntre eu sair daqui\nE você chegar lá\nEssa praia vai rolar\nAmanhã é que eu vou pegar você\nNossa cidade é tão plana\nE depois a gente pode correr\nPra Maria Farinha com um galeto ou mais\nCadê o PDC?\nEu quero pedalar\nCom a minha gata agora",
+  "themes": [
+    "cidade"
+  ],
+  "lyricsStatus": "incomplete",
+  "catalogSource": {
+    "section": "incomplete"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=gdAbYmdRNeY",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

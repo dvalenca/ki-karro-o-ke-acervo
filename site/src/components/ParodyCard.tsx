@@ -1,5 +1,5 @@
 import { Link } from '@tanstack/react-router'
-import { Music2, Video } from 'lucide-react'
+import { ArrowRight, Music2, Video } from 'lucide-react'
 
 import type { CatalogEntry } from '#/lib/catalog'
 import { hasKaraokeVideo } from '#/lib/catalog'
@@ -7,42 +7,42 @@ import { StatusBadge } from '#/components/StatusBadge'
 
 export function ParodyCard({ entry }: { entry: CatalogEntry }) {
   return (
-    <article className="flex flex-col rounded-lg border border-zinc-200 bg-white p-4 shadow-sm transition hover:border-green-300 hover:shadow">
-      <div className="flex items-start justify-between gap-2">
-        <h2 className="text-lg font-semibold leading-snug">
+    <article className="group flex h-full flex-col rounded-xl border border-zinc-200 bg-white p-4 shadow-xs transition hover:-translate-y-0.5 hover:border-ameciclo/50 hover:shadow-md">
+      <div className="flex items-start justify-between gap-3">
+        <h2 className="text-lg font-bold leading-snug text-zinc-900">
           <Link
             to="/p/$slug"
             params={{ slug: entry.slug }}
-            className="text-zinc-900 hover:text-green-700 hover:underline"
+            className="hover:text-ameciclo hover:underline"
           >
             {entry.title}
           </Link>
         </h2>
         <StatusBadge status={entry.lyricsStatus} />
       </div>
-      <p className="mt-1 text-sm text-zinc-600">
-        <Music2 className="mr-1 inline h-3.5 w-3.5" aria-hidden="true" />
-        {entry.originalTitle}
+      <p className="mt-1.5 text-sm text-zinc-600">
+        <Music2 className="mr-1 inline h-3.5 w-3.5 text-ameciclo" aria-hidden="true" />
+        Original: <span className="font-medium text-zinc-700">{entry.originalTitle}</span>
         {entry.originalArtist ? ` · ${entry.originalArtist}` : ''}
       </p>
       {entry.authors ? (
-        <p className="mt-0.5 text-xs text-zinc-500">{entry.authors}</p>
+        <p className="mt-1 text-xs text-zinc-500">{entry.authors}</p>
       ) : null}
       {entry.themes && entry.themes.length > 0 ? (
-        <ul className="mt-2 flex flex-wrap gap-1" aria-label="Temas">
+        <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Temas">
           {entry.themes.map((theme) => (
             <li
               key={theme}
-              className="rounded-full bg-zinc-100 px-2 py-0.5 text-xs text-zinc-700"
+              className="rounded-full border border-zinc-200 bg-zinc-50 px-2 py-0.5 text-xs text-zinc-600"
             >
               {theme}
             </li>
           ))}
         </ul>
       ) : null}
-      <div className="mt-3 flex items-center gap-3 text-xs text-zinc-500">
+      <div className="mt-auto flex items-center justify-between gap-3 pt-4 text-xs text-zinc-500">
         {hasKaraokeVideo(entry) ? (
-          <span className="inline-flex items-center gap-1">
+          <span className="inline-flex items-center gap-1 text-ameciclo-dark">
             <Video className="h-3.5 w-3.5" aria-hidden="true" /> Tem karaokê
           </span>
         ) : (
@@ -53,9 +53,10 @@ export function ParodyCard({ entry }: { entry: CatalogEntry }) {
         <Link
           to="/p/$slug"
           params={{ slug: entry.slug }}
-          className="font-medium text-green-700 hover:underline"
+          className="inline-flex items-center gap-1 font-semibold text-ameciclo hover:text-ameciclo-dark hover:underline"
         >
-          Ver letra e mídias →
+          Ver letra e mídias
+          <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" aria-hidden="true" />
         </Link>
       </div>
     </article>

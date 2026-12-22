@@ -1,0 +1,26 @@
+{
+  "catalogId": "jogo-da-rima",
+  "title": "Jogo da Rima",
+  "slug": "jogo-da-rima",
+  "originalTitle": "JOGO DA RIMA",
+  "lyrics": "Alo alo galera\nEsse é o jogo da pista\nPra você que é fera\nE que não tira fina\nAgora vamos lá\neu quero ver me ultrapassar 1,5m de distância\nNão vale roubar\nEu quero ouvirr\nVocê frear\nToda vez que a rua eu tiver que cruzar\nEu quero ouvir",
+  "themes": [
+    "cidade"
+  ],
+  "lyricsStatus": "incomplete",
+  "catalogSource": {
+    "section": "incomplete"
+  },
+  "assets": [
+    {
+      "type": "other",
+      "provider": "youtube",
+      "title": "Link relacionado (YouTube)",
+      "url": "https://www.youtube.com/watch?v=W0nnoJvqY7s",
+      "allowPlayback": false,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

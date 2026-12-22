@@ -1,0 +1,27 @@
+{
+  "catalogId": "sao-joao-do-cicloacao",
+  "title": "São João do Cicloação",
+  "slug": "sao-joao-do-cicloacao",
+  "originalTitle": "SÃO JOÃO NA ROÇA",
+  "authors": "Gaia Lourenço",
+  "lyrics": "A fogueira tá queimando\nEm homenagem a São João\nO carro já se estragou\nToca fogo em cem, em mil, em um milhão\nA fogueira tá queimando\nEm homenagem a São João\nO carro já se estragou\nToca fogo em cem, em mil, em um milhão\nEstraga logo o Chevet\nQuebra o Ford Ka\nTaca fogo no Mercedes\nBem no Classe A\nTraz a gasosa, Mané\nQue eu quero ver\nQuero ver carro queimar\nEstraga logo o Chevet\nQuebra o Ford Ka\nTaca fogo no Mercedes\nBem no Classe A\nTraz a gasosa, Mané\nQue eu quero ver\nQuero ver carro queimar\n…………..\nA fogueira tá queimando\nEm homenagem a São João\nO carro já se estragou\nToca fogo em cem, em mil, em um milhão\nA fogueira tá queimando\nEm homenagem a São João\nO carro já se estragou\nToca fogo em cem, em mil, em um milhão\nEstraga logo o Chevet\nQuebra o Ford Ka\nTaca fogo no Mercedes\nBem no Classe A\nTraz a gasosa, Mané\nQue eu quero ver\nQuero ver carro queimar\nEstraga logo o Chevet\nQuebra o Ford Ka\nTaca fogo no Mercedes\nBem no Classe A\nTraz a gasosa, Mané\nQue eu quero ver\nQuero ver carro queimar",
+  "themes": [
+    "motorista"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "unsynchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=hKZGv_WLV_E",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

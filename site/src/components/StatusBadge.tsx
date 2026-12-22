@@ -1,9 +1,9 @@
 import type { LyricsStatus } from '#/lib/catalog'
 
 const STYLES: Record<LyricsStatus, string> = {
-  complete: 'bg-green-100 text-green-800 border-green-200',
-  incomplete: 'bg-amber-100 text-amber-800 border-amber-200',
-  under_review: 'bg-sky-100 text-sky-800 border-sky-200',
+  complete: 'bg-ameciclo-light text-ameciclo-dark border-teal-200',
+  incomplete: 'bg-amber-50 text-amber-800 border-amber-200',
+  under_review: 'bg-sky-50 text-sky-800 border-sky-200',
 }
 
 const LABELS: Record<LyricsStatus, string> = {
@@ -15,7 +15,7 @@ const LABELS: Record<LyricsStatus, string> = {
 export function StatusBadge({ status }: { status: LyricsStatus }) {
   return (
     <span
-      className={`inline-flex items-center rounded-full border px-2 py-0.5 text-xs font-medium ${STYLES[status]}`}
+      className={`inline-flex shrink-0 items-center rounded-full border px-2 py-0.5 text-xs font-semibold ${STYLES[status]}`}
     >
       {LABELS[status]}
     </span>

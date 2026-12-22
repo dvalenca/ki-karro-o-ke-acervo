@@ -27,14 +27,14 @@ Acompanha o [PRD](./PRD.md). Status: `[ ]` não iniciado · `[~]` em andamento �
 | F2-01 | Escrever `catalog.schema.json` (JSON Schema do `CatalogEntry`/`CatalogAsset`) | Agente | §6 | [x] |
 | F2-02 | Criar ficha de exemplo `parodies/<slug>/metadata.json` | Agente | §6 | [x] 8 fichas reais |
 | F2-03 | Script `scripts/build-catalog.mjs`: agrega fichas → `catalog.json`, valida, detecta duplicatas | Agente | §6, §7 | [x] |
-| F2-04 | Seed de ≥ 10 fichas reais revisadas (Magrela, Não Leve a Mal, Anna Julia, Asa Branca…) | Daniel + Agente | §7, CA-06 | [~] 8 fichas geradas do DOCX; falta revisão final de Daniel |
+| F2-04 | Seed de ≥ 10 fichas reais revisadas (Magrela, Não Leve a Mal, Anna Julia, Asa Branca…) | Daniel + Agente | §7, CA-06 | [~] 8 fichas do seed preservadas + 89 geradas do DOCX; falta revisão final de Daniel |
 
 ## F3 · Importação do catálogo histórico
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F3-01 | Script `scripts/import-docx/`: DOCX → intermediário estruturado (título, seção, autoria, links, letra) | Agente | §7 | [x] `parse_catalogo.py` |
-| F3-02 | Converter o DOCX completo (~96 fichas) para revisão, sem criar fichas ainda | Agente | §7 | [x] 97 fichas em `import/catalogo-2019.json` |
+| F3-01 | Script `scripts/import-docx/`: DOCX → intermediário estruturado (título, seção, autoria, links, letra) | Agente | §7 | [x] `parse_catalogo.py` (títulos/autoria/links/letras; rodapé e manual removidos) |
+| F3-02 | Converter o DOCX completo (~96 fichas) para revisão, sem criar fichas ainda | Agente | §7 | [x] 97 fichas em `import/catalogo-2019.json` e em `parodies/<slug>/metadata.json` |
 | F3-03 | Revisar e aprovar fichas em lotes (contínuo); registrar pendências do DOCX na fila da karaoke-03 | Daniel | §7 | [ ] |
 
 ## F4 · Páginas do site
@@ -48,15 +48,15 @@ Acompanha o [PRD](./PRD.md). Status: `[ ]` não iniciado · `[~]` em andamento �
 | F4-05 | Página `/contribua` (WhatsApp/Telegram/e-mail — reusou contatos do site institucional; Daniel confirma) | Agente | RF-08 | [x] |
 | F4-06 | Página `/sobre` (projeto, créditos, aviso de direitos) | Agente | RF-09 | [x] |
 | F4-07 | Embeds YouTube (youtube-nocookie), player de áudio do repo, download condicional | Agente | RF-04/05/06 | [x] |
-| F4-08 | SEO: meta por página, OG, `sitemap.xml` | Agente | §10 | [~] metas por página OK; falta sitemap |
-| F4-09 | Acessibilidade e mobile-first (revisão manual + testes) | Agente | §10 | [~] semântica básica aplicada; revisão manual pendente |
+| F4-08 | SEO: meta por página, OG, `sitemap.xml` | Agente | §10 | [x] metas por página + `/sitemap.xml` dinâmico (100 URLs) |
+| F4-09 | Acessibilidade e mobile-first (revisão manual + testes) | Agente | §10 | [x] skip link, `aria-current`, foco visível, overflow mobile 390px OK |
 
 ## F5 · Qualidade e testes
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F5-01 | Testes unit: validação do catálogo, busca normalizada, permissões (CA-05) | Agente | CA-05/06 | [x] 15 testes (vitest + testing-library) |
-| F5-02 | Testes e2e (Playwright): fluxo lista → ficha → busca → contribua (CA-01/02/04) | Agente | CA-01/02/04 | [ ] |
+| F5-01 | Testes unit: validação do catálogo, busca normalizada, permissões (CA-05) | Agente | CA-05/06 | [x] 21 testes (vitest + testing-library) |
+| F5-02 | Testes e2e (Playwright): fluxo lista → ficha → busca → contribua (CA-01/02/04) | Agente | CA-01/02/04 | [x] fluxo verificado com Playwright em 2026-12-21 (sem script versionado/CI) |
 | F5-03 | CI: validar catálogo + lint + typecheck + testes + build | Agente | CA-07 | [x] workflow criado; primeira execução depende do push ao GitHub |
 
 ## F6 · Deploy
@@ -71,13 +71,13 @@ Acompanha o [PRD](./PRD.md). Status: `[ ]` não iniciado · `[~]` em andamento �
 
 | ID | Tarefa | Quem | Ref. | Status |
 |---|---|---|---|---|
-| F7-01 | Relatório da karaoke-02 em `registros/karaoke-02/` (fatos, testes, pendências) | Agente | protocolo | [~] relatório parcial |
-| F7-02 | Checkpoints no painel a cada subentrega; `done` com evidência dos critérios | Agente | protocolo | [~] checkpoints parciais |
+| F7-01 | Relatório da karaoke-02 em `registros/karaoke-02/` (fatos, testes, pendências) | Agente | protocolo | [x] `registros/karaoke-02/relatorio.md` |
+| F7-02 | Checkpoints no painel a cada subentrega; `done` com evidência dos critérios | Agente | protocolo | [~] checkpoints parciais; etapa segue `running` aguardando revisão/deploy |
 
 ## F8 · Curadoria (karaoke-03, depois desta etapa)
 
 | ID | Tarefa | Quem | Ref. PRD | Status |
 |---|---|---|---|---|
-| F8-01 | Cruzar playlist do YouTube (59 vídeos) × catálogo (~97 fichas) e identificar órfãos/duplicatas | Agente | §1 | [ ] |
-| F8-02 | Medir volume dos assets (decisão Git LFS) e gerar inventário de mídias/versões | Agente | §12 | [ ] |
+| F8-01 | Cruzar playlist do YouTube (59 vídeos) × catálogo (~97 fichas) e identificar órfãos/duplicatas | Agente | §1 | [x] 56 vídeos → 53 fichas; 3 órfãos; 3 fichas com 2 gravações; 44 fichas sem vídeo |
+| F8-02 | Medir volume dos assets (decisão Git LFS) e gerar inventário de mídias/versões | Agente | §12 | [x] 59/59 baixados (0,94 GiB); `docs/inventario-midias.json`; `midias/` fora do Git |
 | F8-03 | Fila de letras/vídeos a melhorar + checklist de upload manual (nada automático) | Agente + Daniel | §8 | [ ] |

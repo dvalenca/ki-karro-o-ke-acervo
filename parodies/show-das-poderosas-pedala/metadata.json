@@ -1,0 +1,27 @@
+{
+  "catalogId": "show-das-poderosas-pedala",
+  "title": "Show das Poderosas (Pedala)",
+  "slug": "show-das-poderosas-pedala",
+  "originalTitle": "SHOW DAS PODEROSAS",
+  "authors": "Bernardo Valença",
+  "lyrics": "pedala\nque agora é hora\ndo povo ir pra escola\num trânsito danado\nsinal com cheira cola\ne o povo, parado\nno ar condicionado\nque ficam de carro\nvários carros tá conges-tio-nan-do\nsó eu passo pois vou pe da lan do\no corredor anda a-fu-ni-lando\no teu carro é um peso morto\ntu nunca vai chega a ponto\nvários carros tá conges-tio-nan-do\nsó eu passo pois vou pe da lan do\no corredor anda a-fu-ni-lando\no teu carro é um peso morto\ntu nunca vai chega a ponto\npedala\nque agora é hora\ndo povo ir pra escola\num trânsito danado\nsinal com cheira cola\ne o povo, parado\nno ar condicionado\nque ficam de carro\nbuzinando\nBuzina Louca-a-a",
+  "themes": [
+    "motorista"
+  ],
+  "lyricsStatus": "incomplete",
+  "catalogSource": {
+    "section": "incomplete"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=PjTAF-rIELo",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

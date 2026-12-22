@@ -25,8 +25,17 @@ YOUTUBE_RE = re.compile(
     r"|youtube\.com/results\?[^\s]+"
     r"|youtu\.be/[\w-]+)"
 )
-AUTHOR_RE = re.compile(r"^\((.*)\)$")
-ALL_CAPS_RE = re.compile(r"^[A-ZÀ-Ü0-9][A-ZÀ-Ü0-9 .,'’!?/&—-]*$")
+ALL_CAPS_RE = re.compile(r"^[A-ZÀ-Ü0-9 .,'’!?/&()—-]*$")
+PAREN_LINE_RE = re.compile(r"^\((.+)\)$")
+TITLE_LIKE_RE = re.compile(
+    r"\b(?:que|eu|voce|você|pra|para|com|sem|meu|minha|seu|sua)\b",
+    re.IGNORECASE,
+)
+DOCX_TAIL_RE = re.compile(r"^Manual de colocação de adição de paródias", re.IGNORECASE)
+FOOTER_LINE_RE = re.compile(
+    r"^(?:mais sucessos em:?|ki-karro-o-ke\.ameciclo\.org|www\.ameciclo\.org)\s*$",
+    re.IGNORECASE,
+)
 LABEL_HINT_RE = re.compile(r"karaoke|instrumental|playback", re.IGNORECASE)
 SECTION_RE = re.compile(r"^MÚSICAS")
 FILL_BLANK_RE = re.compile(r"_{3,}")
@@ -37,17 +46,38 @@ def clean_heading(text: str) -> str:
     return text.strip()
 
 
-def parse_author(text: str):
-    """Autoria pode vir em linha própria "(...)" ou junto ao título "(...)".
+def looks_like_author(content: str) -> bool:
+    """Heurística para distinguir autoria de vozes de apoio/indicações.
 
-    Retorna (resto_sem_autor, autor).
+    Autoria no DOCX aparece como nomes próprios (palavras capitalizadas, com
+    partículas como "e", "da", "de", "do"); já "(E eu também)", "(2x)" ou
+    "(carrocrata)" não parecem nomes.
     """
-    line = AUTHOR_RE.match(text.strip())
+    words = [w for w in re.split(r"[\s,]+", content.strip()) if w]
+    if not words:
+        return False
+    particles = {"e", "da", "de", "do", "das", "dos", "d'", "d’", "&"}
+    has_capitalized = False
+    for word in words:
+        if word.lower() in particles:
+            continue
+        if not word[:1].isupper():
+            return False
+        has_capitalized = True
+    return has_capitalized
+
+
+def parse_author(text: str):
+    """Autoria pode vir em linha própria "(...)" (nunca no meio da letra).
+
+    Linhas entre parênteses no meio da letra costumam ser vozes de apoio,
+    indicações ou comentários (ex.: "(carrocrata)", "(2x)"). Só tratamos como
+    autoria quando aparecem no preâmbulo da ficha, antes da primeira linha da
+    letra. Retorna (resto_sem_autor, autor).
+    """
+    line = PAREN_LINE_RE.match(text.strip())
     if line:
         return "", line.group(1).strip()
-    m = re.search(r"\(([^()]+)\)\s*$", text.strip())
-    if m and len(m.group(1)) < 80:
-        return text[: m.start()].strip(), m.group(1).strip()
     return text, None
 
 
@@ -103,48 +133,137 @@ def main(docx_path: str, out_path: str) -> None:
         elif current is not None:
             current["entries"].append({"anchor": title, "start": i})
 
-    # Monta a lista linear de âncoras (com limites de bloco)
+    # Monta a lista linear de âncoras (com limites de bloco).
+    # O bloco de uma ficha termina no próximo título (de ficha OU de seção),
+    # para que o título da seção seguinte não seja absorvido pela última ficha.
+    all_heading_starts = sorted(i for i, _ in headings)
     anchors = [(e["anchor"], e["start"]) for s in sections for e in s["entries"]]
-    bounds = {start: next_start for (_, start), (_, next_start) in zip(anchors, anchors[1:])}
-    if anchors:
-        bounds[anchors[-1][1]] = len(paragraphs)
+    bounds = {}
+    for _, start in anchors:
+        next_headings = [h for h in all_heading_starts if h > start]
+        bounds[start] = next_headings[0] if next_headings else len(paragraphs)
 
     for section in sections:
         for entry in section["entries"]:
             start = entry["start"] + 1
             end = bounds[entry["start"]]
             block = [t for t in paragraphs[start:end] if t.strip()]
+            # O DOCX termina com um manual de edição depois da última ficha;
+            # não faz parte da letra.
+            # Rodapé institucional inserido entre páginas/seções do DOCX
+            # (ex.: "Mais sucessos em:" + "ki-karro-o-ke.ameciclo.org") não
+            # faz parte da letra.
+            for idx, text in enumerate(block):
+                if DOCX_TAIL_RE.match(text.strip()):
+                    block = block[:idx]
+                    break
+            for idx, text in enumerate(block):
+                if FOOTER_LINE_RE.match(text.replace("\u00a0", " ").strip()):
+                    block = block[:idx]
+                    break
             if not block:
                 continue
 
             links, rest = split_links(block)
+            # Um mesmo parágrafo do DOCX pode conter título, autoria e letra
+            # separados por quebras de linha suaves (<w:br/>).
+            lines = [
+                part
+                for raw in rest
+                for part in raw.replace("\u00a0", " ").split("\n")
+            ]
+
+            # Ocorrências repetidas de uma linha entre parênteses são vozes de
+            # apoio/indicações da letra (ex.: "(carrocrata)"), não autoria.
+            paren_counts = {}
+            for text in lines:
+                m = PAREN_LINE_RE.match(text.strip())
+                if m:
+                    key = re.sub(r"\s+", " ", m.group(1).strip().lower())
+                    paren_counts[key] = paren_counts.get(key, 0) + 1
 
             author = None
             parody_title = None
             lyrics_lines = []
-            for text in rest:
-                text = text.replace("\u00a0", " ").strip()
+            extra_notes = []
+            in_metadata = True
+            for idx, raw_text in enumerate(lines):
+                text = raw_text.strip()
                 if not text:
+                    if not in_metadata:
+                        lyrics_lines.append("")
                     continue
-                if author is None:
-                    text_no_author, author = parse_author(text)
-                    text = text_no_author
-                if not text:
+
+                if in_metadata and text.lower().startswith("(sem versão"):
+                    extra_notes.append("sem versão karaokê (nota do catálogo)")
                     continue
-                if parody_title is None:
-                    words = text.split()
-                    if (
-                        ALL_CAPS_RE.match(text)
-                        and len(words) <= 8
-                        and text.upper() != entry["anchor"].upper()
-                        and not text.startswith("HTTP")
-                    ):
-                        parody_title = text
+
+                if in_metadata:
+                    m = PAREN_LINE_RE.match(text)
+                    if m:
+                        content = m.group(1).strip()
+                        key = re.sub(r"\s+", " ", content.lower())
+                        repeated = paren_counts.get(key, 0) > 1
+                        if repeated:
+                            in_metadata = False
+                            lyrics_lines.append(text)
+                            continue
+                        if (
+                            parody_title is None
+                            and TITLE_LIKE_RE.search(content)
+                        ):
+                            # Título alternativo colocado entre parênteses
+                            # (ex.: "(Freia que eu Pedalo)").
+                            parody_title = content
+                            continue
+                        if author is None and looks_like_author(content):
+                            author = content
+                            continue
+                        in_metadata = False
+                        lyrics_lines.append(text)
                         continue
-                lyrics_lines.append(text)
+
+                    stripped = raw_text.strip()
+                    words = stripped.split()
+                    has_alnum = any(ch.isalnum() for ch in stripped)
+                    if (
+                        parody_title is None
+                        and has_alnum
+                        and ALL_CAPS_RE.match(stripped)
+                        and len(words) <= 8
+                        and not stripped.startswith("HTTP")
+                    ):
+                        # Título da paródia em caixa alta. Pode ser igual ao
+                        # título original (ex.: "TREMENDO VACILÃO"): nesse caso
+                        # também consumimos a linha para não duplicá-la na letra.
+                        parody_title = stripped
+                        continue
+
+                    # Título alternativo em caixa mista seguido de autoria entre
+                    # parênteses (ex.: "Rasga a tanga" / "(Daniel Valença)").
+                    if parody_title is None and len(words) <= 10 and len(stripped) <= 70:
+                        next_text = next(
+                            (l.strip() for l in lines[idx + 1 :] if l.strip()), ""
+                        )
+                        next_paren = PAREN_LINE_RE.match(next_text)
+                        if next_paren:
+                            content = next_paren.group(1).strip()
+                            key = re.sub(r"\s+", " ", content.lower())
+                            if (
+                                paren_counts.get(key, 0) == 1
+                                and looks_like_author(content)
+                            ):
+                                parody_title = stripped
+                                continue
+
+                    # Primeira linha que não é metadado: começa a letra.
+                    in_metadata = False
+
+                lyrics_lines.append(raw_text.strip())
 
             notes = []
-            lyrics = "\n".join(lyrics_lines).strip()
+            notes.extend(extra_notes)
+            lyrics = re.sub(r"\n{3,}", "\n\n", "\n".join(lyrics_lines)).strip()
             if FILL_BLANK_RE.search(lyrics):
                 notes.append("letra com lacunas (________)")
             if UNKNOWN_RE.search(entry["anchor"]) or "????" in lyrics:

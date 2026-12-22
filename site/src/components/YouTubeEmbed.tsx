@@ -11,7 +11,7 @@ export function YouTubeEmbed({
   const id = youtubeId(url)
   if (!id) {
     return (
-      <a href={url} target="_blank" rel="noopener noreferrer" className="text-green-700 underline">
+      <a href={url} target="_blank" rel="noopener noreferrer" className="text-ameciclo underline">
         Assistir no YouTube ↗
       </a>
     )

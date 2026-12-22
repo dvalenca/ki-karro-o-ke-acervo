@@ -1,0 +1,26 @@
+{
+  "catalogId": "hino-do-ceroulas",
+  "title": "Hino do Ceroulas",
+  "slug": "hino-do-ceroulas",
+  "originalTitle": "HINO DO CEROULAS",
+  "lyrics": "Eu vou esse ano de bike,\nnão é por coragem nem disposição.\nEu vou porque o trânsito é horrivel\ne de bicicleta eu chego rapidão\nEu vou descer com a u-lock no bolso\nE prendo minha bici lá no Varadouro\nPois para mim já seria legal\nPassarei a ir de bike todo carnaval\nPois para mim já seria legal\nPassarei a ir de bike todo carnaval",
+  "themes": [
+    "motorista"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Bu3yZOyj_v0",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

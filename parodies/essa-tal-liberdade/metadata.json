@@ -1,0 +1,36 @@
+{
+  "catalogId": "essa-tal-liberdade",
+  "title": "Essa Tal Liberdade",
+  "slug": "essa-tal-liberdade",
+  "originalTitle": "ESSA TAL LIBERDADE",
+  "lyrics": "O que é que eu vou fazer\nCom essa tal liberdade?\nSe estou na bicicleta\nPensando em você\nEu nunca imaginei\nSentir tanta saudade\nMas tu não anda de bike\nO que é que eu vou fazer?\nEu andei errado\nEu peguei carrocrata\nNão anda de bike e nem de busão\nMas a gente aprende\nA vida é uma escola\nSe não anda de bike não vira paixão\nQuero te levar para pedalar\nAndar de bike todo dia\nQuero te levar em todo rolê\nVocê de bike é que eu queria\nQuero te levar para pedalar\nAndar de bike todo dia\nQuero te levar em todo rolê\nVocê de bike é que eu queria\nO que é que eu vou fazer\nCom essa tal liberdade?\nSe estou na bicicleta\nPensando em você\nEu nunca imaginei\nSentir tanta saudade\nMas tu não anda de bike\nO que é que eu vou fazer?\nEu andei errado\nEu peguei carrocrata\nNão anda de bike e nem de busão\nMas a gente aprende\nA vida é uma escola\nSe não anda de bike não vira paixão\nQuero te levar para pedalar\nAndar de bike todo dia\nQuero te levar em todo rolê\nVocê de bike é que eu queria\nQuero te levar para pedalar\nAndar de bike todo dia\nQuero te levar em todo rolê\nVocê de bike é que eu queria\nO que é que eu vou fazer\nCom essa tal liberdade?\nSe estou na bicicleta\nPensando em você\nEu nunca imaginei\nSentir tanta saudade\nMas tu não anda de bike\nO que é que eu vou fazer?\nEu andei errado\nEu peguei carrocrata\nNão anda de bike e nem de busão\nMas a gente aprende\nA vida é uma escola\nSe não anda de bike não vira paixão\nQuero te levar para pedalar\nAndar de bike todo dia\nQuero te levar em todo rolê\nVocê de bike é que eu queria\nQuero te levar para pedalar\nAndar de bike todo dia\nQuero te levar em todo rolê\nVocê de bike é que eu queria",
+  "themes": [
+    "motorista"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=br0TdeKBpt0",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    },
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=GasEYXd8QIE",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

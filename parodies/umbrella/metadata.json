@@ -1,0 +1,26 @@
+{
+  "catalogId": "umbrella",
+  "title": "Umbrella",
+  "slug": "umbrella",
+  "originalTitle": "UMBRELLA",
+  "lyrics": "Você de carro\nE quem tá no busão fechado\nAcham que é ruim\nEu de bicicleta\nBaby, você não sabe\nBasta um paralama\nEu até iria a pé\nOu de fixa até de ré\nMas não\nVou ficar aí no trânsito\nHoje eu vou de bicicleta-eta-eta\nÊ ê ê\nChoveu, mas vou de bicicleta-eta-eta\nÊ ê ê ê ê ê\nNão dá mais\nChoveu, mas eu vou mesmo assim\nEu sei que dá pra suportar\nPior é quando bate em mim\n-\n-\nJoga a lama que vem do chão\nMotorista vai sem piedade\nPorque você molhou meus sentimentos",
+  "themes": [
+    "motorista"
+  ],
+  "lyricsStatus": "incomplete",
+  "catalogSource": {
+    "section": "incomplete"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Vbtz9-oOD2c",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

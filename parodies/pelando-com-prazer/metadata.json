@@ -1,0 +1,28 @@
+{
+  "catalogId": "pelando-com-prazer",
+  "title": "Pelando com Prazer",
+  "slug": "pelando-com-prazer",
+  "originalTitle": "ME USA",
+  "authors": "Daniel Valença",
+  "lyrics": "…………….\nO sinal fechou, eu aqui com você\nEngarrafamento eterno prá nunca esquecer\nTrânsito não anda, demora disgrama\nSair dessa lama é só querer\nSe chover vou de pedalinho\nDirigir para que?\nNossos corpos suadinhos\nPedalando com prazer\nEu vou, pedalar por onde bem eu quiser\nNão tem multa, mas se tiver bem pertinho\nEu vou andar a pé\nEu vou, pedalar por onde bem eu quiser\nNão tem multa, mas se tiver bem pertinho\nEu vou andar a pé\n…………….\nO sinal fechou, eu aqui com você\nEngarrafamento eterno prá nunca esquecer\nTrânsito não anda, demora disgrama\nSair dessa lama é só querer\nSe chover vou de pedalinho\nDirigir para que?\nNossos corpos suadinhos\nPedalando com prazer\nEu vou, pedalar por onde bem eu quiser\nNão tem multa, mas se tiver bem pertinho\nEu vou andar a pé\nEu vou, pedalar por onde bem eu quiser\nNão tem multa, mas se tiver bem pertinho\nEu vou andar a pé\nEu vou, pedalar por onde bem eu quiser\nNão tem multa, mas se tiver bem pertinho\nEu vou andar a pé",
+  "themes": [
+    "motorista",
+    "chuva"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/results?search_query=me+usa+karaoke",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

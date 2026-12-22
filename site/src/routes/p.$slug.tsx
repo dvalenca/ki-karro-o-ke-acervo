@@ -36,7 +36,7 @@ function NotFoundParody() {
       <p className="text-zinc-600">
         Essa ficha não existe no catálogo (ou ainda não foi importada do acervo histórico).
       </p>
-      <Link to="/" className="text-green-700 underline">
+      <Link to="/" className="text-ameciclo underline">
         Voltar ao catálogo
       </Link>
     </div>
@@ -54,14 +54,14 @@ function ParodyPage() {
     <article className="flex flex-col gap-6">
       <header className="flex flex-col gap-2">
         <nav aria-label="Trilha" className="text-sm text-zinc-500">
-          <Link to="/" className="text-green-700 hover:underline">
+          <Link to="/" className="text-ameciclo hover:underline">
             Catálogo
           </Link>
           <span aria-hidden="true"> / </span>
           <span>{entry.title}</span>
         </nav>
         <div className="flex flex-wrap items-center gap-3">
-          <h1 className="text-3xl font-bold text-green-900">{entry.title}</h1>
+          <h1 className="text-3xl font-bold text-ameciclo-dark">{entry.title}</h1>
           <StatusBadge status={entry.lyricsStatus} />
         </div>
         <p className="text-zinc-600">
@@ -80,7 +80,7 @@ function ParodyPage() {
             {entry.themes.map((theme) => (
               <li
                 key={theme}
-                className="rounded-full bg-zinc-100 px-2 py-0.5 text-xs text-zinc-700"
+                className="rounded-full border border-zinc-200 bg-zinc-50 px-2 py-0.5 text-xs text-zinc-600"
               >
                 {theme}
               </li>
@@ -97,7 +97,7 @@ function ParodyPage() {
           Letra
         </h2>
         {entry.lyrics ? (
-          <pre className="max-w-prose whitespace-pre-wrap rounded-lg border border-zinc-200 bg-white p-4 font-sans text-[0.95rem] leading-relaxed text-zinc-800">
+          <pre className="max-w-prose whitespace-pre-wrap rounded-lg border border-zinc-200 bg-white p-5 font-sans text-[0.95rem] leading-relaxed text-zinc-800">
             {entry.lyrics}
           </pre>
         ) : (
@@ -123,7 +123,7 @@ function ParodyPage() {
                 <Link
                   to="/p/$slug"
                   params={{ slug: r.slug }}
-                  className="inline-flex items-center gap-2 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm hover:border-green-300"
+                  className="inline-flex items-center gap-2 rounded-lg border border-zinc-200 bg-white px-3 py-2 text-sm hover:border-ameciclo/40"
                 >
                   {r.title}
                   <StatusBadge status={r.lyricsStatus} />
@@ -138,7 +138,7 @@ function ParodyPage() {
         <p>
           Esta ficha faz parte do acervo do Ki-Karro-Okê, mantido no GitHub e
           revisado por pessoas da Ameciclo. Viu um erro ou uma letra incompleta?{' '}
-          <Link to="/contribua" className="text-green-700 underline">
+          <Link to="/contribua" className="text-ameciclo underline">
             Contribua com uma correção
           </Link>
           .

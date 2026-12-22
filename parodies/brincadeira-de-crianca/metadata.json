@@ -1,0 +1,31 @@
+{
+  "catalogId": "brincadeira-de-crianca",
+  "title": "Brincadeira de Criança",
+  "slug": "brincadeira-de-crianca",
+  "originalTitle": "BRINCADEIRA DE CRIANÇA",
+  "authors": "Gaia Lourenço",
+  "lyrics": "anderson leonardo\nfala marquinho\nacorda essa criançada aí, vai\nvou acordar, ou quero dizer, vamos acordar\nsol-to-frei\nacorda criançada 'tá na hora da gente cobrar\ncobrar do poder público a cidade como é que tá, tá, tá, tá\nacessibilidade tem que ser nossa bandeira\nda criança ao idoso vai chegar\ne na cidade inteira pedalar\nacorda criançada 'tá na hora da gente cobrar (oba!)\ncobrar do poder público a cidade como é que tá, tá, tá, tá\nacessibilidade tem que ser nossa bandeira\nda criança ao idoso vai chegar\nô paulete\nfala gevaldo túlio\nsabe qual o direito básico que eu mais gosto?\nclaro que não\nde na cidade inteira transitar\ntem rampa? não\ntem faixa? não\nlombada? não\nciclofaixa? já falei que não\ncalçada? não\nburaco? tem\npoxa, tá errado isso aí, hein\ncomo é que fica a vida do ciclista?\nse vira na pista!\nbeija beija\na cidade pra criança\ncomo é bom, como é bom\nbom pra todos, sempre avança\ncomo é bom, como é bom\ncadeirante entra na dança\ncomo é bom, como é bom\nbom é ser feliz com condição\na cidade pra criança\ncomo é bom, como é bom\na mulher com segurança\ncomo é bom, como é bom\no idoso entra na dança\ncomo é bom, como é bom\nbom é ser feliz com condição\nvamos juntinho, então\nacorda criançada 'tá na hora da gente cobrar\ncobrar do poder público a cidade como é que tá, tá, tá, tá\nacessibilidade tem que ser nossa bandeira\nda criança ao idoso vai chegar\nô paulete\nfala gevaldo túlio\nsabe qual o direito básico que eu mais gosto?\nclaro que não\nde na cidade inteira transitar\ntem rampa? não\ntem faixa? não\niluminação? num qué, num qué, num qué\nciclofaixa? não\ncalçada? já falei que não\ntem um plano? é\naté que enfim\ntu chora pra executar, é?\nque que falta pro plano ir pra pista?\npoxa, tá errado isso aí, hein\ncomo é que fica a vida do ciclista?\nse vira na pista!\nbeija beija",
+  "themes": [
+    "ciclovia",
+    "infraestrutura",
+    "segurança",
+    "cidade",
+    "pedestre"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=89vb9HoRjV8",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

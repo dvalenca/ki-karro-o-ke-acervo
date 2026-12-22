@@ -1,0 +1,27 @@
+{
+  "catalogId": "danca-da-manivela",
+  "title": "Dança da Manivela",
+  "slug": "danca-da-manivela",
+  "originalTitle": "DANÇA DA MANIVELA",
+  "authors": "Bernardo Valença",
+  "lyrics": "Dança do pedivela\nDança do pedivela\nDança do pedivela\nDança do pedivela\nfui buscar minha magrela consertou\nfoi a roda da bicicleta que empenou\nfui buscar minha magrela consertou\nfoi a roda da bicicleta que empenou\nvivendo entre\no asfalto quente\ne o meio fio\npega no manete\nazul anil\no asfalto quente\ne o meio fio\npega no manete\nazul anil\nmexe na cubo dela\nconserta freio dela\nsobe o banquinho dela\ndesce mais um pouquinho\nmexe na cubo dela\nconserta freio dela\nsobe o banquinho dela\ndesce mais um pouquinho\nfui buscar minha magrela consertou\nfoi a roda da bicicleta que empenou\nfui buscar minha magrela consertou\nfoi a roda da bicicleta que empenou\nvivendo entre\no asfalto quente\ne o meio fio\npega no manete\nazul anil\no asfalto quente\ne o meio fio\npega no manete\nazul anil\nmexe na cubo dela\nconserta freio dela\nsobe o banquinho dela\ndesce mais um pouquinho\nmexe no cubo dela\nconserta freio dela\nsobe o banquinho dela\ndesce mais um pouquinho\nDança do pedivela\nDança do pedivela\nDança do pedivela\nDança do pedivela",
+  "themes": [
+    "infraestrutura"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=KLm9g846lMs",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

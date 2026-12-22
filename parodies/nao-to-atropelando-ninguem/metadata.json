@@ -1,0 +1,29 @@
+{
+  "catalogId": "nao-to-atropelando-ninguem",
+  "title": "Não Tô Atropelando Ninguém",
+  "slug": "nao-to-atropelando-ninguem",
+  "originalTitle": "NÃO DEVO NADA A NINGUÉM",
+  "authors": "Canote e Castanha",
+  "lyrics": "Se a minha via é errada\nNinguém tem nada com isso\nEu posso fazer o que quero\nEu posso dizer o que penso\nNa contramão eu ando sim\nNão vai ser você\nJá passei pela sua via\nE o capacete? Nem aí\nE quem quiser que fale de mim\nTô nem aí, tô nem aí\nE pra eles só tenho a dizer\nSe for ṕedalar eu fumo\nSe for pedalar eu bebo\nMinha liberdade tá aí, tá aí\nSe quiser sair eu saio\nSe engarrafou a cidade\nMinha liberdade tá aí, tá aí\nJá passei na sua via\nOs buracos esqueci\nQuem quiser que fale de mim\nQuando eu cair, quando eu cair\nE pra eles só tenho a dizer\nSe for ṕedalar eu fumo\nSe for pedalar eu bebo\nMinha liberdade tá aí, tá aí\nSe quiser sair eu saio\nQuando me der vontade\nMinha liberdade tá aí, tá aí\nNão devo nada a ninguém\nNão devo nada a ninguém\nNão tô atropelando ninguém\nNão devo mais nada a ninguém\n(nem à CTTU)",
+  "themes": [
+    "infraestrutura",
+    "segurança",
+    "cidade"
+  ],
+  "lyricsStatus": "complete",
+  "catalogSource": {
+    "section": "synchronized"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=t0Vm--TZ2IM",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

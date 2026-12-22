@@ -1,5 +1,11 @@
-
 @import "tailwindcss";
+
+@theme {
+  --color-ameciclo: #008080;
+  --color-ameciclo-dark: #006666;
+  --color-ameciclo-light: #e6f4f4;
+  --font-sans: "Open Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
 
 * {
   box-sizing: border-box;
@@ -13,5 +19,10 @@ body,
 
 body {
   margin: 0;
+  font-family: var(--font-sans);
 }
 
+::selection {
+  background-color: #b2dfdf;
+  color: #003d3d;
+}

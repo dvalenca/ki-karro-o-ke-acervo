@@ -10,10 +10,10 @@ export const Route = createFileRoute('/sobre')({
 
 function SobrePage() {
   return (
-    <div className="mx-auto flex max-w-2xl flex-col gap-6">
+    <div className="mx-auto flex max-w-3xl flex-col gap-6">
       <header className="flex items-center gap-3">
-        <Bike className="h-8 w-8 text-green-800" aria-hidden="true" />
-        <h1 className="text-3xl font-bold text-green-900">Sobre o Ki-Karro-Okê</h1>
+        <Bike className="h-8 w-8 text-ameciclo" aria-hidden="true" />
+        <h1 className="text-3xl font-bold text-ameciclo-dark">Sobre o Ki-Karro-Okê</h1>
       </header>
 
       <div className="flex flex-col gap-4 text-zinc-700">
@@ -36,7 +36,7 @@ function SobrePage() {
             href="https://github.com/dvalenca/ki-karro-o-ke-acervo"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-green-700 underline"
+            className="text-ameciclo underline"
           >
             GitHub
           </a>{' '}

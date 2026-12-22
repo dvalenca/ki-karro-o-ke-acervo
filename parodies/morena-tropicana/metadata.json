@@ -1,0 +1,27 @@
+{
+  "catalogId": "morena-tropicana",
+  "title": "Morena Tropicana",
+  "slug": "morena-tropicana",
+  "originalTitle": "MORENA TROPICANA",
+  "lyrics": "Na Rui Barbosa\nEu levei um fino\nNa Rosa e Silva\nNão consegui passar\nNa Encanamento\nQuebrei a clavícula\nLá é que não vou mais pedalar\nPedalar é suave\nJá diria Raul\nDirigir feito doido\nÉ pra quem é pau no cu\nSeu motorista,\nVocê pensa que me engana\nVocê finge que é bacana\nSó quero pedalar\nSeu motorista,\nVocê pensa que me engana\nVocê finge que é bacana\nSó quero pedalar\nMotô cheio de cana\nVocê me atropelou\n(Ai ai que dor)\nMotô cheio de cana\nVocê me atropelou\n(Ai ai que dor)",
+  "themes": [
+    "motorista",
+    "segurança"
+  ],
+  "lyricsStatus": "incomplete",
+  "catalogSource": {
+    "section": "incomplete"
+  },
+  "assets": [
+    {
+      "type": "karaoke_video",
+      "provider": "youtube",
+      "title": "Vídeo karaokê (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ZXiMbZcxDkU",
+      "allowPlayback": true,
+      "allowDownload": false,
+      "rightsStatus": "cleared",
+      "notes": "Link público do catálogo histórico (YouTube)."
+    }
+  ]
+}

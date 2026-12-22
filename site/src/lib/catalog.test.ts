@@ -4,6 +4,7 @@ import type { CatalogEntry } from './catalog'
 import {
   downloadableAssets,
   getBySlug,
+  getCatalog,
   normalize,
   playableAssets,
   relatedEntries,
@@ -107,6 +108,59 @@ describe('permissões de mídia', () => {
     })
     expect(playableAssets(entry)).toHaveLength(0)
     expect(downloadableAssets(entry)).toHaveLength(0)
+  })
+})
+
+describe('catálogo importado do DOCX', () => {
+  it('mantém 97 fichas com slugs/ids únicos e letras preenchidas', () => {
+    const entries = getCatalog()
+    expect(entries).toHaveLength(97)
+    expect(new Set(entries.map((e) => e.slug)).size).toBe(97)
+    expect(new Set(entries.map((e) => e.catalogId)).size).toBe(97)
+    expect(entries.every((e) => (e.lyrics ?? '').trim().length > 0)).toBe(true)
+  })
+
+  it('separa as letras sem vazar títulos de seção ou o manual do DOCX', () => {
+    const entries = getCatalog()
+    const vazamentos = entries.filter((e) =>
+      /MÚSICAS (SINCRONIZADAS|NÃO|INCOMPLETAS|DUPLICATAS)|Manual de colocação|TÍTULO 1 -/.test(
+        e.lyrics ?? '',
+      ),
+    )
+    expect(vazamentos).toEqual([])
+  })
+
+  it('preserva o início das letras com vozes de apoio entre parênteses', () => {
+    const whatsUp = getBySlug('what-s-up')
+    expect(whatsUp?.lyrics).toContain('(E eu também)')
+    const morena = getBySlug('morena-tropicana')
+    expect(morena?.lyrics).toContain('(Ai ai que dor)')
+    const dizem = getBySlug('dizem-que-sou-louca')
+    expect(dizem?.lyrics).not.toContain('sem versão karaokê')
+  })
+
+  it('não deixa o rodapé institucional do DOCX vazar para as letras', () => {
+    const entries = getCatalog()
+    const vazamentos = entries.filter((e) =>
+      /Mais sucessos em:|ki-karro-o-ke\.ameciclo\.org/i.test(e.lyrics ?? ''),
+    )
+    expect(vazamentos).toEqual([])
+  })
+
+  it('publica no agregado somente assets com direitos liberados (cleared)', () => {
+    const entries = getCatalog()
+    const naoLiberados = entries.flatMap((e) =>
+      e.assets.filter((a) => a.rightsStatus !== 'cleared'),
+    )
+    expect(naoLiberados).toEqual([])
+  })
+
+  it('mantém os títulos/autores corrigidos das fichas importadas', () => {
+    expect(getBySlug('moda-so-de-burgues')?.title).toBe('Moda Só de Burguês')
+    expect(getBySlug('moda-so-de-burgues')?.authors).toBe('Ju Dolores')
+    expect(getBySlug('a-rua-e-reta')?.title).toBe('A Rua É Reta')
+    expect(getBySlug('a-rua-e-reta')?.authors).toBe('Camilalalá')
+    expect(getBySlug('e-me-de-motivos')?.title).toBe('É')
   })
 })
 
